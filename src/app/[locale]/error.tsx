@@ -1,6 +1,9 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { Container } from '@/components/layout/Container';
+import { Button } from '@/components/ui/Button';
+import { DisplayText } from '@/components/ui/Heading';
 
 export default function ErrorPage({
   reset,
@@ -9,14 +12,15 @@ export default function ErrorPage({
   reset: () => void;
 }) {
   const t = useTranslations('error');
-
   return (
-    <main id="main">
-      <h1>{t('title')}</h1>
-      <p>{t('body')}</p>
-      <button type="button" onClick={reset}>
+    <Container className="py-section-bottom">
+      <DisplayText as="h1" size="m">
+        {t('title')}
+      </DisplayText>
+      <p className="text-ink-2 mt-4 mb-8">{t('body')}</p>
+      <Button variant="line" onClick={reset}>
         {t('retry')}
-      </button>
-    </main>
+      </Button>
+    </Container>
   );
 }

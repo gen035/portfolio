@@ -1,5 +1,6 @@
 @use 'breakpoints' as bp;
 
+// Placement applies only inside the gallery: the same photograph may appear elsewhere (hero).
 .photography-gallery {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -7,51 +8,47 @@
 
   @include bp.up(sm) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    // 560–879px: wide variants span both columns, the rest one.
+    > .photograph--wide-start,
+    > .photograph--wide-end-drop {
+      grid-column: span 2;
+    }
   }
 
   @include bp.up(md) {
     grid-template-columns: repeat(12, minmax(0, 1fr));
-  }
-}
 
-// 560–879px: wide variants span both columns, the rest one.
-.photograph--wide-start,
-.photograph--wide-end-drop {
-  @include bp.up(sm) {
-    grid-column: span 2;
-  }
-}
+    > .photograph--wide-start {
+      grid-column: 1 / span 7;
+    }
 
-@include bp.up(md) {
-  .photograph--wide-start {
-    grid-column: 1 / span 7;
-  }
+    > .photograph--narrow-end {
+      grid-column: 9 / span 4;
+      align-self: end;
+    }
 
-  .photograph--narrow-end {
-    grid-column: 9 / span 4;
-    align-self: end;
-  }
+    > .photograph--narrow-offset {
+      grid-column: 2 / span 4;
+    }
 
-  .photograph--narrow-offset {
-    grid-column: 2 / span 4;
-  }
+    > .photograph--wide-end-drop {
+      grid-column: 7 / span 6;
+      margin-block-start: var(--spacing-gallery-drop);
+    }
 
-  .photograph--wide-end-drop {
-    grid-column: 7 / span 6;
-    margin-block-start: var(--spacing-gallery-drop);
-  }
+    > .photograph--medium-start {
+      grid-column: 1 / span 5;
+    }
 
-  .photograph--medium-start {
-    grid-column: 1 / span 5;
-  }
+    > .photograph--slim-center {
+      grid-column: 7 / span 3;
+      align-self: center;
+    }
 
-  .photograph--slim-center {
-    grid-column: 7 / span 3;
-    align-self: center;
-  }
-
-  .photograph--slim-end {
-    grid-column: 10 / span 3;
-    align-self: end;
+    > .photograph--slim-end {
+      grid-column: 10 / span 3;
+      align-self: end;
+    }
   }
 }

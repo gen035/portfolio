@@ -46,6 +46,7 @@ export function ResponsiveImage({
           sizes={sizes}
           fill
           preload={preload}
+          fetchPriority={preload ? 'high' : undefined}
           style={{ objectPosition }}
         />
       </div>
@@ -62,6 +63,7 @@ export function ResponsiveImage({
         width={image.width}
         height={image.height}
         preload={preload}
+        fetchPriority={preload ? 'high' : undefined}
       />
     </div>
   );
