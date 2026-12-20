@@ -1,0 +1,38 @@
+@use 'breakpoints' as bp;
+
+.detail-list {
+  border-block-start: var(--border-hairline) solid var(--color-rule);
+}
+
+.detail-item {
+  display: grid;
+  gap: 0.25rem;
+  padding-block: 1rem;
+  border-block-end: var(--border-hairline) solid var(--color-rule);
+
+  @include bp.up(sm) {
+    grid-template-columns: 10rem 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.detail-item__label {
+  padding-block-start: 0.1875rem;
+  color: var(--color-muted);
+}
+
+.detail-item__values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 1.125rem;
+}
+
+.detail-item__link {
+  text-decoration-color: var(--color-rule);
+  text-underline-offset: 0.1875rem;
+
+  &:hover {
+    color: var(--color-accent);
+    text-decoration-color: currentcolor;
+  }
+}
