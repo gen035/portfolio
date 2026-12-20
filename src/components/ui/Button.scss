@@ -1,0 +1,91 @@
+.button {
+  display: inline-flex;
+  gap: 0.625rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.875rem 1.25rem;
+  border: var(--border-hairline) solid var(--color-ink);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: var(--text-nav);
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-duration-base) var(--motion-ease),
+    border-color var(--motion-duration-base) var(--motion-ease),
+    color var(--motion-duration-base) var(--motion-ease);
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    opacity: var(--opacity-disabled);
+    cursor: progress;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.button--compact {
+  min-height: 2.25rem;
+  padding: 0.5625rem 0.875rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-meta);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.button--solid {
+  background: var(--color-ink);
+  color: var(--color-paper);
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-accent);
+    background: var(--color-accent);
+  }
+}
+
+.button--line {
+  background: transparent;
+  color: var(--color-ink);
+
+  &:hover:not(:disabled) {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+}
+
+.button--quiet {
+  border-color: var(--color-rule);
+  background: transparent;
+  color: var(--color-ink);
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-ink);
+  }
+}
+
+.button--light {
+  border-color: var(--color-paper);
+  background: var(--color-paper);
+  color: var(--color-ink);
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-accent);
+    background: var(--color-accent);
+    color: var(--color-paper);
+  }
+}
+
+.button--quiet-light {
+  border-color: var(--color-on-dark-rule);
+  background: transparent;
+  color: var(--color-paper);
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-paper);
+  }
+}

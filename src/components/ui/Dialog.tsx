@@ -1,0 +1,88 @@
+'use client';
+
+import { useEffect, useRef, type ReactNode, type RefObject } from 'react';
+import './Dialog.scss';
+
+export type DialogVariant = 'drawer' | 'lightbox' | 'panel';
+
+interface DialogProps {
+  open: boolean;
+  /** Called for Esc, backdrop clicks and native closes; the parent owns `open`. */
+  onClose: () => void;
+  variant: DialogVariant;
+  labelledBy?: string;
+  label?: string;
+  /** Element focused after opening; defaults to the browser's first focusable element. */
+  initialFocusRef?: RefObject<HTMLElement | null>;
+  className?: string;
+  children: ReactNode;
+}
+
+/** Native modal `<dialog>`: top layer, inert background, focus trap; restores focus on close. */
+export function Dialog({
+  open,
+  onClose,
+  variant,
+  labelledBy,
+  label,
+  initialFocusRef,
+  className,
+  children,
+}: DialogProps) {
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const openerRef = useRef<HTMLElement | null>(null);
+  const onCloseRef = useRef(onClose);
+
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    if (open && !dialog.open) {
+      openerRef.current =
+        document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      dialog.showModal();
+      initialFocusRef?.current?.focus();
+    } else if (!open && dialog.open) {
+      dialog.close();
+    }
+  }, [open, initialFocusRef]);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const handleClose = () => {
+      const opener = openerRef.current;
+      openerRef.current = null;
+      if (opener?.isConnected) opener.focus();
+      onCloseRef.current();
+    };
+    const handleCancel = (event: Event) => {
+      event.preventDefault();
+      onCloseRef.current();
+    };
+    dialog.addEventListener('close', handleClose);
+    dialog.addEventListener('cancel', handleCancel);
+    return () => {
+      dialog.removeEventListener('close', handleClose);
+      dialog.removeEventListener('cancel', handleCancel);
+    };
+  }, []);
+
+  return (
+    <dialog
+      ref={dialogRef}
+      className={['dialog', `dialog--${variant}`, className].filter(Boolean).join(' ')}
+      aria-labelledby={labelledBy}
+      aria-label={labelledBy ? undefined : label}
+      onClick={(event) => {
+        // Clicks on the dialog element itself land on the backdrop area.
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
+      {children}
+    </dialog>
+  );
+}
