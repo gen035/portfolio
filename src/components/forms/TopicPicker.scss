@@ -1,0 +1,56 @@
+.topic-picker {
+  margin-block-end: 1.625rem;
+  padding: 0;
+  border: 0;
+}
+
+.topic-picker__legend {
+  margin-block-end: 0.625rem;
+  color: var(--color-muted);
+}
+
+.topic-picker__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.topic-picker__input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.topic-picker__label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0.5rem 0.875rem;
+  border: var(--border-hairline) solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-nav);
+  cursor: pointer;
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-ease),
+    border-color var(--motion-duration-fast) var(--motion-ease),
+    color var(--motion-duration-fast) var(--motion-ease);
+
+  &:hover {
+    border-color: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.topic-picker__input:checked + .topic-picker__label {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.topic-picker__input:focus-visible + .topic-picker__label {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: 2px;
+}
