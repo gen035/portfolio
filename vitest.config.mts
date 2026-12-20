@@ -17,5 +17,7 @@ export default defineConfig({
     restoreMocks: true,
     unstubEnvs: true,
     unstubGlobals: true,
+    // next-intl imports `next/navigation` without an extension, which Node ESM cannot resolve.
+    server: { deps: { inline: ['next-intl'] } },
   },
 });
