@@ -1,42 +1,33 @@
 import 'server-only';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { draftMode } from 'next/headers';
 import type { Messages } from 'next-intl';
 import { cache } from 'react';
 import { serverEnv } from '@/config/env.server';
+import { siteConfig } from '@/config/site';
 import messagesEn from '@/content/snapshot/messages.en.json';
 import messagesFr from '@/content/snapshot/messages.fr.json';
 import siteEn from '@/content/snapshot/site.en.json';
 import siteFr from '@/content/snapshot/site.fr.json';
 import type { AppLocale } from '@/i18n/routing';
+import { contentfulRequest } from '@/lib/contentful/client';
+import { validateMessages } from '@/lib/contentful/mappers/messages';
+import { mapSiteContent } from '@/lib/contentful/mappers/site';
+import { LegalPagesQuery } from '@/lib/contentful/queries/legal';
+import { MessagesQuery } from '@/lib/contentful/queries/messages';
+import { SiteQuery } from '@/lib/contentful/queries/site';
 import {
   SiteContentSchema,
   type LegalKind,
   type LegalPage,
   type SiteContent,
 } from '@/types/content';
+import { CONTENT_TAGS } from './tags';
 
 // Bundled last-known-good snapshot: static imports keep it available in serverless functions.
 const bundledSite: Record<AppLocale, unknown> = { en: siteEn, fr: siteFr };
 const bundledMessages: Record<AppLocale, Messages> = { en: messagesEn, fr: messagesFr };
-
-function leafKeys(value: unknown, prefix = ''): string[] {
-  if (typeof value !== 'object' || value === null || Array.isArray(value)) return [prefix];
-  return Object.entries(value).flatMap(([key, child]) =>
-    leafKeys(child, prefix ? `${prefix}.${key}` : key),
-  );
-}
-
-const messageKeys = leafKeys(messagesEn).sort().join('\n');
-
-/** Accepts only dictionaries with exactly the snapshot key set and string values. */
-function isMessages(value: unknown): value is Messages {
-  if (leafKeys(value).sort().join('\n') !== messageKeys) return false;
-  const strings = (node: unknown): boolean =>
-    typeof node === 'string' ||
-    (typeof node === 'object' && node !== null && Object.values(node).every(strings));
-  return strings(value);
-}
 
 /** Test-fixture override directory; honoured only when CONTENT_SOURCE=snapshot. */
 function snapshotOverrideDir(): string | undefined {
@@ -44,12 +35,79 @@ function snapshotOverrideDir(): string | undefined {
   return env.CONTENT_SOURCE === 'snapshot' ? env.CONTENT_SNAPSHOT_DIR : undefined;
 }
 
-export const getSiteContent = cache(async (locale: AppLocale): Promise<SiteContent> => {
+async function readSnapshot(file: string): Promise<unknown> {
   const dir = snapshotOverrideDir();
-  const raw: unknown = dir
-    ? JSON.parse(await readFile(path.resolve(dir, `site.${locale}.json`), 'utf8'))
-    : bundledSite[locale];
-  return SiteContentSchema.parse(raw);
+  return dir ? JSON.parse(await readFile(path.resolve(dir, file), 'utf8')) : undefined;
+}
+
+async function snapshotSite(locale: AppLocale): Promise<SiteContent> {
+  return SiteContentSchema.parse(
+    (await readSnapshot(`site.${locale}.json`)) ?? bundledSite[locale],
+  );
+}
+
+async function snapshotMessages(locale: AppLocale): Promise<Messages> {
+  const raw = await readSnapshot(`messages.${locale}.json`);
+  if (raw === undefined) return bundledMessages[locale];
+  const messages = validateMessages(raw, messagesEn, siteConfig.htmlLang[locale]);
+  if (!messages) {
+    throw new Error(
+      `[content] messages.${locale}.json in CONTENT_SNAPSHOT_DIR has an invalid key set`,
+    );
+  }
+  return messages;
+}
+
+/** Published (tagged, cached) or draft (uncached) content straight from Contentful. */
+export async function fetchSiteContent(locale: AppLocale, preview: boolean): Promise<SiteContent> {
+  const variables = { locale: siteConfig.contentfulLocales[locale], preview };
+  const [site, legal] = await Promise.all([
+    contentfulRequest(SiteQuery, variables, {
+      preview,
+      tags: [CONTENT_TAGS.all, CONTENT_TAGS.site],
+    }),
+    contentfulRequest(LegalPagesQuery, variables, {
+      preview,
+      tags: [CONTENT_TAGS.all, CONTENT_TAGS.legal],
+    }),
+  ]);
+  return mapSiteContent(site, legal);
+}
+
+/** CMS dictionary validated against the snapshot key set and ICU syntax; null when invalid. */
+export async function fetchMessages(locale: AppLocale, preview: boolean): Promise<Messages | null> {
+  const result = await contentfulRequest(
+    MessagesQuery,
+    { locale: siteConfig.contentfulLocales[locale], preview },
+    { preview, tags: [CONTENT_TAGS.all, CONTENT_TAGS.messages] },
+  );
+  return validateMessages(result.translations?.messages, messagesEn, siteConfig.htmlLang[locale]);
+}
+
+async function isDraft(): Promise<boolean> {
+  return (await draftMode()).isEnabled;
+}
+
+function warnFallback(locale: AppLocale, source: 'site' | 'messages', error: unknown) {
+  // Error names only: messages may carry request details.
+  const reason = error instanceof Error ? error.name : 'InvalidMessages';
+  console.warn('[content] snapshot fallback', { locale, source, reason });
+}
+
+/**
+ * Site content for a locale. Snapshot mode reads the committed snapshot. Draft mode fetches
+ * unpublished content and surfaces errors to editors. Published mode falls back to the
+ * last-known-good snapshot when Contentful fails or returns invalid content.
+ */
+export const getSiteContent = cache(async (locale: AppLocale): Promise<SiteContent> => {
+  if (serverEnv().CONTENT_SOURCE === 'snapshot') return snapshotSite(locale);
+  if (await isDraft()) return fetchSiteContent(locale, true);
+  try {
+    return await fetchSiteContent(locale, false);
+  } catch (error) {
+    warnFallback(locale, 'site', error);
+    return snapshotSite(locale);
+  }
 });
 
 export const getLegalPage = cache(
@@ -57,16 +115,15 @@ export const getLegalPage = cache(
     (await getSiteContent(locale)).legal[kind],
 );
 
+/** UI dictionary; never exposes raw keys: an invalid CMS dictionary falls back as a whole. */
 export const getMessages = cache(async (locale: AppLocale): Promise<Messages> => {
-  const dir = snapshotOverrideDir();
-  if (!dir) return bundledMessages[locale];
-  const raw: unknown = JSON.parse(
-    await readFile(path.resolve(dir, `messages.${locale}.json`), 'utf8'),
-  );
-  if (!isMessages(raw)) {
-    throw new Error(
-      `[content] messages.${locale}.json in CONTENT_SNAPSHOT_DIR has an invalid key set`,
-    );
+  if (serverEnv().CONTENT_SOURCE === 'snapshot') return snapshotMessages(locale);
+  try {
+    const messages = await fetchMessages(locale, await isDraft());
+    if (messages) return messages;
+    warnFallback(locale, 'messages', undefined);
+  } catch (error) {
+    warnFallback(locale, 'messages', error);
   }
-  return raw;
+  return bundledMessages[locale];
 });
