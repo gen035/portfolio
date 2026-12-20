@@ -1,5 +1,15 @@
 @use 'breakpoints' as bp;
 
+// While the banner is shown: focused and scrolled-to content stays above it (WCAG 2.4.11), and
+// the end of the page can scroll clear of it.
+html {
+  scroll-padding-block-end: var(--cookie-banner-height, 0);
+}
+
+body {
+  padding-block-end: var(--cookie-banner-height, 0);
+}
+
 .cookie-banner {
   position: fixed;
   inset-inline: 0;

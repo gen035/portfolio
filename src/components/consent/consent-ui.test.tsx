@@ -84,7 +84,7 @@ describe('CookieInventory', () => {
     expect(gaRow).not.toBeNull();
     expect(within(gaRow as HTMLElement).getByText(duration)).toBeInTheDocument();
     expect(screen.getByText('_ga_*')).toBeInTheDocument();
-    expect(screen.getByRole('columnheader', { name: necessary })).toBeInTheDocument();
+    expect(screen.getByRole('rowheader', { name: necessary })).toBeInTheDocument();
     expect(screen.queryByText(/Functional|Fonctionnels|Marketing/)).toBeNull();
   });
 });

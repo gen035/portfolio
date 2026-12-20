@@ -98,3 +98,39 @@ test('the cookie policy lists the inventory and reopens preferences', async ({ p
   await page.getByRole('button', { name: 'Gérer les préférences de témoins' }).click();
   await expect(page.getByRole('dialog', { name: 'Préférences de témoins' })).toBeVisible();
 });
+
+test('focused content is never hidden behind the banner (WCAG 2.4.11)', async ({
+  page,
+  browserName,
+}) => {
+  test.skip(browserName === 'webkit', 'Safari does not Tab to links by default');
+  // Instant scrolling, so positions are final when measured.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.setViewportSize({ width: 375, height: 700 });
+  await page.goto('/en');
+  // Keyboard navigation from the previous footer link, starting with the target off screen.
+  await page
+    .getByRole('contentinfo')
+    .getByRole('link', { name: /^LinkedIn/ })
+    .focus();
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.keyboard.press('Tab');
+  const link = page.getByRole('contentinfo').getByRole('link', { name: 'Privacy policy' });
+  await expect(link).toBeFocused();
+  const bannerBox = await banner(page).boundingBox();
+  const linkBox = await link.boundingBox();
+  expect(bannerBox && linkBox && linkBox.y + linkBox.height <= bannerBox.y + 1).toBe(true);
+});
+
+test.describe('returning visitor who accepted', () => {
+  test.use({ consent: 'accepted' });
+
+  test('gets no banner, gtag once and a single page view', async ({ page, analyticsRequests }) => {
+    await page.goto('/fr');
+    await expect(page.getByRole('region', { name: 'Témoins' })).toHaveCount(0);
+    await expect
+      .poll(() => analyticsRequests.filter((url) => url.includes(`gtag/js?id=${GA_ID}`)).length)
+      .toBe(1);
+    await expect.poll(() => pageViews(page)).toBe(1);
+  });
+});

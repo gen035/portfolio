@@ -83,7 +83,9 @@ export function Dialog({
     const handleClose = () => {
       const opener = openerRef.current;
       openerRef.current = null;
+      // An opener that no longer exists (e.g. the consent banner) hands focus to the main content.
       if (opener?.isConnected) opener.focus();
+      else document.getElementById('main')?.focus({ preventScroll: true });
       onCloseRef.current();
     };
     const handleCancel = (event: Event) => {

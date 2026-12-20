@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { useId } from 'react';
+import { useEffect, useId, useRef } from 'react';
 import { buttonClassName } from '@/components/ui/Button';
 import { textLinkClassName } from '@/components/ui/TextLink';
 import { Link } from '@/i18n/navigation';
@@ -16,11 +16,36 @@ export function CookieBanner() {
   const t = useTranslations();
   const { status, acceptAll, rejectAll, openPreferences } = useConsent();
   const titleId = useId();
-  if (status !== 'required') return null;
+  const bannerRef = useRef<HTMLElement>(null);
+  const visible = status === 'required';
+
+  // Publish the banner height so page content (and focused elements) can scroll clear of it.
+  useEffect(() => {
+    const banner = bannerRef.current;
+    if (!visible || !banner) return;
+    const root = document.documentElement;
+    const observer = new ResizeObserver(([entry]) => {
+      const height = entry?.borderBoxSize[0]?.blockSize ?? banner.offsetHeight;
+      root.style.setProperty('--cookie-banner-height', `${height}px`);
+    });
+    observer.observe(banner);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty('--cookie-banner-height');
+    };
+  }, [visible]);
+
+  if (!visible) return null;
+
+  /** The clicked button disappears with the banner: continue from the main content. */
+  const decide = (choice: () => void) => () => {
+    choice();
+    document.getElementById('main')?.focus({ preventScroll: true });
+  };
 
   const action = buttonClassName({ variant: 'line', size: 'compact' });
   return (
-    <section className="cookie-banner" aria-labelledby={titleId}>
+    <section ref={bannerRef} className="cookie-banner" aria-labelledby={titleId}>
       <div className="cookie-banner__inner">
         <h2 id={titleId} className="cookie-banner__title meta">
           {t('cookies.bannerTitle')}
@@ -35,10 +60,10 @@ export function CookieBanner() {
           </Link>
         </p>
         <div className="cookie-banner__actions">
-          <button type="button" className={action} onClick={acceptAll}>
+          <button type="button" className={action} onClick={decide(acceptAll)}>
             {t('cookies.acceptAll')}
           </button>
-          <button type="button" className={action} onClick={rejectAll}>
+          <button type="button" className={action} onClick={decide(rejectAll)}>
             {t('cookies.rejectAll')}
           </button>
           <button type="button" className={action} onClick={openPreferences}>

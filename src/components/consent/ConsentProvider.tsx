@@ -27,6 +27,8 @@ export type ConsentStatus = 'unknown' | 'required' | 'decided';
 
 export interface ConsentContextValue {
   status: ConsentStatus;
+  /** Optional categories can be offered (analytics enabled here and consent copy present). */
+  available: boolean;
   analytics: boolean;
   acceptAll: () => void;
   rejectAll: () => void;
@@ -63,15 +65,20 @@ export function ConsentProvider({ children }: { children: ReactNode }) {
       : { status: 'required', analytics: false };
   }, [raw, consentAvailable]);
 
+  // Without a valid grant (no decision, expired, rejected, withdrawn here or in another tab),
+  // analytics identifiers left by an earlier grant or the legacy site are removed.
+  useEffect(() => {
+    if (status !== 'unknown' && !analytics) cleanupCategory('analytics');
+  }, [status, analytics]);
+
   const save = useCallback((categories: ConsentCategories) => {
     writeConsent(categories);
-    // Also clears optional storage left behind by an earlier grant or the legacy site.
-    if (!categories.analytics) cleanupCategory('analytics');
   }, []);
 
   const value = useMemo(
     (): ConsentContextValue => ({
       status,
+      available: consentAvailable,
       analytics,
       acceptAll: () => save({ analytics: true }),
       rejectAll: () => save({ analytics: false }),
@@ -80,7 +87,7 @@ export function ConsentProvider({ children }: { children: ReactNode }) {
       closePreferences: () => setPreferencesOpen(false),
       preferencesOpen,
     }),
-    [status, analytics, save, preferencesOpen],
+    [status, consentAvailable, analytics, save, preferencesOpen],
   );
 
   return <ConsentContext.Provider value={value}>{children}</ConsentContext.Provider>;
