@@ -35,7 +35,10 @@ export function photoUploadUrl(photo: UnsplashPhoto): string {
 
 /** Draft photograph entry; both locales get the English text and are flagged for FR review. */
 export function photographEntry(photo: UnsplashPhoto, index: number): EntrySpec {
-  const title = clean(photo.description) ?? clean(photo.alt_description) ?? 'Untitled';
+  const title = (clean(photo.description) ?? clean(photo.alt_description) ?? 'Untitled').slice(
+    0,
+    256,
+  );
   const altText = (clean(photo.alt_description) ?? title).slice(0, ALT_MAX);
   const location = clean(photo.location?.name);
   return {

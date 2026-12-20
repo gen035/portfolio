@@ -136,6 +136,13 @@ describe('validateMessages', () => {
     ).toBeNull();
     expect(
       validateMessages(
+        { ...messagesEn, footer: { ...messagesEn.footer, copyright: '© {year} {nom}' } },
+        messagesEn,
+        'en-CA',
+      ),
+    ).toBeNull();
+    expect(
+      validateMessages(
         { ...messagesEn, sections: { index: 'Section {number' } },
         messagesEn,
         'en-CA',

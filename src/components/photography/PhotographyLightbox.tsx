@@ -78,7 +78,7 @@ export function PhotographyLightbox({
                 tone="on-dark"
               />
               <div className="photography-lightbox__actions">
-                {photo.externalUrl ? (
+                {photo.externalUrl && photo.license === 'unsplash' ? (
                   <TrackedLink
                     href={photo.externalUrl}
                     external
@@ -86,7 +86,7 @@ export function PhotographyLightbox({
                     event={{
                       name: 'outbound_click',
                       params: {
-                        destination: photo.license === 'unsplash' ? 'unsplash' : 'other',
+                        destination: 'unsplash',
                         placement: 'lightbox',
                       },
                     }}

@@ -1,6 +1,30 @@
 import { IntlMessageFormat } from 'intl-messageformat';
 import type { Messages } from 'next-intl';
 
+type MessageAst = ReturnType<IntlMessageFormat['getAst']>;
+
+/** Sorted placeholder names (and their ICU types) used anywhere in a message, including plurals. */
+function argumentSignature(ast: MessageAst): string {
+  const args = new Set<string>();
+  const visit = (elements: MessageAst) => {
+    for (const element of elements) {
+      if (
+        'value' in element &&
+        typeof element.value === 'string' &&
+        element.type !== 0 /* literal; pound elements carry no value */
+      ) {
+        args.add(`${element.value}:${element.type}`);
+      }
+      if ('options' in element) {
+        for (const option of Object.values(element.options)) visit(option.value);
+      }
+      if ('children' in element) visit(element.children);
+    }
+  };
+  visit(ast);
+  return [...args].sort().join(',');
+}
+
 function leaves(value: unknown, prefix = ''): [string, unknown][] {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) return [[prefix, value]];
   return Object.entries(value).flatMap(([key, child]) =>
@@ -26,11 +50,21 @@ export function validateMessages(
   if (keys.length !== expected.length || keys.some((key, index) => key !== expected[index])) {
     return null;
   }
-  for (const [, value] of candidate) {
+  const referenceValues = new Map(leaves(reference));
+  for (const [key, value] of candidate) {
     if (typeof value !== 'string' || value.trim() === '') return null;
+    const expected = referenceValues.get(key);
+    let args: string;
     try {
-      new IntlMessageFormat(value, icuLocale);
+      args = argumentSignature(new IntlMessageFormat(value, icuLocale).getAst());
     } catch {
+      return null;
+    }
+    // Renamed or missing placeholders would render empty strings at runtime.
+    if (
+      typeof expected === 'string' &&
+      args !== argumentSignature(new IntlMessageFormat(expected, icuLocale).getAst())
+    ) {
       return null;
     }
   }
