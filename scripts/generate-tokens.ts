@@ -61,11 +61,11 @@ export function renderTokensCss(tokens: TokenSource = designTokens): string {
 
   return [
     HEADER,
-    '@theme {',
+    '@theme static {',
     ...theme,
     '}',
     '',
-    '@theme inline {',
+    '@theme static inline {',
     ...themeInline,
     '}',
     '',
