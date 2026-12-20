@@ -1,0 +1,26 @@
+.text-link {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-color: var(--color-rule);
+  text-underline-offset: 0.1875rem;
+  transition:
+    color var(--motion-duration-base) var(--motion-ease),
+    text-decoration-color var(--motion-duration-base) var(--motion-ease);
+
+  &:hover {
+    color: var(--color-accent);
+    text-decoration-color: currentcolor;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.text-link--quiet {
+  text-decoration-line: none;
+
+  &:hover {
+    text-decoration-line: underline;
+  }
+}

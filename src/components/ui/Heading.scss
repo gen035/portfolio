@@ -1,0 +1,31 @@
+.heading,
+.display-text {
+  font-family: var(--font-serif);
+  font-weight: var(--font-weight-regular);
+  text-wrap: balance;
+}
+
+.heading--section {
+  font-size: var(--text-heading-l);
+  line-height: var(--text-heading-l--line-height);
+  letter-spacing: var(--text-heading-l--letter-spacing);
+}
+
+.heading--display,
+.display-text--xl {
+  font-size: var(--text-display-xl);
+  line-height: var(--text-display-xl--line-height);
+  letter-spacing: var(--text-display-xl--letter-spacing);
+}
+
+.display-text--l {
+  font-size: var(--text-display-l);
+  line-height: var(--text-display-l--line-height);
+  letter-spacing: var(--text-display-l--letter-spacing);
+}
+
+.display-text--m {
+  font-size: var(--text-display-m);
+  line-height: var(--text-display-m--line-height);
+  letter-spacing: var(--text-display-m--letter-spacing);
+}

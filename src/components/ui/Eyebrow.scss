@@ -1,0 +1,11 @@
+.eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  color: var(--color-muted);
+}
+
+.eyebrow__item + .eyebrow__item::before {
+  content: '·';
+  margin-inline-end: 0.875rem;
+}
