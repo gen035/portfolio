@@ -46,7 +46,8 @@ const proseOptions: Options = {
     [BLOCKS.HEADING_3]: (_node, children) => <h3 className="rich-text__h3">{children}</h3>,
     [BLOCKS.HEADING_4]: (_node, children) => <h4 className="rich-text__h4">{children}</h4>,
     [BLOCKS.TABLE]: (_node, children) => (
-      <div className="rich-text__table-wrap">
+      // Scrollable on small screens: focusable so keyboard users can scroll it.
+      <div className="rich-text__table-wrap" tabIndex={0}>
         <table className="rich-text__table">
           <tbody>{children}</tbody>
         </table>

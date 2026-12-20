@@ -8,6 +8,9 @@ export default function RootNotFound() {
   const { title, body, backHome } = messages.notFound;
   return (
     <html lang={siteConfig.htmlLang.en}>
+      <head>
+        <title>{title}</title>
+      </head>
       <body>
         <main id="main">
           <h1>{title}</h1>
