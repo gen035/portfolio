@@ -1,7 +1,7 @@
 import { useTranslations } from 'next-intl';
 import './ImageCaption.scss';
 
-/** `{index} — {title}` left, `{place}, {year}` right; missing parts are omitted. */
+/** `{index} — {title}` (or the title alone) left, `{place}, {year}` right; missing parts omitted. */
 export function ImageCaption({
   index,
   title,
@@ -9,7 +9,7 @@ export function ImageCaption({
   year,
   tone = 'default',
 }: {
-  index: number;
+  index?: number;
   title: string;
   location?: string;
   year?: number;
@@ -22,7 +22,11 @@ export function ImageCaption({
       : (location ?? (year !== undefined ? String(year) : undefined));
   return (
     <figcaption className={`image-caption image-caption--${tone} meta`}>
-      <span>{t('captionIndex', { index: String(index).padStart(2, '0'), title })}</span>
+      <span>
+        {index === undefined
+          ? title
+          : t('captionIndex', { index: String(index).padStart(2, '0'), title })}
+      </span>
       {place ? <span className="image-caption__place">{place}</span> : null}
     </figcaption>
   );

@@ -34,6 +34,7 @@ export function Photograph({
   photo,
   index,
   interactive = false,
+  showIndex = true,
   frame,
   sizes,
   preload = false,
@@ -43,6 +44,8 @@ export function Photograph({
   /** 1-based display position. */
   index: number;
   interactive?: boolean;
+  /** Prefix the caption with the zero-padded index (gallery); the hero shows the title only. */
+  showIndex?: boolean;
   frame?: ImageRatio;
   sizes?: string;
   preload?: boolean;
@@ -79,7 +82,12 @@ export function Photograph({
       ) : (
         image
       )}
-      <ImageCaption index={index} title={photo.title} location={photo.location} year={photo.year} />
+      <ImageCaption
+        index={showIndex ? index : undefined}
+        title={photo.title}
+        location={photo.location}
+        year={photo.year}
+      />
     </figure>
   );
 }
