@@ -1,0 +1,12 @@
+.image-caption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  justify-content: space-between;
+  padding-block-start: 0.625rem;
+  color: var(--color-muted);
+}
+
+.image-caption--on-dark {
+  color: var(--color-on-dark);
+}
