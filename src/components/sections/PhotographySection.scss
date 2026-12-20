@@ -1,0 +1,27 @@
+@use 'breakpoints' as bp;
+
+.photography-intro {
+  margin-block-end: 2.5rem;
+
+  @include bp.up(md) {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--spacing-column-gap);
+  }
+}
+
+.photography-intro__body {
+  @include bp.up(md) {
+    grid-column: 2;
+  }
+}
+
+.photography-intro__text {
+  max-width: var(--measure-photo);
+  color: var(--color-ink-2);
+  font-size: var(--text-lead);
+}
+
+.photography-intro__links {
+  margin-block-start: 0.75rem;
+}
