@@ -1,0 +1,142 @@
+{
+  "common": {
+    "close": "Close",
+    "menu": "Menu"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to content",
+    "externalLink": "(opens in a new tab)",
+    "downloadFile": "(PDF)"
+  },
+  "navigation": {
+    "main": "Main",
+    "home": "{name}, home",
+    "engineering": "Engineering",
+    "photography": "Photography",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "fr": "Français",
+    "enShort": "EN",
+    "frShort": "FR"
+  },
+  "sections": {
+    "index": "Section {number}"
+  },
+  "photography": {
+    "openPhoto": "Open photo {index}: {title}",
+    "viewer": "Photo viewer",
+    "askAbout": "Ask about this photo",
+    "viewExternal": "View on Unsplash",
+    "captionIndex": "{index} — {title}",
+    "captionPlaceYear": "{place}, {year}",
+    "license": {
+      "unsplash": "Free to use under the Unsplash License",
+      "allRightsReserved": "All rights reserved"
+    }
+  },
+  "contact": {
+    "dialogLabel": "Contact",
+    "dialogIndex": "{number} — Contact",
+    "topicLegend": "About",
+    "topics": {
+      "role": "A role",
+      "project": "A project",
+      "photo": "A photo",
+      "hello": "Just hello"
+    },
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message"
+    },
+    "note": "No newsletter. Just a reply.",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "successTitle": "Merci, {name}.",
+    "backToSite": "Back to the site",
+    "failure": "Your message couldn’t be sent. Please try again in a moment.",
+    "photoMessage": "Hi Gen, I’m writing about “{photo}”.\n\n"
+  },
+  "validation": {
+    "summary": "{count, plural, one {Please fix # field.} other {Please fix # fields.}}",
+    "nameRequired": "Please add your name.",
+    "emailRequired": "Please add your email.",
+    "invalidEmail": "That email doesn’t look quite right.",
+    "messageTooShort": "A few more words? ({min} characters minimum)",
+    "messageTooLong": "Please keep it under {max} characters.",
+    "tooLong": "Please keep it under {max} characters."
+  },
+  "footer": {
+    "copyright": "© {year} {name}",
+    "elsewhere": "Elsewhere",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy policy",
+    "cookiePolicy": "Cookie policy",
+    "cookiePreferences": "Cookie preferences"
+  },
+  "cookies": {
+    "bannerTitle": "Cookies",
+    "bannerBody": "This site uses strictly necessary storage to work. With your permission, it also uses Google Analytics to understand visits. You can change your choice at any time.",
+    "acceptAll": "Accept all",
+    "rejectAll": "Reject all",
+    "customize": "Choose",
+    "preferencesTitle": "Cookie preferences",
+    "preferencesIntro": "Choose which optional technologies this site may use.",
+    "save": "Save choices",
+    "saved": "Your choices have been saved.",
+    "alwaysOn": "Always on",
+    "manage": "Manage cookie preferences",
+    "categories": {
+      "necessary": {
+        "name": "Strictly necessary",
+        "description": "Needed for the site to work and to remember your choices. Cannot be turned off."
+      },
+      "analytics": {
+        "name": "Analytics",
+        "description": "Google Analytics measures visits so I can improve the site. Off unless you turn it on."
+      }
+    },
+    "inventory": {
+      "heading": "Cookies and storage used on this site",
+      "name": "Name",
+      "provider": "Provider",
+      "purpose": "Purpose",
+      "category": "Category",
+      "storage": "Storage",
+      "duration": "Duration",
+      "session": "Session",
+      "months": "{count, plural, one {# month} other {# months}}",
+      "firstParty": "First party",
+      "thirdParty": "Third party"
+    },
+    "storageTypes": {
+      "cookie": "Cookie",
+      "localStorage": "Local storage"
+    },
+    "purposes": {
+      "consent": "Remembers your cookie choices.",
+      "draftMode": "Lets site editors preview unpublished content. Set only for editors.",
+      "gaClient": "Distinguishes visitors for Google Analytics.",
+      "gaSession": "Keeps the state of your visit for Google Analytics."
+    }
+  },
+  "legal": {
+    "effective": "Effective {date, date, long}",
+    "revised": "Last revised {date, date, long}"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page doesn’t exist, or it moved.",
+    "backHome": "Back to the home page"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "body": "Please try again in a moment.",
+    "retry": "Try again"
+  }
+}

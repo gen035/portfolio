@@ -1,3 +1,5 @@
+import type messages from '@/content/snapshot/messages.en.json';
+
 /**
  * Registry of every cookie and storage item the site can set.
  * CLAUDE.md §9: update this file for every feature, dependency change or removal,
@@ -19,7 +21,7 @@ export interface CookieRegistryEntry {
   provider: string;
   category: CookieCategory;
   storageType: StorageType;
-  purposeKey: `cookies.purposes.${string}`;
+  purposeKey: `cookies.purposes.${keyof (typeof messages)['cookies']['purposes'] & string}`;
   duration: CookieDuration;
   domain: 'first-party';
   requiresConsent: boolean;

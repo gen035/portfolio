@@ -12,7 +12,7 @@ export const booleanFlag = z.preprocess(
 export const clientEnvSchema = z.object({
   NEXT_PUBLIC_SITE_URL: z.preprocess(
     emptyToUndefined,
-    z.url().default('https://www.gen-migneron.com'),
+    z.url({ protocol: /^https?$/ }).default('https://www.gen-migneron.com'),
   ),
   /** Vercel-provided: production | preview | development. Undefined locally. */
   NEXT_PUBLIC_VERCEL_ENV: z.preprocess(

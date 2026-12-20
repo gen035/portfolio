@@ -169,6 +169,10 @@ export const LegalPageSchema = z.object({
   kind: LegalKindSchema,
   title: nonEmpty,
   body: RichTextDocumentSchema,
+  /**
+   * Calendar dates (YYYY-MM-DD). Mappers keep only the first 10 characters of Contentful's
+   * ISO timestamp; format with timeZone 'UTC' so the day never shifts.
+   */
   effectiveDate: z.iso.date(),
   revisedDate: z.iso.date(),
   seo: SeoSchema,

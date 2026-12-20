@@ -1,0 +1,142 @@
+{
+  "common": {
+    "close": "Fermer",
+    "menu": "Menu"
+  },
+  "accessibility": {
+    "skipToContent": "Passer au contenu",
+    "externalLink": "(s’ouvre dans un nouvel onglet)",
+    "downloadFile": "(PDF)"
+  },
+  "navigation": {
+    "main": "Principale",
+    "home": "{name}, accueil",
+    "engineering": "Développement",
+    "photography": "Photographie",
+    "contact": "Contact",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "language": {
+    "label": "Langue",
+    "en": "English",
+    "fr": "Français",
+    "enShort": "EN",
+    "frShort": "FR"
+  },
+  "sections": {
+    "index": "Section {number}"
+  },
+  "photography": {
+    "openPhoto": "Ouvrir la photo {index} : {title}",
+    "viewer": "Visionneuse de photos",
+    "askAbout": "Questions sur cette photo",
+    "viewExternal": "Voir sur Unsplash",
+    "captionIndex": "{index} — {title}",
+    "captionPlaceYear": "{place}, {year}",
+    "license": {
+      "unsplash": "Libre d’utilisation selon la licence Unsplash",
+      "allRightsReserved": "Tous droits réservés"
+    }
+  },
+  "contact": {
+    "dialogLabel": "Contact",
+    "dialogIndex": "{number} — Contact",
+    "topicLegend": "Au sujet de",
+    "topics": {
+      "role": "Un poste",
+      "project": "Un projet",
+      "photo": "Une photo",
+      "hello": "Juste bonjour"
+    },
+    "fields": {
+      "name": "Nom",
+      "email": "Courriel",
+      "message": "Message"
+    },
+    "note": "Pas d’infolettre. Juste une réponse.",
+    "submit": "Envoyer",
+    "sending": "Envoi…",
+    "successTitle": "Merci, {name}.",
+    "backToSite": "Retour au site",
+    "failure": "Votre message n’a pas pu être envoyé. Veuillez réessayer dans un moment.",
+    "photoMessage": "Bonjour Gen, je vous écris au sujet de « {photo} ».\n\n"
+  },
+  "validation": {
+    "summary": "{count, plural, one {Veuillez corriger # champ.} other {Veuillez corriger # champs.}}",
+    "nameRequired": "Ajoutez votre nom.",
+    "emailRequired": "Ajoutez votre courriel.",
+    "invalidEmail": "Ce courriel ne semble pas tout à fait juste.",
+    "messageTooShort": "Quelques mots de plus? ({min} caractères minimum)",
+    "messageTooLong": "Veuillez ne pas dépasser {max} caractères.",
+    "tooLong": "Veuillez ne pas dépasser {max} caractères."
+  },
+  "footer": {
+    "copyright": "© {year} {name}",
+    "elsewhere": "Ailleurs",
+    "legal": "Mentions légales",
+    "privacyPolicy": "Politique de confidentialité",
+    "cookiePolicy": "Politique de témoins",
+    "cookiePreferences": "Préférences de témoins"
+  },
+  "cookies": {
+    "bannerTitle": "Témoins",
+    "bannerBody": "Ce site utilise un stockage strictement nécessaire à son fonctionnement. Avec votre permission, il utilise aussi Google Analytics pour comprendre les visites. Vous pouvez changer votre choix en tout temps.",
+    "acceptAll": "Tout accepter",
+    "rejectAll": "Tout refuser",
+    "customize": "Choisir",
+    "preferencesTitle": "Préférences de témoins",
+    "preferencesIntro": "Choisissez les technologies facultatives que ce site peut utiliser.",
+    "save": "Enregistrer mes choix",
+    "saved": "Vos choix ont été enregistrés.",
+    "alwaysOn": "Toujours actifs",
+    "manage": "Gérer les préférences de témoins",
+    "categories": {
+      "necessary": {
+        "name": "Strictement nécessaires",
+        "description": "Nécessaires au fonctionnement du site et pour mémoriser vos choix. Ne peuvent pas être désactivés."
+      },
+      "analytics": {
+        "name": "Mesure d’audience",
+        "description": "Google Analytics mesure les visites pour m’aider à améliorer le site. Désactivé, sauf si vous l’activez."
+      }
+    },
+    "inventory": {
+      "heading": "Témoins et stockage utilisés sur ce site",
+      "name": "Nom",
+      "provider": "Fournisseur",
+      "purpose": "Finalité",
+      "category": "Catégorie",
+      "storage": "Stockage",
+      "duration": "Durée",
+      "session": "Session",
+      "months": "{count, plural, one {# mois} other {# mois}}",
+      "firstParty": "Interne",
+      "thirdParty": "Tiers"
+    },
+    "storageTypes": {
+      "cookie": "Témoin",
+      "localStorage": "Stockage local"
+    },
+    "purposes": {
+      "consent": "Mémorise vos choix de témoins.",
+      "draftMode": "Permet aux responsables du contenu de prévisualiser du contenu non publié. Défini seulement pour eux.",
+      "gaClient": "Distingue les visiteurs pour Google Analytics.",
+      "gaSession": "Conserve l’état de votre visite pour Google Analytics."
+    }
+  },
+  "legal": {
+    "effective": "En vigueur le {date, date, long}",
+    "revised": "Dernière révision : {date, date, long}"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "body": "Cette page n’existe pas ou a été déplacée.",
+    "backHome": "Retour à l’accueil"
+  },
+  "error": {
+    "title": "Une erreur est survenue",
+    "body": "Veuillez réessayer dans un moment.",
+    "retry": "Réessayer"
+  }
+}
