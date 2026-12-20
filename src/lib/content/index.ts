@@ -13,12 +13,13 @@ import siteFr from '@/content/snapshot/site.fr.json';
 import type { AppLocale } from '@/i18n/routing';
 import { contentfulRequest } from '@/lib/contentful/client';
 import { validateMessages } from '@/lib/contentful/mappers/messages';
-import { mapSiteContent } from '@/lib/contentful/mappers/site';
+import { mapLegalPage, mapSiteContent } from '@/lib/contentful/mappers/site';
 import { LegalPagesQuery } from '@/lib/contentful/queries/legal';
 import { MessagesQuery } from '@/lib/contentful/queries/messages';
 import { SiteQuery } from '@/lib/contentful/queries/site';
 import {
-  SiteContentSchema,
+  ContentSnapshotSchema,
+  type ContentSnapshot,
   type LegalKind,
   type LegalPage,
   type SiteContent,
@@ -40,10 +41,16 @@ async function readSnapshot(file: string): Promise<unknown> {
   return dir ? JSON.parse(await readFile(path.resolve(dir, file), 'utf8')) : undefined;
 }
 
-async function snapshotSite(locale: AppLocale): Promise<SiteContent> {
-  return SiteContentSchema.parse(
+/** Last-known-good content: site plus both legal pages. */
+export async function snapshotContent(locale: AppLocale): Promise<ContentSnapshot> {
+  return ContentSnapshotSchema.parse(
     (await readSnapshot(`site.${locale}.json`)) ?? bundledSite[locale],
   );
+}
+
+async function snapshotSite(locale: AppLocale): Promise<SiteContent> {
+  const { settings, home } = await snapshotContent(locale);
+  return { settings, home };
 }
 
 async function snapshotMessages(locale: AppLocale): Promise<Messages> {
@@ -60,18 +67,26 @@ async function snapshotMessages(locale: AppLocale): Promise<Messages> {
 
 /** Published (tagged, cached) or draft (uncached) content straight from Contentful. */
 export async function fetchSiteContent(locale: AppLocale, preview: boolean): Promise<SiteContent> {
-  const variables = { locale: siteConfig.contentfulLocales[locale], preview };
-  const [site, legal] = await Promise.all([
-    contentfulRequest(SiteQuery, variables, {
-      preview,
-      tags: [CONTENT_TAGS.all, CONTENT_TAGS.site],
-    }),
-    contentfulRequest(LegalPagesQuery, variables, {
-      preview,
-      tags: [CONTENT_TAGS.all, CONTENT_TAGS.legal],
-    }),
-  ]);
-  return mapSiteContent(site, legal);
+  const site = await contentfulRequest(
+    SiteQuery,
+    { locale: siteConfig.contentfulLocales[locale], preview },
+    { preview, tags: [CONTENT_TAGS.all, CONTENT_TAGS.site] },
+  );
+  return mapSiteContent(site);
+}
+
+/** One legal page from Contentful; throws ContentMappingError if it is unpublished or invalid. */
+export async function fetchLegalPage(
+  locale: AppLocale,
+  kind: LegalKind,
+  preview: boolean,
+): Promise<LegalPage> {
+  const legal = await contentfulRequest(
+    LegalPagesQuery,
+    { locale: siteConfig.contentfulLocales[locale], preview },
+    { preview, tags: [CONTENT_TAGS.all, CONTENT_TAGS.legal] },
+  );
+  return mapLegalPage(legal, kind);
 }
 
 /** CMS dictionary validated against the snapshot key set and ICU syntax; null when invalid. */
@@ -88,7 +103,7 @@ async function isDraft(): Promise<boolean> {
   return (await draftMode()).isEnabled;
 }
 
-function warnFallback(locale: AppLocale, source: 'site' | 'messages', error: unknown) {
+function warnFallback(locale: AppLocale, source: 'site' | 'legal' | 'messages', error: unknown) {
   // Error names only: messages may carry request details.
   const reason = error instanceof Error ? error.name : 'InvalidMessages';
   console.warn('[content] snapshot fallback', { locale, source, reason });
@@ -110,9 +125,22 @@ export const getSiteContent = cache(async (locale: AppLocale): Promise<SiteConte
   }
 });
 
+/**
+ * One legal page, independent of the rest of the site: an unpublished or invalid policy falls back
+ * to its own snapshot copy without affecting other pages.
+ */
 export const getLegalPage = cache(
-  async (locale: AppLocale, kind: LegalKind): Promise<LegalPage> =>
-    (await getSiteContent(locale)).legal[kind],
+  async (locale: AppLocale, kind: LegalKind): Promise<LegalPage> => {
+    if (serverEnv().CONTENT_SOURCE === 'snapshot')
+      return (await snapshotContent(locale)).legal[kind];
+    if (await isDraft()) return fetchLegalPage(locale, kind, true);
+    try {
+      return await fetchLegalPage(locale, kind, false);
+    } catch (error) {
+      warnFallback(locale, 'legal', error);
+      return (await snapshotContent(locale)).legal[kind];
+    }
+  },
 );
 
 /** UI dictionary; never exposes raw keys: an invalid CMS dictionary falls back as a whole. */

@@ -137,6 +137,31 @@ describe('content layer: contentful mode', () => {
     );
   });
 
+  it('serves a published legal page even when site content falls back', async () => {
+    useContentful();
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    respondWith({ Site: new Error('down'), LegalPages: legalFixture });
+    const { getSiteContent, getLegalPage } = await load();
+
+    expect((await getSiteContent('en')).settings.ownerName).toBe(siteEn.settings.ownerName);
+    const cms = legalFixture.legalPageCollection.items.find((item) => item.kind === 'privacy');
+    expect((await getLegalPage('en', 'privacy')).title).toBe(cms?.title);
+  });
+
+  it('falls back to the snapshot copy of a single unpublished legal page', async () => {
+    useContentful();
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    respondWith({ LegalPages: { legalPageCollection: { items: [] } } });
+    const { getLegalPage } = await load();
+
+    expect(await getLegalPage('en', 'cookie')).toEqual(siteEn.legal.cookie);
+    expect(warn).toHaveBeenCalledWith('[content] snapshot fallback', {
+      locale: 'en',
+      source: 'legal',
+      reason: 'ContentMappingError',
+    });
+  });
+
   it('uses CMS messages when valid and the snapshot dictionary when a key is missing', async () => {
     useContentful();
     vi.spyOn(console, 'warn').mockImplementation(() => undefined);

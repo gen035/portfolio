@@ -1,5 +1,5 @@
 import type { Messages } from 'next-intl';
-import type { LegalPage, Seo, SiteContent, SocialLink } from '@/types/content';
+import type { ContentSnapshot, LegalPage, Seo, SocialLink } from '@/types/content';
 import { assetLink, entryLink, localized, single, type EntrySpec } from './fields';
 
 export const RESUME_ASSET_ID = 'resume';
@@ -69,8 +69,8 @@ function legalEntry(en: LegalPage, fr: LegalPage): EntrySpec {
  * `photographySection.photographs` are filled by `cf:import-photos`.
  */
 export function buildSeedEntries(
-  en: SiteContent,
-  fr: SiteContent,
+  en: ContentSnapshot,
+  fr: ContentSnapshot,
   messages: { en: Messages; fr: Messages },
 ): EntrySpec[] {
   const { settings, home } = en;

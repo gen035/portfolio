@@ -7,7 +7,7 @@ import siteFr from './__fixtures__/site.preview.fr.json';
 import type { LegalPagesQuery, PhotographFieldsFragment, SiteQuery } from './__generated__/graphql';
 import contentfulImageLoader from './image-loader';
 import { validateMessages } from './mappers/messages';
-import { ContentMappingError, mapSiteContent, orientationOf } from './mappers/site';
+import { ContentMappingError, mapLegalPage, mapSiteContent, orientationOf } from './mappers/site';
 import { SiteQuery as SiteDocument } from './queries/site';
 
 const site: SiteQuery = siteEn;
@@ -50,16 +50,16 @@ function withPhotos(items: (PhotographFieldsFragment | null)[]): SiteQuery {
 
 describe('mapSiteContent (live preview fixtures)', () => {
   it('rejects a hero without its required featured photograph', () => {
-    expect(() => mapSiteContent(site, legal)).toThrow(ContentMappingError);
+    expect(() => mapSiteContent(site)).toThrow(ContentMappingError);
     try {
-      mapSiteContent(site, legal);
+      mapSiteContent(site);
     } catch (error) {
       expect(error).toMatchObject({ path: 'home.hero.featuredPhotograph' });
     }
   });
 
   it('rejects a missing home page (e.g. unpublished) at path "home"', () => {
-    expect(() => mapSiteContent({ ...site, homePage: null }, legal)).toThrow(
+    expect(() => mapSiteContent({ ...site, homePage: null })).toThrow(
       expect.objectContaining({ path: 'home' }),
     );
   });
@@ -67,24 +67,36 @@ describe('mapSiteContent (live preview fixtures)', () => {
   it('maps complete content, drops null gallery items and invalid focal points', () => {
     const content = mapSiteContent(
       withPhotos([photo('a', 800, 1000, { x: 2, y: 0.5 }), null, photo('b', 1000, 1000)]),
-      legal,
     );
     expect(content.home.photography.photographs.map((p) => p.id)).toEqual(['a', 'b']);
     expect(content.home.photography.photographs[0]).toMatchObject({ orientation: 'portrait' });
     expect(content.home.photography.photographs[0]?.focalPoint).toBeUndefined();
     expect(content.home.hero.featuredPhotograph.orientation).toBe('landscape');
     expect(content.settings.resume.url).toMatch(/^https:\/\/assets\.ctfassets\.net\/.+_en\.pdf$/);
-    expect(content.legal.privacy.effectiveDate).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(content.home.engineering.details.length).toBeGreaterThan(0);
   });
 
   it('maps French content from the fr-CA response', () => {
-    const fr = mapSiteContent(
-      { ...withPhotos([photo('a', 1200, 800)]), siteSettings: siteFr.siteSettings },
-      legal,
-    );
+    const fr = mapSiteContent({
+      ...withPhotos([photo('a', 1200, 800)]),
+      siteSettings: siteFr.siteSettings,
+    });
     expect(fr.settings.jobTitle).toBe(siteFr.siteSettings?.jobTitle);
     expect(fr.settings.resume.fileName).toBe('genevieve_perron-migneron_fr.pdf');
+  });
+});
+
+describe('mapLegalPage (live preview fixture)', () => {
+  it('maps a legal page with calendar dates', () => {
+    const page = mapLegalPage(legal, 'privacy');
+    expect(page.kind).toBe('privacy');
+    expect(page.effectiveDate).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
+  it('rejects a missing page at its own path only', () => {
+    expect(() => mapLegalPage({ legalPageCollection: { items: [] } }, 'cookie')).toThrow(
+      expect.objectContaining({ path: 'legal.cookie' }),
+    );
   });
 });
 

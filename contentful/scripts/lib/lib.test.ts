@@ -5,13 +5,13 @@ import messagesEn from '@/content/snapshot/messages.en.json';
 import messagesFr from '@/content/snapshot/messages.fr.json';
 import siteEn from '@/content/snapshot/site.en.json';
 import siteFr from '@/content/snapshot/site.fr.json';
-import { SiteContentSchema } from '@/types/content';
+import { ContentSnapshotSchema } from '@/types/content';
 import { pendingMigrations } from './migrations';
 import { buildSeedEntries } from './seed-entries';
 import { photographEntry, pickFeatured, UnsplashPhotoSchema, type UnsplashPhoto } from './unsplash';
 
-const en = SiteContentSchema.parse(siteEn);
-const fr = SiteContentSchema.parse(siteFr);
+const en = ContentSnapshotSchema.parse(siteEn);
+const fr = ContentSnapshotSchema.parse(siteFr);
 
 describe('pendingMigrations', () => {
   it('returns newer numbered files in order and ignores other files', () => {

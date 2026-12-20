@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { IntlMessageFormat } from 'intl-messageformat';
 import { describe, expect, it } from 'vitest';
-import { SiteContentSchema } from '@/types/content';
+import { ContentSnapshotSchema } from '@/types/content';
 import messagesEn from './snapshot/messages.en.json';
 import messagesFr from './snapshot/messages.fr.json';
 import siteEn from './snapshot/site.en.json';
@@ -23,8 +23,8 @@ describe('content snapshot', () => {
   it.each([
     ['en', siteEn],
     ['fr', siteFr],
-  ])('site.%s.json matches SiteContentSchema', (_locale, site) => {
-    const result = SiteContentSchema.safeParse(site);
+  ])('site.%s.json matches ContentSnapshotSchema', (_locale, site) => {
+    const result = ContentSnapshotSchema.safeParse(site);
     expect(result.error?.issues ?? []).toEqual([]);
   });
 
