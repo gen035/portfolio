@@ -1,0 +1,596 @@
+{
+  "settings": {
+    "ownerName": "Genevieve Perron Migneron",
+    "jobTitle": "Chef d’équipe principale en développement logiciel et en architecture applicative",
+    "resume": {
+      "url": "/genevieve_perron-migneron_fr.pdf",
+      "fileName": "genevieve_perron-migneron_fr.pdf"
+    },
+    "socialLinks": [
+      {
+        "id": "social-github",
+        "platform": "github",
+        "label": "GitHub",
+        "url": "https://github.com/gen035"
+      },
+      {
+        "id": "social-instagram",
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/gen035/"
+      },
+      {
+        "id": "social-unsplash",
+        "platform": "unsplash",
+        "label": "Unsplash",
+        "url": "https://unsplash.com/@gen035"
+      },
+      {
+        "id": "social-linkedin",
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/gen035/"
+      }
+    ],
+    "defaultSeo": {
+      "title": "Genevieve Perron Migneron — Développement et photographie",
+      "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie.",
+      "noIndex": false
+    }
+  },
+  "home": {
+    "seo": {
+      "title": "Genevieve Perron Migneron — Développement et photographie",
+      "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie.",
+      "noIndex": false
+    },
+    "hero": {
+      "location": "Montréal–Saint-Jean-sur-Richelieu",
+      "coordinates": "45.50° N, 73.57° W",
+      "heading": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Je développe pour le web, je dirige les gens qui le font, et je ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "photographie",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " ce que je vois en rentrant.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "bio": "Chef d’équipe en développement logiciel chez Ubisoft. Front-end dans l’âme — les détails que l’on ressent sans les remarquer, et les équipes qui s’en soucient. Chef d’équipe en développement logiciel chez Ubisoft. Front-end dans l’âme — les détails que l’on ressent sans les remarquer, et les équipes qui s’en soucient. Chef d’équipe en développement logiciel chez Ubisoft. Front-end dans l’âme — les détails que l’on ressent sans les remarquer, et les équipes qui s’en soucient. ",
+      "resumeLabel": "Télécharger le curriculum vitæ complet et détaillé",
+      "photographyLinkLabel": "Voir l’ensemble des photographies récentes",
+      "featuredPhotograph": {
+        "id": "photo-featured",
+        "title": "Hintze Hall",
+        "altText": "Squelette de baleine bleue suspendu dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+        "image": {
+          "url": "/background.jpg",
+          "width": 2000,
+          "height": 1333,
+          "contentType": "image/jpeg"
+        },
+        "orientation": "landscape",
+        "layoutVariant": "wide-start",
+        "crop": false,
+        "license": "unsplash",
+        "location": "Londres"
+      }
+    },
+    "engineering": {
+      "heading": "Développement logiciel et direction d’équipes techniques",
+      "intro": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "La plupart du temps, je suis entre une revue de code et un un-à-un, à m’assurer que le bon travail sort et que les gens qui le font vont bien.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": "detail-1",
+          "label": "Poste (renseignement professionnel)",
+          "values": [
+            "Chef d’équipe en développement logiciel II, Ubisoft — précision supplémentaire"
+          ]
+        },
+        {
+          "id": "detail-2",
+          "label": "Basée à (renseignement professionnel)",
+          "values": ["Montréal, Canada — précision supplémentaire"]
+        },
+        {
+          "id": "detail-3",
+          "label": "Langues (renseignement professionnel)",
+          "values": ["English — précision supplémentaire", "français — précision supplémentaire"]
+        },
+        {
+          "id": "detail-4",
+          "label": "Outils (renseignement professionnel)",
+          "values": [
+            "JavaScript — précision supplémentaire",
+            "React — précision supplémentaire",
+            "Vue — précision supplémentaire",
+            "Flux de travail agentiques — précision supplémentaire"
+          ]
+        },
+        {
+          "id": "detail-5",
+          "label": "Code (renseignement professionnel)",
+          "values": ["github.com/gen035 — précision supplémentaire"],
+          "url": "https://github.com/gen035"
+        }
+      ]
+    },
+    "photography": {
+      "heading": "Photographie documentaire et architecturale",
+      "intro": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "L’autre moitié de ma façon de porter attention. Plusieurs de ces photos sont libres d’utilisation sur Unsplash — si l’une se retrouve dans votre projet, j’aimerais la voir.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "id": "social-unsplash",
+          "platform": "unsplash",
+          "label": "Unsplash",
+          "url": "https://unsplash.com/@gen035"
+        },
+        {
+          "id": "social-instagram",
+          "platform": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gen035/"
+        }
+      ],
+      "photographs": [
+        {
+          "id": "photo-placeholder-01",
+          "title": "Une photographie au titre particulièrement long pour tester les légendes",
+          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "wide-start",
+          "crop": false,
+          "license": "unsplash",
+          "location": "Saint-Jean-sur-Richelieu, Québec",
+          "year": 2026
+        },
+        {
+          "id": "photo-placeholder-02",
+          "title": "Une photographie au titre particulièrement long pour tester les légendes",
+          "altText": "Illustration d’une main sur un ordinateur portable entouré d’icônes technologiques",
+          "image": {
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-end",
+          "crop": false,
+          "license": "unsplash",
+          "location": "Saint-Jean-sur-Richelieu, Québec",
+          "year": 2026
+        },
+        {
+          "id": "photo-placeholder-03",
+          "title": "Une photographie au titre particulièrement long pour tester les légendes",
+          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-offset",
+          "crop": false,
+          "license": "unsplash",
+          "location": "Saint-Jean-sur-Richelieu, Québec",
+          "year": 2026
+        },
+        {
+          "id": "photo-placeholder-04",
+          "title": "Une photographie au titre particulièrement long pour tester les légendes",
+          "altText": "Illustration d’une main sur un ordinateur portable entouré d’icônes technologiques",
+          "image": {
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "wide-end-drop",
+          "crop": false,
+          "license": "unsplash",
+          "location": "Saint-Jean-sur-Richelieu, Québec",
+          "year": 2026
+        },
+        {
+          "id": "photo-placeholder-05",
+          "title": "Une photographie au titre particulièrement long pour tester les légendes",
+          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "medium-start",
+          "crop": false,
+          "license": "unsplash",
+          "location": "Saint-Jean-sur-Richelieu, Québec",
+          "year": 2026
+        },
+        {
+          "id": "photo-placeholder-06",
+          "title": "Une photographie au titre particulièrement long pour tester les légendes",
+          "altText": "Illustration d’une main sur un ordinateur portable entouré d’icônes technologiques",
+          "image": {
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-center",
+          "crop": false,
+          "license": "unsplash",
+          "location": "Saint-Jean-sur-Richelieu, Québec",
+          "year": 2026
+        },
+        {
+          "id": "photo-placeholder-07",
+          "title": "Une photographie au titre particulièrement long pour tester les légendes",
+          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-end",
+          "crop": false,
+          "license": "unsplash",
+          "location": "Saint-Jean-sur-Richelieu, Québec",
+          "year": 2026
+        }
+      ]
+    },
+    "contact": {
+      "heading": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Dites ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "bonjour.",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "body": "Pour un poste, un projet ou une photo à utiliser — je lis tout.",
+      "drawerIntro": "Dites-m’en un peu plus sur ce que vous avez en tête. Je réponds habituellement en quelques jours.",
+      "successBody": "Votre message est en route. Je vous répondrai à l’adresse indiquée."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "kind": "privacy",
+      "title": "Politique de confidentialité",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Cette politique explique la gestion des renseignements personnels sur ce site conformément à la Loi 25 du Québec.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Renseignements collectés",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Lorsque vous utilisez le formulaire de contact, nous recueillons les informations soumises (nom, courriel, sujet et message). Nous recueillons aussi des données d’audience agrégées via Google Analytics si vous y consentez.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Pourquoi nous les recueillons",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Les données du formulaire servent uniquement à répondre à votre demande. Les données analytiques servent à comprendre le trafic et améliorer le contenu.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Consentement et témoins",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Les témoins analytiques non essentiels sont activés seulement après un consentement explicite dans la bannière. Vous pouvez refuser ces témoins sans impact sur l’accès au site.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Conservation et protection",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Les renseignements personnels sont conservés seulement pour la durée nécessaire aux fins prévues et protégés par des mesures de sécurité raisonnables.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Vos droits",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Vous pouvez demander l’accès, la rectification ou la suppression de vos renseignements personnels, sous réserve des exigences légales applicables.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Pour toute demande liée à la vie privée, utilisez la page contact.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-04-30",
+      "revisedDate": "2026-04-30",
+      "seo": {
+        "title": "Politique de confidentialité — Genevieve Perron Migneron",
+        "description": "Comment les renseignements personnels sont recueillis, utilisés et protégés sur gen-migneron.com.",
+        "noIndex": false
+      }
+    },
+    "cookie": {
+      "kind": "cookie",
+      "title": "Politique de témoins",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Cette page explique comment les témoins sont utilisés sur ce site.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Témoins essentiels : requis pour les fonctions de base du site.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Témoins analytiques (Google Analytics) : utilisés seulement avec votre consentement pour mesurer les visites et les interactions.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Vous pouvez accepter ou refuser les témoins analytiques via la bannière. Si vous avez déjà consenti, vous pouvez supprimer le stockage du navigateur pour réinitialiser votre choix.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-04-30",
+      "revisedDate": "2026-04-30",
+      "seo": {
+        "title": "Politique de témoins — Genevieve Perron Migneron",
+        "description": "Témoins et stockage similaire utilisés sur gen-migneron.com, et comment gérer vos choix.",
+        "noIndex": false
+      }
+    }
+  }
+}

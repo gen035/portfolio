@@ -1,0 +1,560 @@
+{
+  "settings": {
+    "ownerName": "Genevieve Perron Migneron",
+    "jobTitle": "Software Development Team Lead II",
+    "resume": {
+      "url": "/genevieve_perron-migneron_en.pdf",
+      "fileName": "genevieve_perron-migneron_en.pdf"
+    },
+    "socialLinks": [
+      {
+        "id": "social-github",
+        "platform": "github",
+        "label": "GitHub",
+        "url": "https://github.com/gen035"
+      },
+      {
+        "id": "social-instagram",
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/gen035/"
+      },
+      {
+        "id": "social-unsplash",
+        "platform": "unsplash",
+        "label": "Unsplash",
+        "url": "https://unsplash.com/@gen035"
+      },
+      {
+        "id": "social-linkedin",
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/gen035/"
+      }
+    ],
+    "defaultSeo": {
+      "title": "Genevieve Perron Migneron — Engineering and photography",
+      "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography.",
+      "noIndex": false
+    }
+  },
+  "home": {
+    "seo": {
+      "title": "Genevieve Perron Migneron — Engineering and photography",
+      "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography.",
+      "noIndex": false
+    },
+    "hero": {
+      "location": "Montréal",
+      "coordinates": "45.50° N, 73.57° W",
+      "heading": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "I build for the web, lead the people who do, and ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "photograph",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " what I see on the way home.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "bio": "Software development team lead at Ubisoft. Front-end at heart — I care about the details users feel but never notice, and the teams that sweat them.",
+      "resumeLabel": "Download résumé",
+      "photographyLinkLabel": "See photographs",
+      "featuredPhotograph": {
+        "id": "photo-featured",
+        "title": "Hintze Hall",
+        "altText": "Blue whale skeleton suspended in Hintze Hall, Natural History Museum, London",
+        "image": {
+          "url": "/background.jpg",
+          "width": 2000,
+          "height": 1333,
+          "contentType": "image/jpeg"
+        },
+        "orientation": "landscape",
+        "layoutVariant": "wide-start",
+        "crop": false,
+        "license": "unsplash"
+      }
+    },
+    "engineering": {
+      "heading": "Engineering",
+      "intro": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Most days I’m somewhere between a code review and a one-on-one, making sure good work ships and the people doing it are doing well.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": "detail-1",
+          "label": "Role",
+          "values": ["Software Development Team Lead II, Ubisoft"]
+        },
+        {
+          "id": "detail-2",
+          "label": "Based in",
+          "values": ["Montréal, Canada"]
+        },
+        {
+          "id": "detail-3",
+          "label": "Works in",
+          "values": ["English", "français"]
+        },
+        {
+          "id": "detail-4",
+          "label": "Stack",
+          "values": ["JavaScript", "React", "Vue", "Agentic workflows"]
+        },
+        {
+          "id": "detail-5",
+          "label": "Code",
+          "values": ["github.com/gen035"]
+        }
+      ]
+    },
+    "photography": {
+      "heading": "Photography",
+      "intro": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The other half of how I pay attention. Several of these are free to use on Unsplash — if one ends up in your project, I’d love to see it.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "links": [],
+      "photographs": [
+        {
+          "id": "photo-placeholder-01",
+          "title": "Photograph 01",
+          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "wide-start",
+          "crop": false,
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-placeholder-02",
+          "title": "Photograph 02",
+          "altText": "Illustration of a hand on a laptop surrounded by technology icons",
+          "image": {
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-end",
+          "crop": false,
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-placeholder-03",
+          "title": "Photograph 03",
+          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-offset",
+          "crop": false,
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-placeholder-04",
+          "title": "Photograph 04",
+          "altText": "Illustration of a hand on a laptop surrounded by technology icons",
+          "image": {
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "wide-end-drop",
+          "crop": false,
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-placeholder-05",
+          "title": "Photograph 05",
+          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "medium-start",
+          "crop": false,
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-placeholder-06",
+          "title": "Photograph 06",
+          "altText": "Illustration of a hand on a laptop surrounded by technology icons",
+          "image": {
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-center",
+          "crop": false,
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-placeholder-07",
+          "title": "Photograph 07",
+          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "image": {
+            "url": "/background.jpg",
+            "width": 2000,
+            "height": 1333,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-end",
+          "crop": false,
+          "license": "unsplash"
+        }
+      ]
+    },
+    "contact": {
+      "heading": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Say ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "bonjour.",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "body": "About a role, a project, or a photo you’d like to use — I read everything.",
+      "drawerIntro": "Tell me a little about what you have in mind. I usually reply within a couple of days.",
+      "successBody": "Your message is on its way. I’ll get back to you at the address you gave."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "kind": "privacy",
+      "title": "Privacy Policy",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This policy explains how personal information is handled on this website in compliance with Quebec Law 25.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What we collect",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "When you use the contact form, we collect the information you submit (name, email, subject, and message). We also collect aggregate website usage information through Google Analytics if you consent.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Why we collect it",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Contact form data is used only to respond to your request. Analytics data is used to understand website traffic and improve content.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Consent and cookies",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Non-essential analytics cookies are loaded only after explicit consent via the cookie banner. You can refuse analytics cookies without affecting core website access.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Retention and protection",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Personal information is retained only as long as necessary for the stated purpose and is protected with reasonable security measures.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Your rights",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "You may request access, correction, or deletion of your personal information, subject to applicable legal requirements.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "For privacy requests, use the contact page.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-04-30",
+      "revisedDate": "2026-04-30",
+      "seo": {
+        "title": "Privacy policy — Genevieve Perron Migneron",
+        "description": "How personal information is collected, used and protected on gen-migneron.com.",
+        "noIndex": false
+      }
+    },
+    "cookie": {
+      "kind": "cookie",
+      "title": "Cookie Policy",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This page explains how cookies are used on this website.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Essential cookies: required for core website functionality.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Analytics cookies (Google Analytics): used only with your consent to measure visits and interactions.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "You can accept or reject analytics cookies using the cookie banner. If you previously consented, you can clear your browser storage to reset your choice.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-04-30",
+      "revisedDate": "2026-04-30",
+      "seo": {
+        "title": "Cookie policy — Genevieve Perron Migneron",
+        "description": "Cookies and similar storage used on gen-migneron.com, and how to manage your choices.",
+        "noIndex": false
+      }
+    }
+  }
+}

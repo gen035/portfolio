@@ -19,6 +19,8 @@ export default defineConfig({
     timeout: 240_000,
     env: {
       CONTENT_SOURCE: 'snapshot',
+      // Visual stress runs build from an alternate snapshot directory (see npm run e2e:stress).
+      CONTENT_SNAPSHOT_DIR: process.env.E2E_SNAPSHOT_DIR ?? '',
       NEXT_PUBLIC_SITE_URL: baseURL,
       NEXT_PUBLIC_ENABLE_ANALYTICS: 'true',
       NEXT_PUBLIC_GA_MEASUREMENT_ID: 'G-TEST000000',
