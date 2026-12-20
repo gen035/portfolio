@@ -36,6 +36,10 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  experimental: {
+    // ~10 KB gzipped of CSS split into ~18 chunks blocked first render on slow networks; inline it.
+    inlineCss: true,
+  },
   sassOptions: {
     loadPaths: [path.join(process.cwd(), 'src/styles')],
   },
