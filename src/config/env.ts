@@ -1,5 +1,9 @@
 import { z } from 'zod';
 
+// Zod's JIT probes `Function("")`, which the CSP (no 'unsafe-eval') blocks and browsers report as
+// a violation. This module parses at import time, before any other schema, so the setting holds.
+z.config({ jitless: true });
+
 /** Treat empty strings (copied from .env.example) as unset. */
 export const emptyToUndefined = (value: unknown) => (value === '' ? undefined : value);
 
