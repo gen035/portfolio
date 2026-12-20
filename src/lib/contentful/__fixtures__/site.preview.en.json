@@ -1,0 +1,252 @@
+{
+  "siteSettings": {
+    "ownerName": "Genevieve Perron Migneron",
+    "jobTitle": "Software Development Team Lead II",
+    "defaultSeo": {
+      "ogImage": null,
+      "noIndex": false,
+      "title": "Genevieve Perron Migneron — Engineering and photography",
+      "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography."
+    },
+    "socialLinksCollection": {
+      "items": [
+        {
+          "sys": {
+            "id": "social-github"
+          },
+          "platform": "github",
+          "label": "GitHub",
+          "url": "https://github.com/gen035"
+        },
+        {
+          "sys": {
+            "id": "social-instagram"
+          },
+          "platform": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gen035/"
+        },
+        {
+          "sys": {
+            "id": "social-unsplash"
+          },
+          "platform": "unsplash",
+          "label": "Unsplash",
+          "url": "https://unsplash.com/@gen035"
+        },
+        {
+          "sys": {
+            "id": "social-linkedin"
+          },
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/gen035/"
+        }
+      ]
+    },
+    "resume": {
+      "url": "https://assets.ctfassets.net/hdmnhvumyvku/resume/15817a81aa90309a17e8e8206368d49e/genevieve_perron-migneron_en.pdf",
+      "fileName": "genevieve_perron-migneron_en.pdf"
+    }
+  },
+  "homePage": {
+    "seo": {
+      "ogImage": null,
+      "noIndex": false,
+      "title": "Genevieve Perron Migneron — Engineering and photography",
+      "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography."
+    },
+    "hero": {
+      "featuredPhotograph": null,
+      "heading": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "I build for the web, lead the people who do, and ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "photograph",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": " what I see on the way home.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "location": "Montréal",
+      "coordinates": "45.50° N, 73.57° W",
+      "bio": "Software development team lead at Ubisoft. Front-end at heart — I care about the details users feel but never notice, and the teams that sweat them.",
+      "resumeLabel": "Download résumé",
+      "photographyLinkLabel": "See photographs"
+    },
+    "contact": {
+      "heading": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Say ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "bonjour.",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "body": "About a role, a project, or a photo you’d like to use — I read everything.",
+      "drawerIntro": "Tell me a little about what you have in mind. I usually reply within a couple of days.",
+      "successBody": "Your message is on its way. I’ll get back to you at the address you gave."
+    },
+    "engineering": {
+      "intro": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Most days I’m somewhere between a code review and a one-on-one, making sure good work ships and the people doing it are doing well.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "heading": "Engineering",
+      "detailsCollection": {
+        "items": [
+          {
+            "sys": {
+              "id": "detail-1"
+            },
+            "label": "Role",
+            "values": ["Software Development Team Lead II, Ubisoft"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-2"
+            },
+            "label": "Based in",
+            "values": ["Montréal, Canada"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-3"
+            },
+            "label": "Works in",
+            "values": ["English", "français"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-4"
+            },
+            "label": "Stack",
+            "values": ["JavaScript", "React", "Vue", "Agentic workflows"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-5"
+            },
+            "label": "Code",
+            "values": ["github.com/gen035"],
+            "url": "https://github.com/gen035"
+          }
+        ]
+      }
+    },
+    "photography": {
+      "photographsCollection": {
+        "items": []
+      },
+      "intro": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "The other half of how I pay attention. Several of these are free to use on Unsplash — if one ends up in your project, I’d love to see it.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "heading": "Photography",
+      "linksCollection": {
+        "items": [
+          {
+            "sys": {
+              "id": "social-unsplash"
+            },
+            "platform": "unsplash",
+            "label": "Unsplash",
+            "url": "https://unsplash.com/@gen035"
+          },
+          {
+            "sys": {
+              "id": "social-instagram"
+            },
+            "platform": "instagram",
+            "label": "Instagram",
+            "url": "https://www.instagram.com/gen035/"
+          }
+        ]
+      }
+    }
+  }
+}
