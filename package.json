@@ -20,7 +20,9 @@
     "cf:migrate": "tsx contentful/scripts/migrate.ts",
     "cf:seed": "tsx contentful/scripts/seed.ts",
     "cf:import-photos": "tsx contentful/scripts/import-unsplash-photos.ts",
-    "content:snapshot": "tsx --conditions=react-server scripts/content-snapshot.ts"
+    "content:snapshot": "tsx --conditions=react-server scripts/content-snapshot.ts",
+    "e2e:visual": "playwright test --project=visual",
+    "e2e:stress": "E2E_SNAPSHOT_DIR=e2e/fixtures/stress playwright test --project=visual"
   },
   "dependencies": {
     "@contentful/rich-text-react-renderer": "16.3.0",
