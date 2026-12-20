@@ -34,6 +34,22 @@ describe('Dialog', () => {
     expect(opener).toHaveFocus();
   });
 
+  it('returns focus to a pointer-activated opener that never received focus (Safari)', async () => {
+    render(<Harness />);
+    const opener = screen.getByRole('button', { name: 'open' });
+    // Safari: pointer activation focuses the nearest focusable container, not the button.
+    const container = opener.parentElement ?? document.body;
+    container.tabIndex = -1;
+    fireEvent.pointerDown(opener);
+    container.focus();
+    fireEvent.click(opener);
+    expect(opener).not.toHaveFocus();
+
+    const dialog = screen.getByRole('dialog', { hidden: true });
+    fireEvent(dialog, new Event('cancel', { cancelable: true }));
+    expect(opener).toHaveFocus();
+  });
+
   it('closes when the backdrop (the dialog element itself) is clicked', async () => {
     render(<Harness />);
     await userEvent.click(screen.getByRole('button', { name: 'open' }));
