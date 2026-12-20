@@ -1,7 +1,8 @@
 // @ts-check
 /**
  * 0001 — Initial content model (ROADMAP §4). Never edit once applied; add 0002-*.cjs instead.
- * Default locale en-CA (fr-CA has no fallback), so `defaultValue` is keyed by en-CA.
+ * Space locales: en-US (default, holds the Canadian English copy) and fr-CA (no fallback), so
+ * `defaultValue` is keyed by en-US. Keep in sync with `siteConfig.contentfulLocales`.
  *
  * Rich text: paragraph, text, list-item and table rows/cells are always allowed by Contentful;
  * `enabledNodeTypes` lists the additional block/inline nodes.
@@ -84,7 +85,7 @@ module.exports = function contentModel(migration) {
     .createField('noIndex')
     .name('Hide from search engines')
     .type('Boolean')
-    .defaultValue({ 'en-CA': false });
+    .defaultValue({ 'en-US': false });
 
   // siteSettings ----------------------------------------------------------------------------
   const siteSettings = contentType(
@@ -152,12 +153,12 @@ module.exports = function contentModel(migration) {
     .type('Symbol')
     .required(true)
     .validations([{ in: LAYOUT_VARIANTS }])
-    .defaultValue({ 'en-CA': 'wide-start' });
+    .defaultValue({ 'en-US': 'wide-start' });
   photograph
     .createField('crop')
     .name('Crop to layout ratio')
     .type('Boolean')
-    .defaultValue({ 'en-CA': false });
+    .defaultValue({ 'en-US': false });
   photograph.createField('focalPoint').name('Focal point ({"x":0–1,"y":0–1})').type('Object');
   photograph.createField('externalUrl').name('External URL').type('Symbol').validations([HTTPS]);
   photograph
@@ -166,7 +167,7 @@ module.exports = function contentModel(migration) {
     .type('Symbol')
     .required(true)
     .validations([{ in: ['unsplash', 'all-rights-reserved'] }])
-    .defaultValue({ 'en-CA': 'unsplash' });
+    .defaultValue({ 'en-US': 'unsplash' });
 
   // heroSection -----------------------------------------------------------------------------
   const hero = contentType(
