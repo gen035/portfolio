@@ -1,0 +1,256 @@
+{
+  "legalPageCollection": {
+    "items": [
+      {
+        "body": {
+          "json": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "This page explains how cookies are used on this website.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "unordered-list",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "list-item",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "paragraph",
+                        "data": {},
+                        "content": [
+                          {
+                            "nodeType": "text",
+                            "value": "Essential cookies: required for core website functionality.",
+                            "marks": [],
+                            "data": {}
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "nodeType": "list-item",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "paragraph",
+                        "data": {},
+                        "content": [
+                          {
+                            "nodeType": "text",
+                            "value": "Analytics cookies (Google Analytics): used only with your consent to measure visits and interactions.",
+                            "marks": [],
+                            "data": {}
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "You can accept or reject analytics cookies using the cookie banner. If you previously consented, you can clear your browser storage to reset your choice.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "effectiveDate": "2026-04-30T00:00:00.000Z",
+        "revisedDate": "2026-04-30T00:00:00.000Z",
+        "kind": "cookie",
+        "title": "Cookie Policy",
+        "seo": {
+          "ogImage": null,
+          "noIndex": false,
+          "title": "Cookie policy — Genevieve Perron Migneron",
+          "description": "Cookies and similar storage used on gen-migneron.com, and how to manage your choices."
+        }
+      },
+      {
+        "body": {
+          "json": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "This policy explains how personal information is handled on this website in compliance with Quebec Law 25.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "heading-2",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "What we collect",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "When you use the contact form, we collect the information you submit (name, email, subject, and message). We also collect aggregate website usage information through Google Analytics if you consent.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "heading-2",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Why we collect it",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Contact form data is used only to respond to your request. Analytics data is used to understand website traffic and improve content.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "heading-2",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Consent and cookies",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Non-essential analytics cookies are loaded only after explicit consent via the cookie banner. You can refuse analytics cookies without affecting core website access.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "heading-2",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Retention and protection",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Personal information is retained only as long as necessary for the stated purpose and is protected with reasonable security measures.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "heading-2",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Your rights",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "You may request access, correction, or deletion of your personal information, subject to applicable legal requirements.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "For privacy requests, use the contact page.",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "effectiveDate": "2026-04-30T00:00:00.000Z",
+        "revisedDate": "2026-04-30T00:00:00.000Z",
+        "kind": "privacy",
+        "title": "Privacy Policy",
+        "seo": {
+          "ogImage": null,
+          "noIndex": false,
+          "title": "Privacy policy — Genevieve Perron Migneron",
+          "description": "How personal information is collected, used and protected on gen-migneron.com."
+        }
+      }
+    ]
+  }
+}

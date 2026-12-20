@@ -1,0 +1,252 @@
+{
+  "siteSettings": {
+    "ownerName": "Genevieve Perron Migneron",
+    "jobTitle": "Chef d’équipe en développement logiciel II",
+    "resume": {
+      "url": "https://assets.ctfassets.net/hdmnhvumyvku/resume/8b7de2c8c54dbbce12d734393073dc39/genevieve_perron-migneron_fr.pdf",
+      "fileName": "genevieve_perron-migneron_fr.pdf"
+    },
+    "defaultSeo": {
+      "ogImage": null,
+      "noIndex": false,
+      "title": "Genevieve Perron Migneron — Développement et photographie",
+      "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie."
+    },
+    "socialLinksCollection": {
+      "items": [
+        {
+          "sys": {
+            "id": "social-github"
+          },
+          "platform": "github",
+          "label": "GitHub",
+          "url": "https://github.com/gen035"
+        },
+        {
+          "sys": {
+            "id": "social-instagram"
+          },
+          "platform": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gen035/"
+        },
+        {
+          "sys": {
+            "id": "social-unsplash"
+          },
+          "platform": "unsplash",
+          "label": "Unsplash",
+          "url": "https://unsplash.com/@gen035"
+        },
+        {
+          "sys": {
+            "id": "social-linkedin"
+          },
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/gen035/"
+        }
+      ]
+    }
+  },
+  "homePage": {
+    "seo": {
+      "ogImage": null,
+      "noIndex": false,
+      "title": "Genevieve Perron Migneron — Développement et photographie",
+      "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie."
+    },
+    "hero": {
+      "featuredPhotograph": null,
+      "heading": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Je développe pour le web, je dirige les gens qui le font, et je ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "photographie",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": " ce que je vois en rentrant.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "location": "Montréal",
+      "coordinates": "45.50° N, 73.57° W",
+      "bio": "Chef d’équipe en développement logiciel chez Ubisoft. Front-end dans l’âme — les détails que l’on ressent sans les remarquer, et les équipes qui s’en soucient.",
+      "resumeLabel": "Télécharger le CV",
+      "photographyLinkLabel": "Voir les photos"
+    },
+    "contact": {
+      "heading": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Dites ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "bonjour.",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "body": "Pour un poste, un projet ou une photo à utiliser — je lis tout.",
+      "drawerIntro": "Dites-m’en un peu plus sur ce que vous avez en tête. Je réponds habituellement en quelques jours.",
+      "successBody": "Votre message est en route. Je vous répondrai à l’adresse indiquée."
+    },
+    "engineering": {
+      "intro": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "La plupart du temps, je suis entre une revue de code et un un-à-un, à m’assurer que le bon travail sort et que les gens qui le font vont bien.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "heading": "Développement",
+      "detailsCollection": {
+        "items": [
+          {
+            "sys": {
+              "id": "detail-1"
+            },
+            "label": "Poste",
+            "values": ["Chef d’équipe en développement logiciel II, Ubisoft"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-2"
+            },
+            "label": "Basée à",
+            "values": ["Montréal, Canada"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-3"
+            },
+            "label": "Langues",
+            "values": ["English", "français"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-4"
+            },
+            "label": "Outils",
+            "values": ["JavaScript", "React", "Vue", "Flux de travail agentiques"],
+            "url": null
+          },
+          {
+            "sys": {
+              "id": "detail-5"
+            },
+            "label": "Code",
+            "values": ["github.com/gen035"],
+            "url": "https://github.com/gen035"
+          }
+        ]
+      }
+    },
+    "photography": {
+      "photographsCollection": {
+        "items": []
+      },
+      "intro": {
+        "json": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "L’autre moitié de ma façon de porter attention. Plusieurs de ces photos sont libres d’utilisation sur Unsplash — si l’une se retrouve dans votre projet, j’aimerais la voir.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "heading": "Photographie",
+      "linksCollection": {
+        "items": [
+          {
+            "sys": {
+              "id": "social-unsplash"
+            },
+            "platform": "unsplash",
+            "label": "Unsplash",
+            "url": "https://unsplash.com/@gen035"
+          },
+          {
+            "sys": {
+              "id": "social-instagram"
+            },
+            "platform": "instagram",
+            "label": "Instagram",
+            "url": "https://www.instagram.com/gen035/"
+          }
+        ]
+      }
+    }
+  }
+}
