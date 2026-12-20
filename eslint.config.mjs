@@ -23,6 +23,11 @@ export default defineConfig([
     },
   },
   {
+    // Playwright fixtures receive a `use` callback that is not a React hook.
+    files: ['e2e/**/*.ts'],
+    rules: { 'react-hooks/rules-of-hooks': 'off' },
+  },
+  {
     files: ['src/components/**/*.tsx', 'src/app/**/*.tsx'],
     ignores: ['**/*.test.tsx'],
     rules: {

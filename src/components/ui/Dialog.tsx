@@ -18,6 +18,29 @@ interface DialogProps {
   children: ReactNode;
 }
 
+/**
+ * Safari does not focus links and buttons on mouse click: `document.activeElement` is the body,
+ * or a focusable container such as `<main tabindex="-1">`. The control under the last
+ * pointer-down is then the opener.
+ */
+let lastPointerControl: HTMLElement | null = null;
+
+function rememberPointerControl(event: PointerEvent) {
+  lastPointerControl =
+    event.target instanceof Element
+      ? event.target.closest<HTMLElement>('a[href], button, [tabindex]')
+      : null;
+}
+
+function currentOpener(): HTMLElement | null {
+  const active = document.activeElement;
+  if (!(active instanceof HTMLElement)) return lastPointerControl;
+  if (lastPointerControl && active !== lastPointerControl && active.contains(lastPointerControl)) {
+    return lastPointerControl;
+  }
+  return active;
+}
+
 /** Native modal `<dialog>`: top layer, inert background, focus trap; restores focus on close. */
 export function Dialog({
   open,
@@ -38,11 +61,15 @@ export function Dialog({
   }, [onClose]);
 
   useEffect(() => {
+    document.addEventListener('pointerdown', rememberPointerControl, true);
+    return () => document.removeEventListener('pointerdown', rememberPointerControl, true);
+  }, []);
+
+  useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
     if (open && !dialog.open) {
-      openerRef.current =
-        document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      openerRef.current = currentOpener();
       dialog.showModal();
       initialFocusRef?.current?.focus();
     } else if (!open && dialog.open) {
