@@ -41,3 +41,11 @@ next-env.d.ts
 # Claude
 .claude/
 docs
+# playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# scratch
+/tmp/

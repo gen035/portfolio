@@ -1,0 +1,12 @@
+.next
+node_modules
+docs
+public
+package-lock.json
+test-results
+playwright-report
+src/lib/contentful/__generated__
+src/styles/tokens.css
+src/styles/_breakpoints.scss
+CLAUDE.md
+README.md
