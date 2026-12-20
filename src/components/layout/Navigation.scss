@@ -1,0 +1,32 @@
+.navigation__list {
+  display: flex;
+}
+
+.navigation--bar .navigation__list {
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.navigation--menu .navigation__list {
+  flex-direction: column;
+}
+
+.navigation__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--color-ink-2);
+  font-size: var(--text-nav);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--color-accent);
+  }
+}
+
+.navigation--menu .navigation__link {
+  width: 100%;
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  color: var(--color-ink);
+}
