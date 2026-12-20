@@ -83,15 +83,15 @@ describe('buildSeedEntries', () => {
     expect(ids.indexOf('detail-1')).toBeLessThan(ids.indexOf('engineeringSection'));
   });
 
-  it('localizes text per locale and keeps non-localized fields under en-CA only', () => {
+  it('localizes text per locale and keeps non-localized fields under en-US only', () => {
     const settings = byId.get('siteSettings')?.fields;
     expect(settings?.jobTitle).toEqual({
-      'en-CA': en.settings.jobTitle,
+      'en-US': en.settings.jobTitle,
       'fr-CA': fr.settings.jobTitle,
     });
-    expect(settings?.ownerName).toEqual({ 'en-CA': en.settings.ownerName });
+    expect(settings?.ownerName).toEqual({ 'en-US': en.settings.ownerName });
     expect(byId.get('detail-4')?.fields.values).toEqual({
-      'en-CA': en.home.engineering.details[3]?.values,
+      'en-US': en.home.engineering.details[3]?.values,
       'fr-CA': fr.home.engineering.details[3]?.values,
     });
   });
@@ -134,20 +134,20 @@ describe('Unsplash import mapping', () => {
   it('falls back from description to alt text for the title and cycles layout variants', () => {
     const entry = photographEntry(photo({}), 8);
     expect(entry.fields.title).toEqual({
-      'en-CA': 'a whale skeleton in a museum hall',
+      'en-US': 'a whale skeleton in a museum hall',
       'fr-CA': 'a whale skeleton in a museum hall',
     });
-    expect(entry.fields.year).toEqual({ 'en-CA': 2019 });
-    expect(entry.fields.layoutVariant).toEqual({ 'en-CA': 'narrow-end' });
+    expect(entry.fields.year).toEqual({ 'en-US': 2019 });
+    expect(entry.fields.layoutVariant).toEqual({ 'en-US': 'narrow-end' });
     expect(entry.fields.location).toEqual({
-      'en-CA': 'London, United Kingdom',
+      'en-US': 'London, United Kingdom',
       'fr-CA': 'London, United Kingdom',
     });
   });
 
   it('truncates alt text to 250 characters and omits a missing location', () => {
     const entry = photographEntry(photo({ alt_description: 'x'.repeat(300), location: null }), 0);
-    expect(entry.fields.altText).toEqual({ 'en-CA': 'x'.repeat(250), 'fr-CA': 'x'.repeat(250) });
+    expect(entry.fields.altText).toEqual({ 'en-US': 'x'.repeat(250), 'fr-CA': 'x'.repeat(250) });
     expect(entry.fields).not.toHaveProperty('location');
   });
 

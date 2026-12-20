@@ -186,6 +186,7 @@ Support localized titles, alt text and descriptions, location, year, display ord
 | Privacy | `/en/privacy-policy` | `/fr/politique-de-confidentialite` |
 | Cookies | `/en/cookie-policy` | `/fr/politique-de-temoins` |
 
+- Contentful locale codes are `en-US` (space default, holds the Canadian English copy) and `fr-CA` (no fallback). The site only distinguishes `en` and `fr`; `src/config/site.ts` maps app locales to Contentful codes.
 - Use next-intl with localized routes. Preserve the current page and section on language change. Respect explicit selection. Set HTML language, locale-aware formatting, canonical URLs and alternate language links. Keep both versions indexable.
 - Use localized fields and Rich Text for editorial copy, links and inline emphasis. Support localized resumes and media. Never assume accented words occupy the same position in both languages.
 - Store shared labels in a dedicated localized Contentful JSON dictionary loaded as translations. Avoid individual entries or content types for each label. Namespace keys such as `common.close`, `navigation.openMenu`, `contact.submit`, `validation.invalidEmail`, `cookies.rejectAll` and `accessibility.externalLink`.

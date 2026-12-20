@@ -5,7 +5,8 @@ export const siteConfig = {
   url: clientEnv.NEXT_PUBLIC_SITE_URL.replace(/\/$/, ''),
   /** Fallback only (error pages when content fails entirely); the visible name comes from the CMS. */
   ownerName: 'Genevieve Perron Migneron',
-  contentfulLocales: { en: 'en-CA', fr: 'fr-CA' },
+  /** Contentful locale codes (space default en-US stores the Canadian English copy). */
+  contentfulLocales: { en: 'en-US', fr: 'fr-CA' },
   htmlLang: { en: 'en-CA', fr: 'fr-CA' },
   ogLocale: { en: 'en_CA', fr: 'fr_CA' },
   timeZone: 'America/Toronto',
