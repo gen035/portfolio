@@ -1,6 +1,8 @@
 import { defineConfig, devices } from '@playwright/test';
 
-const PORT = 3000;
+// Dedicated port, never a reused server: a dev server on :3000 (or another session's) would
+// otherwise be tested instead of this production build.
+const PORT = Number(process.env.E2E_PORT ?? 3100);
 const baseURL = `http://localhost:${PORT}`;
 
 export default defineConfig({
@@ -11,9 +13,9 @@ export default defineConfig({
   reporter: process.env.CI ? 'github' : 'list',
   use: { baseURL, trace: 'retain-on-failure' },
   webServer: {
-    command: 'npm run build && npm run start',
+    command: `npm run build && npm run start -- --port ${PORT}`,
     port: PORT,
-    reuseExistingServer: !process.env.CI,
+    reuseExistingServer: false,
     timeout: 240_000,
     env: {
       CONTENT_SOURCE: 'snapshot',
