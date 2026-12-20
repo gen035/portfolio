@@ -21,7 +21,8 @@ export function SectionDivider({ className }: { className?: string }) {
 
 /**
  * Numbered home-page part (mockup `section.part`): ink top rule, index + heading in an offset
- * `1fr 2fr` head grid from md, then the section body.
+ * `1fr 2fr` head grid from md, then the section body. Without `heading` (contact part) the body
+ * lays out the index itself and must render an element with id `${id}-heading`.
  */
 export function Section({
   id,
@@ -32,7 +33,7 @@ export function Section({
   /** Anchor target; identical in both locales so language switches keep `#id`. */
   id: string;
   index: number;
-  heading: ReactNode;
+  heading?: ReactNode;
   children: ReactNode;
 }) {
   const headingId = `${id}-heading`;
@@ -40,12 +41,14 @@ export function Section({
     <section id={id} aria-labelledby={headingId} className="section">
       <Container>
         <div className="section__inner">
-          <div className="section__head">
-            <SectionIndex number={index} />
-            <Heading level={2} id={headingId}>
-              {heading}
-            </Heading>
-          </div>
+          {heading === undefined ? null : (
+            <div className="section__head">
+              <SectionIndex number={index} />
+              <Heading level={2} id={headingId}>
+                {heading}
+              </Heading>
+            </div>
+          )}
           {children}
         </div>
       </Container>
