@@ -1,0 +1,22 @@
+.cookie-category {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-block: 1rem;
+  border-block-start: var(--border-hairline) solid var(--color-rule);
+}
+
+.cookie-category__name {
+  font-weight: var(--font-weight-medium);
+}
+
+.cookie-category__description {
+  color: var(--color-ink-2);
+  font-size: 0.9375rem;
+}
+
+.cookie-category__always {
+  flex: none;
+  color: var(--color-muted);
+}

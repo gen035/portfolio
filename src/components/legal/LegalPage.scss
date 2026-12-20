@@ -1,0 +1,33 @@
+.legal-page {
+  padding-block: var(--spacing-hero-top) var(--spacing-section-bottom);
+}
+
+.legal-page__header {
+  margin-block-end: 2.5rem;
+  padding-block-end: 1.5rem;
+  border-block-end: var(--border-hairline) solid var(--color-ink);
+}
+
+.legal-page__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-heading-l);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--text-heading-l--line-height);
+  letter-spacing: var(--text-heading-l--letter-spacing);
+  text-wrap: balance;
+}
+
+.legal-page__dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin-block-start: 1rem;
+  color: var(--color-muted);
+}
+
+.legal-page__appendix {
+  display: grid;
+  gap: 1.5rem;
+  justify-items: start;
+  margin-block-start: 3rem;
+}

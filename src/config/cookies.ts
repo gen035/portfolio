@@ -87,7 +87,16 @@ export const cookieRegistry = [
   },
 ] as const satisfies readonly CookieRegistryEntry[];
 
+/**
+ * Categories and storage types actually registered. UI copy (`cookies.categories.*`,
+ * `cookies.storageTypes.*`) is typed against these, so registering a new one without
+ * bilingual copy fails type checking.
+ */
+export type RegisteredCategory = (typeof cookieRegistry)[number]['category'];
+export type RegisteredStorageType = (typeof cookieRegistry)[number]['storageType'];
+
 /** Categories with at least one registry entry, in display order. */
-export const usedCookieCategories: readonly CookieCategory[] = COOKIE_CATEGORIES.filter(
-  (category) => cookieRegistry.some((entry) => entry.category === category),
+export const usedCookieCategories: readonly RegisteredCategory[] = COOKIE_CATEGORIES.filter(
+  (category): category is RegisteredCategory =>
+    cookieRegistry.some((entry) => entry.category === category),
 );
