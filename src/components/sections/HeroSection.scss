@@ -1,0 +1,37 @@
+@use 'breakpoints' as bp;
+
+.hero {
+  padding-block: var(--spacing-hero-top) var(--spacing-hero-bottom);
+}
+
+.hero__grid {
+  display: grid;
+  gap: var(--spacing-hero-gap);
+
+  @include bp.up(md) {
+    grid-template-columns: 1.35fr 1fr;
+    align-items: end;
+  }
+}
+
+.hero__eyebrow {
+  margin-block-end: 1.75rem;
+}
+
+.hero__heading {
+  margin-block-end: 2rem;
+}
+
+.hero__bio {
+  max-width: var(--measure-hero);
+  margin-block-end: 2.25rem;
+  color: var(--color-ink-2);
+  font-size: var(--text-lead);
+  text-wrap: pretty;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
