@@ -1,0 +1,28 @@
+.photograph {
+  margin: 0;
+}
+
+.photograph__trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+
+  &:focus-visible {
+    outline-offset: 0.25rem;
+  }
+}
+
+.photograph__frame {
+  transition: filter 0.4s var(--motion-ease);
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.photograph__trigger:hover .photograph__frame {
+  filter: contrast(1.06) saturate(1.08);
+}
