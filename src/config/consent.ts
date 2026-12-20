@@ -25,4 +25,6 @@ export interface ConsentRecord {
   decidedAt: string;
   expiresAt: string;
   categories: Record<OptionalConsentCategory, boolean>;
+  /** COOKIE_POLICY_VERSION shown when the choice was made (accountability; never re-prompts). */
+  cookiePolicyVersion?: string;
 }

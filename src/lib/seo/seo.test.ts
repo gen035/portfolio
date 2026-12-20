@@ -1,11 +1,11 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 import siteFr from '@/content/snapshot/site.fr.json';
-import { SiteContentSchema } from '@/types/content';
+import { ContentSnapshotSchema } from '@/types/content';
 import { profilePageJsonLd, serializeJsonLd } from './jsonld';
 import { buildMetadata } from './metadata';
 
-const content = SiteContentSchema.parse(siteFr);
+const content = ContentSnapshotSchema.parse(siteFr);
 
 describe('buildMetadata', () => {
   it('builds canonical and hreflang alternates for the French home page', () => {

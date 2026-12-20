@@ -6,7 +6,7 @@ import { renderToString } from 'react-dom/server';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type * as EnvModule from '@/config/env';
 import type { ClientEnv } from '@/config/env';
-import { CONSENT_STORAGE_KEY } from '@/config/consent';
+import { CONSENT_STORAGE_KEY, COOKIE_POLICY_VERSION } from '@/config/consent';
 import messagesEn from '@/content/snapshot/messages.en.json';
 import { renderWithIntl } from '@/test/render';
 import { ConsentProvider, useConsent } from './ConsentProvider';
@@ -159,6 +159,7 @@ describe('ConsentProvider', () => {
       decidedAt: '2027-01-15T12:00:00.000Z',
       expiresAt: '2028-01-15T12:00:00.000Z',
       categories: { analytics: true },
+      cookiePolicyVersion: COOKIE_POLICY_VERSION,
     });
   });
 

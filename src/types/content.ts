@@ -179,12 +179,18 @@ export const LegalPageSchema = z.object({
 });
 export type LegalPage = z.infer<typeof LegalPageSchema>;
 
+/** Everything the layout and home page need. Legal pages are fetched and fall back separately. */
 export const SiteContentSchema = z.object({
   settings: SiteSettingsSchema,
   home: HomePageSchema,
+});
+export type SiteContent = z.infer<typeof SiteContentSchema>;
+
+/** Shape of `src/content/snapshot/site.<locale>.json`: site content plus both legal pages. */
+export const ContentSnapshotSchema = SiteContentSchema.extend({
   legal: z.object({
     privacy: LegalPageSchema.extend({ kind: z.literal('privacy') }),
     cookie: LegalPageSchema.extend({ kind: z.literal('cookie') }),
   }),
 });
-export type SiteContent = z.infer<typeof SiteContentSchema>;
+export type ContentSnapshot = z.infer<typeof ContentSnapshotSchema>;

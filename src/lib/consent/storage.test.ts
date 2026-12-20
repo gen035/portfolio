@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { CONSENT_STORAGE_KEY } from '@/config/consent';
+import { CONSENT_STORAGE_KEY, COOKIE_POLICY_VERSION } from '@/config/consent';
 import { clearLegacyConsent, readConsent, writeConsent } from './storage';
 
 const NOW = new Date('2027-01-15T12:00:00.000Z');
@@ -46,6 +46,7 @@ describe('writeConsent', () => {
       decidedAt: '2027-01-15T12:00:00.000Z',
       expiresAt: '2028-01-15T12:00:00.000Z',
       categories: { analytics: false },
+      cookiePolicyVersion: COOKIE_POLICY_VERSION,
     });
     expect(readConsent(NOW)?.categories.analytics).toBe(false);
   });

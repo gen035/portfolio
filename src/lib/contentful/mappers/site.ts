@@ -7,6 +7,8 @@ import {
   SiteContentSchema,
   SocialLinkSchema,
   type ImageAsset,
+  type LegalKind,
+  type LegalPage,
   type Orientation,
   type SiteContent,
 } from '@/types/content';
@@ -106,20 +108,29 @@ const nonNull = <T>(value: T | null): value is T => value !== null;
 
 const calendarDate = (value: string | null | undefined) => value?.slice(0, 10);
 
-/** Maps both query results to the validated domain model; throws ContentMappingError. */
-export function mapSiteContent(site: SiteQuery, legal: LegalPagesQuery): SiteContent {
+/** One validated legal page; throws ContentMappingError(`legal.<kind>`) if missing or invalid. */
+export function mapLegalPage(legal: LegalPagesQuery, kind: LegalKind): LegalPage {
+  const page = (legal.legalPageCollection?.items ?? [])
+    .filter(nonNull)
+    .find((item) => item.kind === kind);
+  const result = LegalPageSchema.safeParse(
+    page && {
+      kind: opt(page.kind),
+      title: opt(page.title),
+      body: opt(page.body?.json),
+      effectiveDate: calendarDate(page.effectiveDate),
+      revisedDate: calendarDate(page.revisedDate),
+      seo: seo(page.seo),
+    },
+  );
+  if (!result.success) throw new ContentMappingError(`legal.${kind}`);
+  return result.data;
+}
+
+/** Maps the site query to the validated domain model; throws ContentMappingError. */
+export function mapSiteContent(site: SiteQuery): SiteContent {
   const settings = site.siteSettings;
   const home = site.homePage;
-  const legalPages = (legal.legalPageCollection?.items ?? []).filter(nonNull).map((page) => ({
-    kind: opt(page.kind),
-    title: opt(page.title),
-    body: opt(page.body?.json),
-    effectiveDate: calendarDate(page.effectiveDate),
-    revisedDate: calendarDate(page.revisedDate),
-    seo: seo(page.seo),
-  }));
-  const legalOf = (kind: 'privacy' | 'cookie') =>
-    LegalPageSchema.safeParse(legalPages.find((page) => page.kind === kind)).data;
 
   const raw = {
     settings: settings && {
@@ -181,7 +192,6 @@ export function mapSiteContent(site: SiteQuery, legal: LegalPagesQuery): SiteCon
         successBody: opt(home.contact.successBody),
       },
     },
-    legal: { privacy: legalOf('privacy'), cookie: legalOf('cookie') },
   };
 
   const result = SiteContentSchema.safeParse(raw);

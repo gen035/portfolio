@@ -4,7 +4,7 @@ import messagesEn from '@/content/snapshot/messages.en.json';
 import messagesFr from '@/content/snapshot/messages.fr.json';
 import siteEn from '@/content/snapshot/site.en.json';
 import siteFr from '@/content/snapshot/site.fr.json';
-import { SiteContentSchema } from '@/types/content';
+import { ContentSnapshotSchema } from '@/types/content';
 import { ensureAsset } from './lib/assets';
 import { createCmaClient, publishAsset, publishEntry, runScript, upsertEntry } from './lib/client';
 import { cmaEnv } from './lib/env';
@@ -17,8 +17,8 @@ const publicFile = (name: string) =>
 runScript(async () => {
   const env = cmaEnv();
   const client = createCmaClient(env);
-  const en = SiteContentSchema.parse(siteEn);
-  const fr = SiteContentSchema.parse(siteFr);
+  const en = ContentSnapshotSchema.parse(siteEn);
+  const fr = ContentSnapshotSchema.parse(siteFr);
 
   const resumeFiles = { [EN]: en.settings.resume.fileName, [FR]: fr.settings.resume.fileName };
   const { asset: resume, change: resumeChange } = await ensureAsset(client, {

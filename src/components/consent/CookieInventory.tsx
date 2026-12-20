@@ -26,7 +26,7 @@ export function CookieInventory() {
         {usedCookieCategories.map((category) => (
           <tbody key={category}>
             <tr>
-              <th scope="colgroup" colSpan={5} className="cookie-inventory__category">
+              <th scope="rowgroup" colSpan={5} className="cookie-inventory__category">
                 {t(`cookies.categories.${category}.name`)}
               </th>
             </tr>

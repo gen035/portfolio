@@ -5,7 +5,7 @@ import { LegalPage } from '@/components/legal/LegalPage';
 import type * as EnvModule from '@/config/env';
 import { CONSENT_STORAGE_KEY } from '@/config/consent';
 import siteFr from '@/content/snapshot/site.fr.json';
-import { SiteContentSchema } from '@/types/content';
+import { ContentSnapshotSchema } from '@/types/content';
 import { renderWithIntl } from '@/test/render';
 import { ConsentProvider } from './ConsentProvider';
 import { CookieBanner } from './CookieBanner';
@@ -84,14 +84,14 @@ describe('CookieInventory', () => {
     expect(gaRow).not.toBeNull();
     expect(within(gaRow as HTMLElement).getByText(duration)).toBeInTheDocument();
     expect(screen.getByText('_ga_*')).toBeInTheDocument();
-    expect(screen.getByRole('columnheader', { name: necessary })).toBeInTheDocument();
+    expect(screen.getByRole('rowheader', { name: necessary })).toBeInTheDocument();
     expect(screen.queryByText(/Functional|Fonctionnels|Marketing/)).toBeNull();
   });
 });
 
 describe('LegalPage', () => {
   it('formats calendar dates in French without shifting the day', () => {
-    const page = SiteContentSchema.parse(siteFr).legal.cookie;
+    const page = ContentSnapshotSchema.parse(siteFr).legal.cookie;
     renderWithIntl(
       <LegalPage page={{ ...page, effectiveDate: '2026-04-30', revisedDate: '2026-12-01' }} />,
       { locale: 'fr' },

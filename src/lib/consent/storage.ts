@@ -3,6 +3,7 @@ import {
   CONSENT_MAX_AGE_DAYS,
   CONSENT_STORAGE_KEY,
   CONSENT_VERSION,
+  COOKIE_POLICY_VERSION,
   LEGACY_CONSENT_KEYS,
   type ConsentRecord,
 } from '@/config/consent';
@@ -14,6 +15,7 @@ const consentRecordSchema = z.object({
   decidedAt: z.iso.datetime(),
   expiresAt: z.iso.datetime(),
   categories: z.object({ analytics: z.boolean() }),
+  cookiePolicyVersion: z.string().optional(),
 }) satisfies z.ZodType<ConsentRecord>;
 
 export type ConsentCategories = ConsentRecord['categories'];
@@ -87,6 +89,7 @@ export function writeConsent(categories: ConsentCategories, now: Date = new Date
     decidedAt: now.toISOString(),
     expiresAt: new Date(now.getTime() + CONSENT_MAX_AGE_DAYS * DAY_MS).toISOString(),
     categories: { ...categories },
+    cookiePolicyVersion: COOKIE_POLICY_VERSION,
   };
   const raw = JSON.stringify(record);
   try {

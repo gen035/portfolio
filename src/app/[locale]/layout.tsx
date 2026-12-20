@@ -21,6 +21,9 @@ import { getSiteContent } from '@/lib/content';
 import '@/styles/globals.css';
 import { fontVariables } from '@/styles/fonts';
 
+/** Webhooks revalidate on publish; this daily regeneration recovers pages served from the snapshot. */
+export const revalidate = 86400;
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -48,6 +51,8 @@ export default async function LocaleLayout({
           <ConsentProvider>
             <ContactDialogProvider>
               <SkipLink />
+              {/* Early in reading order so keyboard users reach the choice first; shown at the bottom. */}
+              <CookieBanner />
               <SiteHeader
                 ownerName={settings.ownerName}
                 contact={
@@ -68,7 +73,6 @@ export default async function LocaleLayout({
                 intro={home.contact.drawerIntro}
                 successBody={home.contact.successBody}
               />
-              <CookieBanner />
               <CookiePreferences />
               <AnalyticsLoader />
               <AnalyticsPageViews />

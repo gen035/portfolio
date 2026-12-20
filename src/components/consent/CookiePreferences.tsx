@@ -30,7 +30,10 @@ export function CookiePreferences() {
 
 function PreferencesForm({ titleId }: { titleId: string }) {
   const t = useTranslations();
-  const { analytics, save, closePreferences } = useConsent();
+  const { analytics, available, save, closePreferences } = useConsent();
+  const categories = available
+    ? usedCookieCategories
+    : usedCookieCategories.filter((category) => category === 'necessary');
   const [analyticsChoice, setAnalyticsChoice] = useState(analytics);
 
   return (
@@ -48,7 +51,7 @@ function PreferencesForm({ titleId }: { titleId: string }) {
         </button>
       </div>
       <p className="cookie-preferences__intro">{t('cookies.preferencesIntro')}</p>
-      {usedCookieCategories.map((category) => (
+      {categories.map((category) => (
         <CookieCategory
           key={category}
           category={category}

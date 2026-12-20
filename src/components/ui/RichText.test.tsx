@@ -85,6 +85,56 @@ describe('RichText', () => {
   });
 });
 
+describe('RichText safety and structure', () => {
+  it('renders unsafe link schemes as plain text', () => {
+    const document = doc({
+      nodeType: BLOCKS.PARAGRAPH,
+      data: {},
+      content: [
+        {
+          nodeType: INLINES.HYPERLINK,
+          data: { uri: 'javascript:alert(1)' },
+          content: [text('click')],
+        },
+      ],
+    });
+    renderWithIntl(<RichText document={document} variant="prose" />);
+    expect(screen.getByText('click').closest('a')).toBeNull();
+  });
+
+  it('separates inline paragraphs with a space', () => {
+    const document = doc(
+      { nodeType: BLOCKS.PARAGRAPH, data: {}, content: [text('First.')] },
+      { nodeType: BLOCKS.PARAGRAPH, data: {}, content: [text('Second.')] },
+    );
+    renderWithIntl(
+      <p data-testid="lede">
+        <RichText document={document} variant="inline" />
+      </p>,
+    );
+    expect(screen.getByTestId('lede')).toHaveTextContent('First. Second.');
+  });
+
+  it('puts a leading header-cell row in thead', () => {
+    const cell = (nodeType: BLOCKS.TABLE_CELL | BLOCKS.TABLE_HEADER_CELL, value: string) => ({
+      nodeType,
+      data: {},
+      content: [{ nodeType: BLOCKS.PARAGRAPH, data: {}, content: [text(value)] }],
+    });
+    const document = doc({
+      nodeType: BLOCKS.TABLE,
+      data: {},
+      content: [
+        { nodeType: BLOCKS.TABLE_ROW, data: {}, content: [cell(BLOCKS.TABLE_HEADER_CELL, 'Name')] },
+        { nodeType: BLOCKS.TABLE_ROW, data: {}, content: [cell(BLOCKS.TABLE_CELL, '_ga')] },
+      ],
+    });
+    const { container } = renderWithIntl(<RichText document={document} variant="prose" />);
+    expect(container.querySelector('thead')).toHaveTextContent('Name');
+    expect(container.querySelector('tbody')).toHaveTextContent('_ga');
+  });
+});
+
 describe('SocialLinks', () => {
   it('renders one external link per profile in content order', () => {
     renderWithIntl(<SocialLinks links={content.settings.socialLinks} placement="footer" />);
