@@ -1,14 +1,19 @@
 import { useTranslations } from 'next-intl';
+import { useId } from 'react';
 import { cookieRegistry, usedCookieCategories } from '@/config/cookies';
 import './CookieInventory.scss';
 
 /** Bilingual inventory generated from `src/config/cookies.ts`, grouped by category. */
 export function CookieInventory() {
   const t = useTranslations();
+  const captionId = useId();
   return (
-    <div className="cookie-inventory">
+    // Horizontally scrollable on small screens, so it must be reachable by keyboard.
+    <div className="cookie-inventory" role="region" aria-labelledby={captionId} tabIndex={0}>
       <table className="cookie-inventory__table">
-        <caption className="cookie-inventory__caption">{t('cookies.inventory.heading')}</caption>
+        <caption id={captionId} className="cookie-inventory__caption">
+          {t('cookies.inventory.heading')}
+        </caption>
         <thead>
           <tr>
             <th scope="col">{t('cookies.inventory.name')}</th>

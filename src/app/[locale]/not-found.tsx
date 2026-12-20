@@ -8,6 +8,8 @@ export default async function NotFound() {
   const t = await getTranslations('notFound');
   return (
     <Container className="py-section-bottom">
+      {/* React hoists <title> into <head>; not-found pages have no generateMetadata. */}
+      <title>{t('title')}</title>
       <DisplayText as="h1" size="m">
         {t('title')}
       </DisplayText>

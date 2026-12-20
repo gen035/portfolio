@@ -31,7 +31,10 @@ html:has(.dialog[open]) {
   width: 100%;
   max-width: min(68.75rem, 92vw);
   margin: auto;
-  background: transparent;
+  padding: clamp(0.75rem, 2vw, 1.25rem);
+
+  // Opaque so caption contrast does not depend on the backdrop (and is testable).
+  background: var(--color-ink);
   color: var(--color-paper);
 
   &::backdrop {
