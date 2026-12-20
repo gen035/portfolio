@@ -1,0 +1,20 @@
+@use 'breakpoints' as bp;
+
+.mobile-navigation {
+  @include bp.up(md) {
+    display: none;
+  }
+}
+
+.mobile-navigation__panel {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline: 0;
+  padding: 1rem var(--spacing-page-x) 1.5rem;
+  border-block-end: var(--border-hairline) solid var(--color-rule);
+  background: var(--color-paper);
+
+  &[hidden] {
+    display: none;
+  }
+}

@@ -1,0 +1,28 @@
+.language-switcher {
+  display: flex;
+  gap: 0.125rem;
+  padding: 0.125rem;
+  border: var(--border-hairline) solid var(--color-rule);
+  border-radius: var(--radius-pill);
+}
+
+.language-switcher__button {
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  padding: 0.375rem 0.5625rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-meta-s);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--text-meta-s--letter-spacing);
+  line-height: 1;
+  cursor: pointer;
+
+  &[aria-pressed='true'] {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+}

@@ -1,0 +1,22 @@
+@use 'breakpoints' as bp;
+
+.site-logo {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-decoration: none;
+
+  @include bp.up(sm) {
+    font-size: var(--text-wordmark);
+  }
+}
+
+.site-logo__rest {
+  display: none;
+  color: var(--color-muted);
+
+  @include bp.up(sm) {
+    display: inline;
+  }
+}
