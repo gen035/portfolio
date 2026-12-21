@@ -4,7 +4,7 @@ import { getPathname } from '@/i18n/navigation';
 import { routing, type AppLocale, type AppPathname } from '@/i18n/routing';
 import type { Seo } from '@/types/content';
 
-const DEFAULT_OG_IMAGE = { url: '/og.jpg', width: 1200, height: 630 } as const;
+const DEFAULT_OG_IMAGE = { url: '/og-image.png', width: 1200, height: 630 } as const;
 
 /** Absolute, locale-prefixed URL for an internal pathname (no trailing slash). */
 export function absoluteUrl(locale: AppLocale, pathname: AppPathname): string {
