@@ -12,6 +12,12 @@ const REGISTERED = {
   indexedDB: [] as RegExp[],
 };
 
+/**
+ * Contentful's image CDN delivers the photographs to every visitor. It is disclosed in both policies
+ * (images delivered by Contentful) and sets no storage; every other third-party host is gated.
+ */
+const CONTENT_DELIVERY_HOSTS: Record<string, true> = { 'images.ctfassets.net': true };
+
 type Inventory = Record<keyof typeof REGISTERED, string[]>;
 
 async function inventory(page: Page, context: BrowserContext): Promise<Inventory> {
@@ -54,10 +60,11 @@ test('storage, requests and CSP across consent states', async ({ page, context, 
   const hosts = new Set<string>();
   page.on('request', (request) => {
     const url = new URL(request.url());
-    if (url.protocol.startsWith('http') && url.origin !== origin) hosts.add(url.host);
+    const thirdParty = url.protocol.startsWith('http') && url.origin !== origin;
+    if (thirdParty && !CONTENT_DELIVERY_HOSTS[url.host]) hosts.add(url.host);
   });
 
-  // 1. Before any decision: no third-party request, no storage at all.
+  // 1. Before any decision: no third-party request besides content delivery, no storage at all.
   await page.goto('/en');
   await page.waitForLoadState('networkidle');
   expect([...hosts], 'third-party hosts before consent').toEqual([]);

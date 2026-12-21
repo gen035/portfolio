@@ -16,7 +16,7 @@ describe('HeroSection', () => {
     expect(heading.querySelector('em')).toHaveTextContent('photographie');
 
     const resume = screen.getByRole('link', { name: `${content.home.hero.resumeLabel} (PDF)` });
-    expect(resume).toHaveAttribute('href', '/genevieve_perron-migneron_fr.pdf');
+    expect(resume.getAttribute('href')).toMatch(/\/genevieve_perron-migneron_fr\.pdf$/);
     expect(
       screen.getByRole('link', { name: content.home.hero.photographyLinkLabel }),
     ).toHaveAttribute('href', '#photography');

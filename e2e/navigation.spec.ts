@@ -73,7 +73,7 @@ test.describe('home page', () => {
     test(`résumé link serves the ${locale} PDF`, async ({ page, request }) => {
       await page.goto(`/${locale}`);
       const href = await page.getByRole('link', { name }).getAttribute('href');
-      expect(href).toBe(`/genevieve_perron-migneron_${locale}.pdf`);
+      expect(href).toMatch(new RegExp(`/genevieve_perron-migneron_${locale}\\.pdf$`));
       const pdf = await request.get(href ?? '');
       expect(pdf.status()).toBe(200);
       expect(pdf.headers()['content-type']).toContain('application/pdf');

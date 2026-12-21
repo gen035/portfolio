@@ -60,11 +60,22 @@ describe('profilePageJsonLd', () => {
   });
 
   it('lists the featured photo once and links images to the person', () => {
-    const graph = profilePageJsonLd(content, 'fr')['@graph'];
+    const featured = content.home.hero.featuredPhotograph;
+    const local = {
+      ...content,
+      home: {
+        ...content.home,
+        hero: {
+          ...content.home.hero,
+          featuredPhotograph: { ...featured, image: { ...featured.image, url: '/og.jpg' } },
+        },
+      },
+    };
+    const graph = profilePageJsonLd(local, 'fr')['@graph'];
     const images = graph.filter((node) => node['@type'] === 'ImageObject');
     expect(images).toHaveLength(1 + content.home.photography.photographs.length);
     expect(images[0]).toMatchObject({
-      contentUrl: 'https://www.gen-migneron.com/background.jpg',
+      contentUrl: 'https://www.gen-migneron.com/og.jpg',
       creator: { '@id': 'https://www.gen-migneron.com/#person' },
       license: 'https://unsplash.com/license',
     });

@@ -89,9 +89,9 @@
         "title": "Hintze Hall",
         "altText": "Blue whale skeleton suspended in Hintze Hall, Natural History Museum, London",
         "image": {
-          "url": "/background.jpg",
-          "width": 2000,
-          "height": 1333,
+          "url": "/og.jpg",
+          "width": 1200,
+          "height": 630,
           "contentType": "image/jpeg"
         },
         "orientation": "landscape",
@@ -175,9 +175,9 @@
           "title": "Photograph 01",
           "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
@@ -205,9 +205,9 @@
           "title": "Photograph 03",
           "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
@@ -235,9 +235,9 @@
           "title": "Photograph 05",
           "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
@@ -265,9 +265,9 @@
           "title": "Photograph 07",
           "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",

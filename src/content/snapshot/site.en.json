@@ -3,7 +3,7 @@
     "ownerName": "Genevieve Perron Migneron",
     "jobTitle": "Software Development Team Lead II",
     "resume": {
-      "url": "/genevieve_perron-migneron_en.pdf",
+      "url": "https://assets.ctfassets.net/hdmnhvumyvku/resume/15817a81aa90309a17e8e8206368d49e/genevieve_perron-migneron_en.pdf",
       "fileName": "genevieve_perron-migneron_en.pdf"
     },
     "socialLinks": [
@@ -48,57 +48,58 @@
       "location": "Montréal",
       "coordinates": "45.50° N, 73.57° W",
       "heading": {
-        "nodeType": "document",
         "data": {},
         "content": [
           {
-            "nodeType": "paragraph",
             "data": {},
             "content": [
               {
-                "nodeType": "text",
-                "value": "I build for the web, lead the people who do, and ",
+                "data": {},
                 "marks": [],
-                "data": {}
+                "value": "I build for the web, lead the people who do, and ",
+                "nodeType": "text"
               },
               {
-                "nodeType": "text",
-                "value": "photograph",
+                "data": {},
                 "marks": [
                   {
                     "type": "italic"
                   }
                 ],
-                "data": {}
+                "value": "photograph",
+                "nodeType": "text"
               },
               {
-                "nodeType": "text",
-                "value": " what I see on the way home.",
+                "data": {},
                 "marks": [],
-                "data": {}
+                "value": " what I see on the way home.",
+                "nodeType": "text"
               }
-            ]
+            ],
+            "nodeType": "paragraph"
           }
-        ]
+        ],
+        "nodeType": "document"
       },
       "bio": "Software development team lead at Ubisoft. Front-end at heart — I care about the details users feel but never notice, and the teams that sweat them.",
       "resumeLabel": "Download résumé",
       "photographyLinkLabel": "See photographs",
       "featuredPhotograph": {
-        "id": "photo-featured",
-        "title": "Hintze Hall",
-        "altText": "Blue whale skeleton suspended in Hintze Hall, Natural History Museum, London",
+        "id": "photo-vXZ_lC0XN4c",
+        "title": "Let me help",
+        "altText": "two brown horses on field",
+        "year": 2017,
         "image": {
-          "url": "/background.jpg",
-          "width": 2000,
-          "height": 1333,
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-vXZ_lC0XN4c/4af2a38251196b6137ca91f5b19d1755/vXZ_lC0XN4c.jpg",
+          "width": 3200,
+          "height": 2133,
           "contentType": "image/jpeg"
         },
         "orientation": "landscape",
-        "layoutVariant": "wide-start",
+        "layoutVariant": "slim-end",
         "crop": false,
-        "license": "unsplash",
-        "location": "London"
+        "externalUrl": "https://unsplash.com/photos/two-brown-horses-on-field-vXZ_lC0XN4c",
+        "license": "unsplash"
       }
     },
     "engineering": {
@@ -153,22 +154,22 @@
     "photography": {
       "heading": "Photography",
       "intro": {
-        "nodeType": "document",
         "data": {},
         "content": [
           {
-            "nodeType": "paragraph",
             "data": {},
             "content": [
               {
-                "nodeType": "text",
-                "value": "The other half of how I pay attention. Several of these are free to use on Unsplash — if one ends up in your project, I’d love to see it.",
+                "data": {},
                 "marks": [],
-                "data": {}
+                "value": "The other half of how I pay attention. Several of these are free to use on Unsplash — if one ends up in your project, I’d love to see it.",
+                "nodeType": "text"
               }
-            ]
+            ],
+            "nodeType": "paragraph"
           }
-        ]
+        ],
+        "nodeType": "document"
       },
       "links": [
         {
@@ -186,108 +187,122 @@
       ],
       "photographs": [
         {
-          "id": "photo-placeholder-01",
-          "title": "Photograph 01",
-          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "id": "photo-3lMklr-CWZQ",
+          "title": "A large building with many windows and people walking around",
+          "altText": "A large building with many windows and people walking around",
+          "year": 2024,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-3lMklr-CWZQ/99650dee9f715d90077a51253091c0b0/3lMklr-CWZQ.jpg",
+            "width": 3200,
+            "height": 2133,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "wide-start",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-many-windows-and-people-walking-around-3lMklr-CWZQ",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-02",
-          "title": "Photograph 02",
-          "altText": "Illustration of a hand on a laptop surrounded by technology icons",
+          "id": "photo-VeqNYxZQlro",
+          "title": "a large building with a neon sign on the side of it",
+          "altText": "a large building with a neon sign on the side of it",
+          "year": 2023,
           "image": {
-            "url": "/og.jpg",
-            "width": 1200,
-            "height": 630,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-VeqNYxZQlro/f078ecf9c6acaea1def69c0ef6e7b5ea/VeqNYxZQlro.jpg",
+            "width": 3200,
+            "height": 2134,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "narrow-end",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-a-neon-sign-on-the-side-of-it-VeqNYxZQlro",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-03",
-          "title": "Photograph 03",
-          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "id": "photo-iALaQRdAduQ",
+          "title": "a very tall building with a very tall glass pyramid",
+          "altText": "a very tall building with a very tall glass pyramid",
+          "year": 2023,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-iALaQRdAduQ/f73478bbadc20c6b3caa8f6b5f5fcb5a/iALaQRdAduQ.jpg",
+            "width": 3200,
+            "height": 2133,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "narrow-offset",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-very-tall-building-with-a-very-tall-glass-pyramid-iALaQRdAduQ",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-04",
-          "title": "Photograph 04",
-          "altText": "Illustration of a hand on a laptop surrounded by technology icons",
+          "id": "photo-ml2cCSUq9VQ",
+          "title": "Untitled",
+          "altText": "Untitled",
+          "year": 2023,
           "image": {
-            "url": "/og.jpg",
-            "width": 1200,
-            "height": 630,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-ml2cCSUq9VQ/efc246ac15b6f3ef9b75a1f7fe16e2dc/ml2cCSUq9VQ.jpg",
+            "width": 3200,
+            "height": 4261,
             "contentType": "image/jpeg"
           },
-          "orientation": "landscape",
+          "orientation": "portrait",
           "layoutVariant": "wide-end-drop",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/ml2cCSUq9VQ",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-05",
-          "title": "Photograph 05",
-          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "id": "photo-cXBGJJqtjZE",
+          "title": "a sunset over a lake",
+          "altText": "a sunset over a lake",
+          "year": 2022,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-cXBGJJqtjZE/8aafa68141b28f37d3267513c63cd790/cXBGJJqtjZE.jpg",
+            "width": 3200,
+            "height": 2133,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "medium-start",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-sunset-over-a-lake-cXBGJJqtjZE",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-06",
-          "title": "Photograph 06",
-          "altText": "Illustration of a hand on a laptop surrounded by technology icons",
+          "id": "photo-7kLs7lJHWcM",
+          "title": "green mountain beside body of water during daytime",
+          "altText": "green mountain beside body of water during daytime",
+          "year": 2020,
           "image": {
-            "url": "/og.jpg",
-            "width": 1200,
-            "height": 630,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-7kLs7lJHWcM/be55335c313d544691a607898a10b0ea/7kLs7lJHWcM.jpg",
+            "width": 3200,
+            "height": 1797,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "slim-center",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/green-mountain-beside-body-of-water-during-daytime-7kLs7lJHWcM",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-07",
-          "title": "Photograph 07",
-          "altText": "Blue whale skeleton suspended above visitors in Hintze Hall, Natural History Museum, London",
+          "id": "photo-zV3VPWGmW18",
+          "title": "city skyline during night time",
+          "altText": "city skyline during night time",
+          "year": 2020,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-zV3VPWGmW18/58b24b81b2e0d5c03d31e818c5eee678/zV3VPWGmW18.jpg",
+            "width": 3200,
+            "height": 2134,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "slim-end",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/city-skyline-during-night-time-zV3VPWGmW18",
           "license": "unsplash"
         }
       ]

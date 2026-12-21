@@ -3,7 +3,7 @@
     "ownerName": "Genevieve Perron Migneron",
     "jobTitle": "Chef d’équipe en développement logiciel II",
     "resume": {
-      "url": "/genevieve_perron-migneron_fr.pdf",
+      "url": "https://assets.ctfassets.net/hdmnhvumyvku/resume/8b7de2c8c54dbbce12d734393073dc39/genevieve_perron-migneron_fr.pdf",
       "fileName": "genevieve_perron-migneron_fr.pdf"
     },
     "socialLinks": [
@@ -48,57 +48,58 @@
       "location": "Montréal",
       "coordinates": "45.50° N, 73.57° W",
       "heading": {
-        "nodeType": "document",
         "data": {},
         "content": [
           {
-            "nodeType": "paragraph",
             "data": {},
             "content": [
               {
-                "nodeType": "text",
-                "value": "Je développe pour le web, je dirige les gens qui le font, et je ",
+                "data": {},
                 "marks": [],
-                "data": {}
+                "value": "Je développe pour le web, je dirige les gens qui le font, et je ",
+                "nodeType": "text"
               },
               {
-                "nodeType": "text",
-                "value": "photographie",
+                "data": {},
                 "marks": [
                   {
                     "type": "italic"
                   }
                 ],
-                "data": {}
+                "value": "photographie",
+                "nodeType": "text"
               },
               {
-                "nodeType": "text",
-                "value": " ce que je vois en rentrant.",
+                "data": {},
                 "marks": [],
-                "data": {}
+                "value": " ce que je vois en rentrant.",
+                "nodeType": "text"
               }
-            ]
+            ],
+            "nodeType": "paragraph"
           }
-        ]
+        ],
+        "nodeType": "document"
       },
       "bio": "Chef d’équipe en développement logiciel chez Ubisoft. Front-end dans l’âme — les détails que l’on ressent sans les remarquer, et les équipes qui s’en soucient.",
       "resumeLabel": "Télécharger le CV",
       "photographyLinkLabel": "Voir les photos",
       "featuredPhotograph": {
-        "id": "photo-featured",
-        "title": "Hintze Hall",
-        "altText": "Squelette de baleine bleue suspendu dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+        "id": "photo-vXZ_lC0XN4c",
+        "title": "Let me help",
+        "altText": "two brown horses on field",
+        "year": 2017,
         "image": {
-          "url": "/background.jpg",
-          "width": 2000,
-          "height": 1333,
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-vXZ_lC0XN4c/ee59b683fec66aa19a00122bf464a778/vXZ_lC0XN4c.jpg",
+          "width": 3200,
+          "height": 2133,
           "contentType": "image/jpeg"
         },
         "orientation": "landscape",
-        "layoutVariant": "wide-start",
+        "layoutVariant": "slim-end",
         "crop": false,
-        "license": "unsplash",
-        "location": "Londres"
+        "externalUrl": "https://unsplash.com/photos/two-brown-horses-on-field-vXZ_lC0XN4c",
+        "license": "unsplash"
       }
     },
     "engineering": {
@@ -153,22 +154,22 @@
     "photography": {
       "heading": "Photographie",
       "intro": {
-        "nodeType": "document",
         "data": {},
         "content": [
           {
-            "nodeType": "paragraph",
             "data": {},
             "content": [
               {
-                "nodeType": "text",
-                "value": "L’autre moitié de ma façon de porter attention. Plusieurs de ces photos sont libres d’utilisation sur Unsplash — si l’une se retrouve dans votre projet, j’aimerais la voir.",
+                "data": {},
                 "marks": [],
-                "data": {}
+                "value": "L’autre moitié de ma façon de porter attention. Plusieurs de ces photos sont libres d’utilisation sur Unsplash — si l’une se retrouve dans votre projet, j’aimerais la voir.",
+                "nodeType": "text"
               }
-            ]
+            ],
+            "nodeType": "paragraph"
           }
-        ]
+        ],
+        "nodeType": "document"
       },
       "links": [
         {
@@ -186,108 +187,122 @@
       ],
       "photographs": [
         {
-          "id": "photo-placeholder-01",
-          "title": "Photographie 01",
-          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "id": "photo-3lMklr-CWZQ",
+          "title": "A large building with many windows and people walking around",
+          "altText": "A large building with many windows and people walking around",
+          "year": 2024,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-3lMklr-CWZQ/dcb3a3ac9b0bc27e1a72e9f32010de48/3lMklr-CWZQ.jpg",
+            "width": 3200,
+            "height": 2133,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "wide-start",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-many-windows-and-people-walking-around-3lMklr-CWZQ",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-02",
-          "title": "Photographie 02",
-          "altText": "Illustration d’une main sur un ordinateur portable entouré d’icônes technologiques",
+          "id": "photo-VeqNYxZQlro",
+          "title": "a large building with a neon sign on the side of it",
+          "altText": "a large building with a neon sign on the side of it",
+          "year": 2023,
           "image": {
-            "url": "/og.jpg",
-            "width": 1200,
-            "height": 630,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-VeqNYxZQlro/9feb2737948429d31bf92af36dbf1e5a/VeqNYxZQlro.jpg",
+            "width": 3200,
+            "height": 2134,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "narrow-end",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-a-neon-sign-on-the-side-of-it-VeqNYxZQlro",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-03",
-          "title": "Photographie 03",
-          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "id": "photo-iALaQRdAduQ",
+          "title": "a very tall building with a very tall glass pyramid",
+          "altText": "a very tall building with a very tall glass pyramid",
+          "year": 2023,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-iALaQRdAduQ/1b67825f9285da7b5ea12f68cd4225ad/iALaQRdAduQ.jpg",
+            "width": 3200,
+            "height": 2133,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "narrow-offset",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-very-tall-building-with-a-very-tall-glass-pyramid-iALaQRdAduQ",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-04",
-          "title": "Photographie 04",
-          "altText": "Illustration d’une main sur un ordinateur portable entouré d’icônes technologiques",
+          "id": "photo-ml2cCSUq9VQ",
+          "title": "Untitled",
+          "altText": "Untitled",
+          "year": 2023,
           "image": {
-            "url": "/og.jpg",
-            "width": 1200,
-            "height": 630,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-ml2cCSUq9VQ/8cd0c7b61d7ff34a436f948c13660190/ml2cCSUq9VQ.jpg",
+            "width": 3200,
+            "height": 4261,
             "contentType": "image/jpeg"
           },
-          "orientation": "landscape",
+          "orientation": "portrait",
           "layoutVariant": "wide-end-drop",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/ml2cCSUq9VQ",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-05",
-          "title": "Photographie 05",
-          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "id": "photo-cXBGJJqtjZE",
+          "title": "a sunset over a lake",
+          "altText": "a sunset over a lake",
+          "year": 2022,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-cXBGJJqtjZE/dfe2d8b0f8f433b3455c9b56b406663c/cXBGJJqtjZE.jpg",
+            "width": 3200,
+            "height": 2133,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "medium-start",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-sunset-over-a-lake-cXBGJJqtjZE",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-06",
-          "title": "Photographie 06",
-          "altText": "Illustration d’une main sur un ordinateur portable entouré d’icônes technologiques",
+          "id": "photo-7kLs7lJHWcM",
+          "title": "green mountain beside body of water during daytime",
+          "altText": "green mountain beside body of water during daytime",
+          "year": 2020,
           "image": {
-            "url": "/og.jpg",
-            "width": 1200,
-            "height": 630,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-7kLs7lJHWcM/cac75ab74421177fbed296e59a3cb3ad/7kLs7lJHWcM.jpg",
+            "width": 3200,
+            "height": 1797,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "slim-center",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/green-mountain-beside-body-of-water-during-daytime-7kLs7lJHWcM",
           "license": "unsplash"
         },
         {
-          "id": "photo-placeholder-07",
-          "title": "Photographie 07",
-          "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
+          "id": "photo-zV3VPWGmW18",
+          "title": "city skyline during night time",
+          "altText": "city skyline during night time",
+          "year": 2020,
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-zV3VPWGmW18/bd43c601e34f0d38de82765e672613ca/zV3VPWGmW18.jpg",
+            "width": 3200,
+            "height": 2134,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "slim-end",
           "crop": false,
+          "externalUrl": "https://unsplash.com/photos/city-skyline-during-night-time-zV3VPWGmW18",
           "license": "unsplash"
         }
       ]

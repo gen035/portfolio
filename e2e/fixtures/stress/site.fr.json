@@ -89,9 +89,9 @@
         "title": "Hintze Hall",
         "altText": "Squelette de baleine bleue suspendu dans le Hintze Hall, Musée d’histoire naturelle, Londres",
         "image": {
-          "url": "/background.jpg",
-          "width": 2000,
-          "height": 1333,
+          "url": "/og.jpg",
+          "width": 1200,
+          "height": 630,
           "contentType": "image/jpeg"
         },
         "orientation": "landscape",
@@ -197,9 +197,9 @@
           "title": "Une photographie au titre particulièrement long pour tester les légendes",
           "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
@@ -231,9 +231,9 @@
           "title": "Une photographie au titre particulièrement long pour tester les légendes",
           "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
@@ -265,9 +265,9 @@
           "title": "Une photographie au titre particulièrement long pour tester les légendes",
           "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
@@ -299,9 +299,9 @@
           "title": "Une photographie au titre particulièrement long pour tester les légendes",
           "altText": "Squelette de baleine bleue suspendu au-dessus des visiteurs dans le Hintze Hall, Musée d’histoire naturelle, Londres",
           "image": {
-            "url": "/background.jpg",
-            "width": 2000,
-            "height": 1333,
+            "url": "/og.jpg",
+            "width": 1200,
+            "height": 630,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
