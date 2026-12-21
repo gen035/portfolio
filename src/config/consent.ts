@@ -12,9 +12,9 @@ export const CONSENT_MAX_AGE_DAYS = 365;
 /** Keys written by the legacy site; removed on first run and treated as "no decision". */
 export const LEGACY_CONSENT_KEYS = ['cookie-consent'] as const;
 
-/** Policy versions change independently of CONSENT_VERSION and do not re-prompt. */
-export const PRIVACY_POLICY_VERSION = '2027.1';
-export const COOKIE_POLICY_VERSION = '2027.1';
+/** Policy versions = publication date of each policy. They change independently of CONSENT_VERSION and do not re-prompt. */
+export const PRIVACY_POLICY_VERSION = '2026-12-20';
+export const COOKIE_POLICY_VERSION = '2026-12-20';
 
 /** Optional consent categories actually in use. Add one only with a registry entry in cookies.ts. */
 export const OPTIONAL_CONSENT_CATEGORIES = ['analytics'] as const;
