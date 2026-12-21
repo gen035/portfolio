@@ -170,7 +170,9 @@ export function ContactForm({
   }
 
   return (
-    <form className="contact-form" noValidate onSubmit={submit}>
+    // POST: if the browser ever submits natively, field values stay out of the URL (logs, history,
+    // analytics page_location).
+    <form className="contact-form" method="post" noValidate onSubmit={submit}>
       <DisplayText as={Title} size="m" id={headingId} className="contact-form__title">
         {heading}
       </DisplayText>

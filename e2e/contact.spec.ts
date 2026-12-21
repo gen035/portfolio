@@ -54,5 +54,15 @@ test('the /contact route works without JavaScript', async ({ browser, baseURL })
   await page.goto('/fr/contact');
   await expect(page.getByRole('heading', { level: 1, name: 'Dites bonjour.' })).toBeVisible();
   await expect(page.getByLabel('Courriel')).toBeVisible();
+
+  // Sending needs JavaScript: the form cannot be submitted natively, so nothing reaches the URL.
+  await page.getByLabel('Nom').fill('Ada');
+  await page.getByLabel('Courriel').fill('ada@example.com');
+  await page.getByLabel('Message').fill('Bonjour, au sujet d’un projet.');
+  await expect(page.getByRole('button', { name: 'Envoyer', exact: true })).toBeDisabled();
+  await page.getByLabel('Courriel').press('Enter');
+  await page.waitForLoadState('load');
+  expect(new URL(page.url()).search).toBe('');
+  expect(page.url()).not.toContain('ada');
   await context.close();
 });
