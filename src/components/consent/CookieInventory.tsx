@@ -1,12 +1,22 @@
 import { useTranslations } from 'next-intl';
 import { useId } from 'react';
-import { cookieRegistry, usedCookieCategories } from '@/config/cookies';
+import { cookieRegistry, usedCookieCategories, type CookieRegistryEntry } from '@/config/cookies';
 import './CookieInventory.scss';
 
 /** Bilingual inventory generated from `src/config/cookies.ts`, grouped by category. */
 export function CookieInventory() {
   const t = useTranslations();
   const captionId = useId();
+  const durationLabel = (entry: CookieRegistryEntry): string => {
+    switch (entry.duration.kind) {
+      case 'session':
+        return t('cookies.inventory.session');
+      case 'persistent':
+        return t('cookies.inventory.months', { count: entry.duration.months });
+      case 'untilCleared':
+        return t('cookies.inventory.untilCleared');
+    }
+  };
   return (
     // Horizontally scrollable on small screens, so it must be reachable by keyboard.
     <div className="cookie-inventory" role="region" aria-labelledby={captionId} tabIndex={0}>
@@ -47,11 +57,7 @@ export function CookieInventory() {
                   </td>
                   <td>{t(entry.purposeKey)}</td>
                   <td>{t(`cookies.storageTypes.${entry.storageType}`)}</td>
-                  <td>
-                    {entry.duration.kind === 'session'
-                      ? t('cookies.inventory.session')
-                      : t('cookies.inventory.months', { count: entry.duration.months })}
-                  </td>
+                  <td>{durationLabel(entry)}</td>
                 </tr>
               ))}
           </tbody>

@@ -1105,7 +1105,7 @@
                       },
                       {
                         "nodeType": "text",
-                        "value": "they remember your cookie choice and, for site editors only, enable content previews. They are set without consent and cannot be turned off.",
+                        "value": "they remember your cookie choice and, if you use the theme button, your light or dark theme. For site editors only, they also enable content previews. They are set without consent and cannot be turned off.",
                         "marks": [],
                         "data": {}
                       }
@@ -1278,7 +1278,7 @@
         ]
       },
       "effectiveDate": "2026-12-20",
-      "revisedDate": "2026-12-20",
+      "revisedDate": "2026-12-21",
       "seo": {
         "title": "Cookie policy — Genevieve Perron Migneron",
         "description": "Cookies and similar storage used on gen-migneron.com, and how to manage your choices.",
