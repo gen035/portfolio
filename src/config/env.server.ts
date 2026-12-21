@@ -1,6 +1,9 @@
 import 'server-only';
 import { z } from 'zod';
-import { emptyToUndefined, optionalString } from './env';
+
+/** Treat empty strings (copied from .env.example) as unset. */
+const emptyToUndefined = (value: unknown) => (value === '' ? undefined : value);
+const optionalString = z.preprocess(emptyToUndefined, z.string().min(1).optional());
 
 export const serverEnvSchema = z
   .object({

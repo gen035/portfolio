@@ -46,6 +46,9 @@ const nextConfig: NextConfig = {
   images: {
     loader: 'custom',
     loaderFile: './src/lib/contentful/image-loader.ts',
+    // Default minus 2048/3840, plus 2560: retina desktops (wide photos at 2× on 1920 px, the
+    // lightbox) fetched 3840 px files. 2560 covers them with ~55% fewer pixels.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2560],
   },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];

@@ -20,6 +20,11 @@
   aspect-ratio: var(--aspect-tall);
 }
 
+/* No box of its own: the <img> keeps its pre-<picture> layout (flex item in the lightbox). */
+.responsive-image__picture {
+  display: contents;
+}
+
 .responsive-image__img {
   display: block;
   width: 100%;
