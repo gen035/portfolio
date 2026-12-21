@@ -64,6 +64,26 @@ test.describe('interactive states', () => {
   });
 });
 
+test.describe('dark theme', () => {
+  test.use({ colorScheme: 'dark' });
+
+  for (const path of ['/en', '/fr/politique-de-temoins', '/en/contact']) {
+    test(`${path} has no WCAG 2.2 AA violations`, async ({ page }) => {
+      await page.goto(path);
+      await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+      await expectNoViolations(page);
+    });
+  }
+
+  test('contact drawer with validation errors', async ({ page }) => {
+    await page.goto('/en');
+    await page.getByRole('link', { name: 'Say bonjour.' }).click();
+    await page.getByRole('button', { name: 'Send message' }).click();
+    await expect(page.getByText('Please add your name.')).toBeVisible();
+    await expectNoViolations(page);
+  });
+});
+
 test.describe('consent', () => {
   test.use({ consent: 'none' });
 
