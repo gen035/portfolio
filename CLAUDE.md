@@ -128,6 +128,14 @@ Plan independent tasks concurrently when practical. Establish interfaces, data c
 | QA | Parallel accessibility, performance, privacy, visual, localization, SEO and code reviews |
 | Release | Final build, configuration review, approved deployment and smoke tests |
 
+### Model roles
+
+- **Sonnet executes.** The coordinator session and every worker run on Sonnet: implementation, tests, commits, tracking updates and any fallback the approved roadmap already decides.
+- **Opus decides and reviews.** Use Opus for planning, for every decision the approved roadmap does not settle (contracts, scope, architecture, design or visual acceptance, privacy and legal wording, an unexplained failing check) and for review gates at each integration and before release. Reviews are read-only; blocking findings return to Sonnet as fix tasks.
+- **Return to Sonnet.** Record each Opus decision in DECISIONS and each review in the ledger, then continue on Sonnet. Never let Sonnet approve its own gate. If Opus is unavailable, mark the decision or gate blocked in NOW and pause dependent tasks.
+- **Claude Code:** start with `claude --model opusplan` (Opus in Plan Mode, Sonnet otherwise); decisions happen in Plan Mode; reviews use the `opus-reviewer` agent and work uses the `port-worker` agent from `.claude/agents/`.
+- **omp:** start with `omp --model sonnet --plan opus --slow opus --smol sonnet`; decisions happen in plan mode; reviews use the `reviewer` agent (slow role) and work uses `task` agents. If plan mode does not switch to Opus, use `/model opus` for the decision and `/model sonnet` afterwards.
+
 ## 4. Stack and architecture
 
 - Latest stable Next.js App Router, compatible stable React, strict TypeScript, Tailwind CSS and SCSS. Use ESLint and Prettier.
