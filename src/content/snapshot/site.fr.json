@@ -469,7 +469,7 @@
                       },
                       {
                         "nodeType": "text",
-                        "value": "des identifiants pseudonymes enregistrés dans des témoins et des renseignements sur votre visite, comme les pages consultées, des interactions comme le téléchargement du CV, l’ouverture d’une photo, un clic vers un lien externe ou l’envoi du formulaire (le sujet seulement, jamais ce que vous écrivez), une localisation approximative déduite par Google, le type d’appareil et de navigateur et la langue. Consultez la ",
+                        "value": "des identifiants pseudonymes enregistrés dans les témoins de mesure d’audience _ga et _ga_<ID> et des renseignements sur votre visite, comme les pages consultées, des interactions comme le téléchargement du CV, l’ouverture d’une photo, un clic vers un lien externe ou l’envoi du formulaire (le sujet seulement, jamais ce que vous écrivez), une localisation approximative déduite par Google, le type d’appareil et de navigateur et la langue. Consultez la ",
                         "marks": [],
                         "data": {}
                       },
@@ -1130,7 +1130,7 @@
                       },
                       {
                         "nodeType": "text",
-                        "value": "Google Analytics mesure les visites. Ces témoins ne sont déposés qu’après votre acceptation et sont supprimés si vous retirez votre consentement.",
+                        "value": "Google Analytics mesure les visites au moyen de deux témoins de mesure d’audience qu’il dépose sur le domaine de ce site : _ga, qui distingue les visiteurs, et _ga_<ID>, qui conserve l’état de votre visite. Google les fait expirer après 2 ans; votre navigateur peut les supprimer plus tôt. Ils ne sont déposés qu’après votre acceptation de la mesure d’audience et sont supprimés si vous retirez votre consentement. D’ici là, rien n’est mesuré.",
                         "marks": [],
                         "data": {}
                       }
@@ -1190,7 +1190,7 @@
             "content": [
               {
                 "nodeType": "text",
-                "value": "Lors de votre première visite, une bannière propose « Tout accepter », « Tout refuser » et « Choisir », avec la même importance visuelle. Votre choix est conservé pendant 12 mois; après ce délai, ou si les utilisations du site changent de façon importante, il vous sera demandé de nouveau. Vous pouvez modifier votre choix en tout temps avec le bouton « Gérer les préférences de témoins » ci-dessous ou le bouton « Préférences de témoins » au bas de chaque page.",
+                "value": "Lors de votre première visite, une bannière propose « Tout accepter », « Tout refuser » et « Choisir », avec la même importance visuelle. Tant que vous n’avez pas fait de choix, la bannière s’affiche chaque fois que vous ouvrez le site; fermer les préférences sans les enregistrer ne compte pas comme un choix. Votre choix est conservé pendant 12 mois; après ce délai, ou si les utilisations du site changent de façon importante, il vous sera demandé de nouveau. Vous pouvez modifier votre choix en tout temps avec le bouton « Gérer les préférences de témoins » ci-dessous ou le bouton « Préférences de témoins » au bas de chaque page.",
                 "marks": [],
                 "data": {}
               }

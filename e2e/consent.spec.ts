@@ -40,6 +40,38 @@ test('rejecting keeps analytics off, persists, and the form still works', async 
   expect(emailRequests.count).toBe(1);
 });
 
+test('the banner returns on every load until a choice is made; nothing is measured meanwhile', async ({
+  page,
+  analyticsRequests,
+}) => {
+  await page.goto('/en');
+  await expect(banner(page)).toBeVisible();
+
+  // Opening the preferences and closing them without saving is not a choice.
+  await banner(page).getByRole('button', { name: 'Choose' }).click();
+  const preferences = page.getByRole('dialog', { name: 'Cookie preferences' });
+  await expect(preferences).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(preferences).toBeHidden();
+  await expect(banner(page)).toBeVisible();
+
+  await page.reload();
+  await expect(banner(page)).toBeVisible();
+  await page.goto('/fr');
+  await expect(banner(page, 'Témoins')).toBeVisible();
+  await page.waitForLoadState('networkidle');
+  expect(await page.evaluate((key) => localStorage.getItem(key), CONSENT_KEY)).toBeNull();
+  expect(analyticsRequests).toEqual([]);
+
+  // Tracking starts only with acceptance, and the banner stops appearing.
+  await banner(page, 'Témoins').getByRole('button', { name: 'Tout accepter' }).click();
+  await expect
+    .poll(() => analyticsRequests.filter((url) => url.includes(`gtag/js?id=${GA_ID}`)).length)
+    .toBe(1);
+  await page.reload();
+  await expect(banner(page, 'Témoins')).toHaveCount(0);
+});
+
 test('accepting loads gtag once with one page view per navigation', async ({
   page,
   analyticsRequests,

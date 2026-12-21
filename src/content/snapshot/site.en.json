@@ -469,7 +469,7 @@
                       },
                       {
                         "nodeType": "text",
-                        "value": "pseudonymous identifiers stored in cookies and information about your visit, such as the pages viewed, interactions such as downloading the résumé, opening a photo, following an external link or sending the contact form (only the topic, never what you write), an approximate location derived by Google, your device and browser type, and your language. See the ",
+                        "value": "pseudonymous identifiers stored in the analytics cookies _ga and _ga_<ID> and information about your visit, such as the pages viewed, interactions such as downloading the résumé, opening a photo, following an external link or sending the contact form (only the topic, never what you write), an approximate location derived by Google, your device and browser type, and your language. See the ",
                         "marks": [],
                         "data": {}
                       },
@@ -1130,7 +1130,7 @@
                       },
                       {
                         "nodeType": "text",
-                        "value": "Google Analytics measures visits. These cookies are set only after you accept them and are deleted if you withdraw your consent.",
+                        "value": "Google Analytics measures visits with two analytics cookies that it sets on this site’s own domain: _ga, which distinguishes visitors, and _ga_<ID>, which keeps the state of your visit. Google sets them to expire after 2 years; your browser may delete them sooner. They are set only after you accept analytics and are deleted if you withdraw your consent. Until then, nothing is measured.",
                         "marks": [],
                         "data": {}
                       }
@@ -1190,7 +1190,7 @@
             "content": [
               {
                 "nodeType": "text",
-                "value": "On your first visit, a banner offers “Accept all”, “Reject all” and “Choose”, with equal prominence. Your choice is kept for 12 months; after that, or if the site’s uses change significantly, you will be asked again. You can change your choice at any time with the “Manage cookie preferences” button below or the “Cookie preferences” button at the bottom of every page.",
+                "value": "On your first visit, a banner offers “Accept all”, “Reject all” and “Choose”, with equal prominence. Until you make a choice, the banner appears each time you open the site; closing the preferences without saving does not count as a choice. Your choice is kept for 12 months; after that, or if the site’s uses change significantly, you will be asked again. You can change your choice at any time with the “Manage cookie preferences” button below or the “Cookie preferences” button at the bottom of every page.",
                 "marks": [],
                 "data": {}
               }
