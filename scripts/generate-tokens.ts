@@ -59,6 +59,15 @@ export function renderTokensCss(tokens: TokenSource = designTokens): string {
     ...group('focus', tokens.focus),
   ];
 
+  // Theme scopes redeclare the overridden palette colours plus the state colours, so that state
+  // references such as var(--color-accent) resolve against the palette of each scope.
+  type DarkKey = keyof TokenSource['colorDark'];
+  const darkKeys = Object.keys(tokens.colorDark) as DarkKey[];
+  const palette = (values: Readonly<Record<DarkKey, string>>, indent = '') => [
+    ...darkKeys.map((key) => `${indent}${decl(`color-${key}`, values[key])}`),
+    ...group('color', tokens.state).map((line) => `${indent}${line}`),
+  ];
+
   return [
     HEADER,
     '@theme static {',
@@ -70,7 +79,25 @@ export function renderTokensCss(tokens: TokenSource = designTokens): string {
     '}',
     '',
     ':root {',
+    '  color-scheme: light;',
     ...runtime,
+    '}',
+    '',
+    "[data-theme='light'] {",
+    '  color-scheme: light;',
+    ...palette(tokens.color),
+    '}',
+    '',
+    "[data-theme='dark'] {",
+    '  color-scheme: dark;',
+    ...palette(tokens.colorDark),
+    '}',
+    '',
+    '@media (prefers-color-scheme: dark) {',
+    '  :root:not([data-theme]) {',
+    '    color-scheme: dark;',
+    ...palette(tokens.colorDark, '  '),
+    '  }',
     '}',
     '',
   ].join('\n');

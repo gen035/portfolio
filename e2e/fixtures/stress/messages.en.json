@@ -112,7 +112,8 @@
       "session": "Session",
       "months": "{count, plural, one {# month} other {# months}}",
       "firstParty": "First party",
-      "thirdParty": "Third party"
+      "thirdParty": "Third party",
+      "untilCleared": "Until you clear your browser data"
     },
     "storageTypes": {
       "cookie": "Cookie",
@@ -122,7 +123,8 @@
       "consent": "Remembers your cookie choices.",
       "draftMode": "Lets site editors preview unpublished content. Set only for editors.",
       "gaClient": "Distinguishes visitors for Google Analytics.",
-      "gaSession": "Keeps the state of your visit for Google Analytics."
+      "gaSession": "Keeps the state of your visit for Google Analytics.",
+      "theme": "Remembers the light or dark theme you chose with the theme button."
     }
   },
   "legal": {
@@ -138,5 +140,9 @@
     "title": "Something went wrong",
     "body": "Please try again in a moment.",
     "retry": "Try again"
+  },
+  "theme": {
+    "switchToDark": "Switch to dark theme",
+    "switchToLight": "Switch to light theme"
   }
 }

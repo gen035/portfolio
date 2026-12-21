@@ -1,5 +1,6 @@
 import { siteConfig } from '@/config/site';
 import messages from '@/content/snapshot/messages.en.json';
+import { themeInitScript } from '@/lib/theme/theme';
 import Link from 'next/link';
 import '@/styles/globals.css';
 
@@ -7,8 +8,9 @@ import '@/styles/globals.css';
 export default function RootNotFound() {
   const { title, body, backHome } = messages.notFound;
   return (
-    <html lang={siteConfig.htmlLang.en}>
+    <html lang={siteConfig.htmlLang.en} suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <title>{title}</title>
       </head>
       <body>

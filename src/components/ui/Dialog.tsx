@@ -106,6 +106,8 @@ export function Dialog({
       className={['dialog', `dialog--${variant}`, className].filter(Boolean).join(' ')}
       aria-labelledby={labelledBy}
       aria-label={labelledBy ? undefined : label}
+      // The lightbox keeps the light palette: its ink surface stays dark in both themes.
+      data-theme={variant === 'lightbox' ? 'light' : undefined}
       onClick={(event) => {
         // Clicks on the dialog element itself land on the backdrop area.
         if (event.target === event.currentTarget) onClose();
