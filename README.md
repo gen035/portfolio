@@ -20,6 +20,8 @@ cp .env.example .env.local   # fill in values; never commit them
 npm run dev        # http://localhost:3000
 ```
 
+`npm run dev` reads saved, unpublished Contentful content (Preview API, needs `CONTENTFUL_PREVIEW_TOKEN`); production builds (`npm run build && npm start`, Vercel) read published content only.
+
 Without Contentful credentials, run on the committed snapshot: `CONTENT_SOURCE=snapshot npm run dev`.
 
 ## Scripts

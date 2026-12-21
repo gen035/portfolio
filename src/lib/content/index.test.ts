@@ -137,6 +137,32 @@ describe('content layer: contentful mode', () => {
     );
   });
 
+  it('reads saved drafts on the local dev server without Draft Mode', async () => {
+    useContentful();
+    vi.stubEnv('NODE_ENV', 'development');
+    respondWith({ LegalPages: legalFixture });
+    const { getLegalPage } = await load();
+    await getLegalPage('en', 'privacy');
+    expect(mocks.request).toHaveBeenCalledWith(
+      expect.anything(),
+      { locale: 'en-US', preview: true },
+      expect.objectContaining({ preview: true }),
+    );
+  });
+
+  it('never previews in a production server outside Draft Mode', async () => {
+    useContentful();
+    vi.stubEnv('NODE_ENV', 'production');
+    respondWith({ LegalPages: legalFixture });
+    const { getLegalPage } = await load();
+    await getLegalPage('en', 'privacy');
+    expect(mocks.request).toHaveBeenCalledWith(
+      expect.anything(),
+      { locale: 'en-US', preview: false },
+      expect.objectContaining({ preview: false }),
+    );
+  });
+
   it('serves a published legal page even when site content falls back', async () => {
     useContentful();
     vi.spyOn(console, 'warn').mockImplementation(() => undefined);

@@ -99,8 +99,13 @@ export async function fetchMessages(locale: AppLocale, preview: boolean): Promis
   return validateMessages(result.translations?.messages, messagesEn, siteConfig.htmlLang[locale]);
 }
 
-async function isDraft(): Promise<boolean> {
-  return (await draftMode()).isEnabled;
+/**
+ * Saved but unpublished content is shown in Draft Mode and on the local dev server (`next dev`),
+ * so editors see changes without publishing. Production builds (Vercel, `next start`) never
+ * preview outside Draft Mode.
+ */
+async function isPreview(): Promise<boolean> {
+  return process.env.NODE_ENV === 'development' || (await draftMode()).isEnabled;
 }
 
 function warnFallback(locale: AppLocale, source: 'site' | 'legal' | 'messages', error: unknown) {
@@ -110,13 +115,13 @@ function warnFallback(locale: AppLocale, source: 'site' | 'legal' | 'messages', 
 }
 
 /**
- * Site content for a locale. Snapshot mode reads the committed snapshot. Draft mode fetches
- * unpublished content and surfaces errors to editors. Published mode falls back to the
+ * Site content for a locale. Snapshot mode reads the committed snapshot. Preview (Draft Mode or
+ * `next dev`) fetches unpublished content and surfaces errors to editors. Published mode falls back to the
  * last-known-good snapshot when Contentful fails or returns invalid content.
  */
 export const getSiteContent = cache(async (locale: AppLocale): Promise<SiteContent> => {
   if (serverEnv().CONTENT_SOURCE === 'snapshot') return snapshotSite(locale);
-  if (await isDraft()) return fetchSiteContent(locale, true);
+  if (await isPreview()) return fetchSiteContent(locale, true);
   try {
     return await fetchSiteContent(locale, false);
   } catch (error) {
@@ -133,7 +138,7 @@ export const getLegalPage = cache(
   async (locale: AppLocale, kind: LegalKind): Promise<LegalPage> => {
     if (serverEnv().CONTENT_SOURCE === 'snapshot')
       return (await snapshotContent(locale)).legal[kind];
-    if (await isDraft()) return fetchLegalPage(locale, kind, true);
+    if (await isPreview()) return fetchLegalPage(locale, kind, true);
     try {
       return await fetchLegalPage(locale, kind, false);
     } catch (error) {
@@ -147,7 +152,7 @@ export const getLegalPage = cache(
 export const getMessages = cache(async (locale: AppLocale): Promise<Messages> => {
   if (serverEnv().CONTENT_SOURCE === 'snapshot') return snapshotMessages(locale);
   try {
-    const messages = await fetchMessages(locale, await isDraft());
+    const messages = await fetchMessages(locale, await isPreview());
     if (messages) return messages;
     warnFallback(locale, 'messages', undefined);
   } catch (error) {
