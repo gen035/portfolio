@@ -1,4 +1,3 @@
-import { z } from 'zod';
 import {
   CONSENT_MAX_AGE_DAYS,
   CONSENT_STORAGE_KEY,
@@ -10,13 +9,26 @@ import {
 
 const DAY_MS = 86_400_000;
 
-const consentRecordSchema = z.object({
-  version: z.number().int(),
-  decidedAt: z.iso.datetime(),
-  expiresAt: z.iso.datetime(),
-  categories: z.object({ analytics: z.boolean() }),
-  cookiePolicyVersion: z.string().optional(),
-}) satisfies z.ZodType<ConsentRecord>;
+/** UTC ISO 8601 as written by `Date#toISOString`. */
+const ISO_DATETIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/;
+
+/** Shape check without zod, which would add ~20 KB gzipped to every page for this record. */
+function isConsentRecord(value: unknown): value is ConsentRecord {
+  if (typeof value !== 'object' || value === null) return false;
+  const record = value as Record<string, unknown>;
+  const categories = record.categories as Record<string, unknown> | null | undefined;
+  return (
+    Number.isInteger(record.version) &&
+    typeof record.decidedAt === 'string' &&
+    ISO_DATETIME.test(record.decidedAt) &&
+    typeof record.expiresAt === 'string' &&
+    ISO_DATETIME.test(record.expiresAt) &&
+    typeof categories === 'object' &&
+    categories !== null &&
+    typeof categories.analytics === 'boolean' &&
+    (record.cookiePolicyVersion === undefined || typeof record.cookiePolicyVersion === 'string')
+  );
+}
 
 export type ConsentCategories = ConsentRecord['categories'];
 
@@ -71,12 +83,16 @@ export function parseConsent(raw: string | null, now: Date = new Date()): Consen
   } catch {
     return null;
   }
-  const result = consentRecordSchema.safeParse(json);
-  if (!result.success) return null;
-  const record = result.data;
-  if (record.version < CONSENT_VERSION) return null;
-  if (Date.parse(record.expiresAt) <= now.getTime()) return null;
-  return record;
+  if (!isConsentRecord(json)) return null;
+  if (json.version < CONSENT_VERSION) return null;
+  if (Date.parse(json.expiresAt) <= now.getTime()) return null;
+  return {
+    version: json.version,
+    decidedAt: json.decidedAt,
+    expiresAt: json.expiresAt,
+    categories: { analytics: json.categories.analytics },
+    cookiePolicyVersion: json.cookiePolicyVersion,
+  };
 }
 
 export function readConsent(now: Date = new Date()): ConsentRecord | null {

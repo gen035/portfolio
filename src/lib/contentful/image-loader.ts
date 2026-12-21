@@ -1,6 +1,19 @@
 import type { ImageLoaderProps } from 'next/image';
 
-export default function contentfulImageLoader({ src, width, quality }: ImageLoaderProps): string {
+function contentfulImageUrl(
+  { src, width, quality }: ImageLoaderProps,
+  format: 'webp' | 'avif',
+): string {
   if (src.startsWith('/')) return src;
-  return `${src}?w=${width}&q=${quality ?? 75}&fm=webp`;
+  return `${src}?w=${width}&q=${quality ?? 75}&fm=${format}`;
+}
+
+/** Configured loader (`next.config.ts`): WebP, the fallback every supported browser decodes. */
+export default function contentfulImageLoader(props: ImageLoaderProps): string {
+  return contentfulImageUrl(props, 'webp');
+}
+
+/** AVIF `<source>` for browsers that support it: 30–50% smaller than WebP at the same quality. */
+export function contentfulAvifLoader(props: ImageLoaderProps): string {
+  return contentfulImageUrl(props, 'avif');
 }
