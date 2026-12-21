@@ -86,20 +86,20 @@
       "photographyLinkLabel": "See photographs",
       "featuredPhotograph": {
         "id": "photo-vXZ_lC0XN4c",
-        "title": "Let me help",
-        "altText": "two brown horses on field",
-        "year": 2017,
+        "title": "Icelandic Horses",
+        "altText": "Icelandic Horses",
+        "location": "Iceland",
+        "year": 2026,
         "image": {
-          "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-vXZ_lC0XN4c/4af2a38251196b6137ca91f5b19d1755/vXZ_lC0XN4c.jpg",
-          "width": 3200,
-          "height": 2133,
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/2ohn5AaENHhJBderx5eCGr/f610ed3ab33ef02ac989dbfb994bc693/901475063_10162921945002105_3382915604636310940_n.jpeg",
+          "width": 1365,
+          "height": 2048,
           "contentType": "image/jpeg"
         },
-        "orientation": "landscape",
+        "orientation": "portrait",
         "layoutVariant": "slim-end",
         "crop": false,
-        "externalUrl": "https://unsplash.com/photos/two-brown-horses-on-field-vXZ_lC0XN4c",
-        "license": "unsplash"
+        "license": "all-rights-reserved"
       }
     },
     "engineering": {
@@ -188,8 +188,9 @@
       "photographs": [
         {
           "id": "photo-3lMklr-CWZQ",
-          "title": "A large building with many windows and people walking around",
-          "altText": "A large building with many windows and people walking around",
+          "title": "Natural History Museum",
+          "altText": "Natural History Museum",
+          "location": "London, UK",
           "year": 2024,
           "image": {
             "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-3lMklr-CWZQ/99650dee9f715d90077a51253091c0b0/3lMklr-CWZQ.jpg",
@@ -205,8 +206,9 @@
         },
         {
           "id": "photo-VeqNYxZQlro",
-          "title": "a large building with a neon sign on the side of it",
-          "altText": "a large building with a neon sign on the side of it",
+          "title": "Moulin Rouge",
+          "altText": "Moulin Rouge",
+          "location": "Paris",
           "year": 2023,
           "image": {
             "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-VeqNYxZQlro/f078ecf9c6acaea1def69c0ef6e7b5ea/VeqNYxZQlro.jpg",
@@ -222,8 +224,9 @@
         },
         {
           "id": "photo-iALaQRdAduQ",
-          "title": "a very tall building with a very tall glass pyramid",
-          "altText": "a very tall building with a very tall glass pyramid",
+          "title": "The Louvre",
+          "altText": "The Louvre",
+          "location": "Paris, France",
           "year": 2023,
           "image": {
             "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-iALaQRdAduQ/f73478bbadc20c6b3caa8f6b5f5fcb5a/iALaQRdAduQ.jpg",
@@ -239,71 +242,71 @@
         },
         {
           "id": "photo-ml2cCSUq9VQ",
-          "title": "Untitled",
-          "altText": "Untitled",
-          "year": 2023,
+          "title": "The Shard",
+          "altText": "The Shard",
+          "location": "London, UK",
+          "year": 2024,
           "image": {
-            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-ml2cCSUq9VQ/efc246ac15b6f3ef9b75a1f7fe16e2dc/ml2cCSUq9VQ.jpg",
-            "width": 3200,
-            "height": 4261,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/uyIHSgKunI4KPkYKLtrgh/40cc8b3b3749bd6c6f32015b76456efc/515945721_10160858416652105_7127349164181063548_n.jpg",
+            "width": 1366,
+            "height": 2048,
             "contentType": "image/jpeg"
           },
           "orientation": "portrait",
           "layoutVariant": "wide-end-drop",
           "crop": false,
-          "externalUrl": "https://unsplash.com/photos/ml2cCSUq9VQ",
-          "license": "unsplash"
+          "license": "all-rights-reserved"
         },
         {
           "id": "photo-cXBGJJqtjZE",
-          "title": "a sunset over a lake",
-          "altText": "a sunset over a lake",
-          "year": 2022,
+          "title": "Stokksnes",
+          "altText": "Stokksnes",
+          "location": "Iceland",
+          "year": 2026,
           "image": {
-            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-cXBGJJqtjZE/8aafa68141b28f37d3267513c63cd790/cXBGJJqtjZE.jpg",
-            "width": 3200,
-            "height": 2133,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/3QWRx5RBaCYw3gwsvA5Ivu/b486a82eb9726d95c00674ee430a4e61/897432158_10162920882562105_4349298227089671511_n.jpeg",
+            "width": 2048,
+            "height": 1365,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "medium-start",
           "crop": false,
-          "externalUrl": "https://unsplash.com/photos/a-sunset-over-a-lake-cXBGJJqtjZE",
-          "license": "unsplash"
+          "license": "all-rights-reserved"
         },
         {
           "id": "photo-7kLs7lJHWcM",
-          "title": "green mountain beside body of water during daytime",
-          "altText": "green mountain beside body of water during daytime",
-          "year": 2020,
+          "title": "Horseshoe Bend",
+          "altText": "Horseshoe Bend",
+          "location": "Arizona, US",
+          "year": 2024,
           "image": {
-            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-7kLs7lJHWcM/be55335c313d544691a607898a10b0ea/7kLs7lJHWcM.jpg",
-            "width": 3200,
-            "height": 1797,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/3xMncUAU5STfGiN8TyonCS/247a7c746d39bd878333f6492cca50be/515491905_10160827419652105_8281888841383583176_n.jpg",
+            "width": 2048,
+            "height": 1366,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "slim-center",
           "crop": false,
-          "externalUrl": "https://unsplash.com/photos/green-mountain-beside-body-of-water-during-daytime-7kLs7lJHWcM",
-          "license": "unsplash"
+          "license": "all-rights-reserved"
         },
         {
           "id": "photo-zV3VPWGmW18",
-          "title": "city skyline during night time",
-          "altText": "city skyline during night time",
-          "year": 2020,
+          "title": "Diamond Head",
+          "altText": "Diamond Head",
+          "location": "Hawaii, US",
+          "year": 2019,
           "image": {
-            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-zV3VPWGmW18/58b24b81b2e0d5c03d31e818c5eee678/zV3VPWGmW18.jpg",
-            "width": 3200,
-            "height": 2134,
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/6i3O7Fz3V1YWGwNRKESz0S/1ac5c2dd06dd79442dfd6ebc42b3c95d/75086831_10156236334957105_6840138660474519552_n.jpg",
+            "width": 2048,
+            "height": 1365,
             "contentType": "image/jpeg"
           },
           "orientation": "landscape",
           "layoutVariant": "slim-end",
           "crop": false,
-          "externalUrl": "https://unsplash.com/photos/city-skyline-during-night-time-zV3VPWGmW18",
-          "license": "unsplash"
+          "license": "all-rights-reserved"
         }
       ]
     },
