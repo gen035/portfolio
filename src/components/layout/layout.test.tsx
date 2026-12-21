@@ -7,6 +7,7 @@ import { LanguageSwitcher } from './LanguageSwitcher';
 import { MobileNavigation } from './MobileNavigation';
 import { Section } from './Section';
 import { SiteFooter } from './SiteFooter';
+import { ThemeToggle } from './ThemeToggle';
 
 const navigation = vi.hoisted(() => ({ pathname: '/en', replace: vi.fn() }));
 vi.mock('next/navigation', async (importOriginal) => ({
@@ -98,5 +99,77 @@ describe('SiteFooter', () => {
       '/fr/politique-de-confidentialite',
     );
     vi.useRealTimers();
+  });
+});
+
+describe('ThemeToggle', () => {
+  let changeListener: ((event: MediaQueryListEvent) => void) | undefined;
+  const removeEventListener = vi.fn();
+
+  function stubMatchMedia() {
+    vi.stubGlobal(
+      'matchMedia',
+      vi.fn((query: string) => ({
+        matches: false,
+        media: query,
+        addEventListener: (_: string, listener: (event: MediaQueryListEvent) => void) => {
+          changeListener = listener;
+        },
+        removeEventListener,
+      })),
+    );
+  }
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    localStorage.clear();
+    delete document.documentElement.dataset.theme;
+    changeListener = undefined;
+    removeEventListener.mockClear();
+  });
+
+  it('toggles the theme and persists the choice', async () => {
+    stubMatchMedia();
+    document.documentElement.dataset.theme = 'light';
+    const user = userEvent.setup();
+    renderWithIntl(<ThemeToggle />);
+    const button = screen.getByRole('button');
+
+    await user.click(button);
+    expect(document.documentElement.dataset.theme).toBe('dark');
+    expect(localStorage.getItem('gpm-theme')).toBe('dark');
+
+    await user.click(button);
+    expect(document.documentElement.dataset.theme).toBe('light');
+    expect(localStorage.getItem('gpm-theme')).toBe('light');
+  });
+
+  it('follows system changes while nothing is stored', () => {
+    stubMatchMedia();
+    document.documentElement.dataset.theme = 'light';
+    const { unmount } = renderWithIntl(<ThemeToggle />);
+    expect(changeListener).toBeDefined();
+    changeListener?.({ matches: true } as MediaQueryListEvent);
+    expect(document.documentElement.dataset.theme).toBe('dark');
+    const listener = changeListener;
+    unmount();
+    expect(removeEventListener).toHaveBeenCalledWith('change', listener);
+  });
+
+  it('ignores system changes once a theme is stored', () => {
+    stubMatchMedia();
+    localStorage.setItem('gpm-theme', 'light');
+    document.documentElement.dataset.theme = 'light';
+    renderWithIntl(<ThemeToggle />);
+    expect(changeListener).toBeDefined();
+    changeListener?.({ matches: true } as MediaQueryListEvent);
+    expect(document.documentElement.dataset.theme).toBe('light');
+  });
+
+  it('renders both French labels', () => {
+    stubMatchMedia();
+    renderWithIntl(<ThemeToggle />, { locale: 'fr' });
+    expect(screen.getByText('Passer au thème sombre')).toBeInTheDocument();
+    expect(screen.getByText('Passer au thème clair')).toBeInTheDocument();
   });
 });

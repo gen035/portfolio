@@ -18,3 +18,23 @@
     display: none;
   }
 }
+
+// Icon-only below sm so the header fits 320 px with the theme toggle; the label stays the accessible name.
+.mobile-navigation__label {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+
+  @include bp.up(sm) {
+    position: static;
+    inline-size: auto;
+    block-size: auto;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+  }
+}

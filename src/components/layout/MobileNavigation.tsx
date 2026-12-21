@@ -35,7 +35,7 @@ export function MobileNavigation({ children }: { children: ReactNode }) {
         onClick={() => setOpen((value) => !value)}
       >
         <Icon name={open ? 'close' : 'menu'} />
-        {t('menu')}
+        <span className="mobile-navigation__label">{t('menu')}</span>
       </button>
       <div
         id={panelId}
