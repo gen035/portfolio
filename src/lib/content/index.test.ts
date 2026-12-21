@@ -116,7 +116,7 @@ describe('content layer: contentful mode', () => {
     expect((await getSiteContent('en')).home.hero.bio).toBe(siteEn.home.hero.bio);
     expect(mocks.request).toHaveBeenCalledWith(
       expect.anything(),
-      { locale: 'en-US', preview: false },
+      { locale: 'en-US', defaultLocale: 'en-US', preview: false },
       { preview: false, tags: ['contentful', 'contentful:site'] },
     );
   });
@@ -132,7 +132,7 @@ describe('content layer: contentful mode', () => {
     });
     expect(mocks.request).toHaveBeenCalledWith(
       expect.anything(),
-      { locale: 'en-US', preview: true },
+      { locale: 'en-US', defaultLocale: 'en-US', preview: true },
       expect.objectContaining({ preview: true }),
     );
   });

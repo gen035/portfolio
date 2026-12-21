@@ -10,7 +10,7 @@ export type SeoFieldsFragment = { title: string | null, description: string | nu
 
 export type SocialLinkFieldsFragment = { platform: string | null, label: string | null, url: string | null, sys: { id: string } };
 
-export type PhotographFieldsFragment = { title: string | null, altText: string | null, description: string | null, location: string | null, year: number | null, layoutVariant: string | null, crop: boolean | null, focalPoint: unknown, externalUrl: string | null, license: string | null, sys: { id: string }, image: { url: string | null, width: number | null, height: number | null, contentType: string | null } | null };
+export type PhotographFieldsFragment = { title: string | null, altText: string | null, description: string | null, location: string | null, year: number | null, layoutVariant: string | null, crop: boolean | null, focalPoint: unknown, externalUrl: string | null, license: string | null, sys: { id: string }, image: { url: string | null, width: number | null, height: number | null, contentType: string | null, defaultUrl: string | null, defaultWidth: number | null, defaultHeight: number | null, defaultContentType: string | null } | null };
 
 export type LegalPagesQueryVariables = Exact<{
   locale: string;
@@ -30,11 +30,12 @@ export type MessagesQuery = { translations: { messages: unknown } | null };
 
 export type SiteQueryVariables = Exact<{
   locale: string;
+  defaultLocale: string;
   preview: boolean;
 }>;
 
 
-export type SiteQuery = { siteSettings: { ownerName: string | null, jobTitle: string | null, resume: { url: string | null, fileName: string | null } | null, socialLinksCollection: { items: Array<{ platform: string | null, label: string | null, url: string | null, sys: { id: string } } | null> } | null, defaultSeo: { title: string | null, description: string | null, noIndex: boolean | null, ogImage: { url: string | null, width: number | null, height: number | null, contentType: string | null } | null } | null } | null, homePage: { seo: { title: string | null, description: string | null, noIndex: boolean | null, ogImage: { url: string | null, width: number | null, height: number | null, contentType: string | null } | null } | null, hero: { location: string | null, coordinates: string | null, bio: string | null, resumeLabel: string | null, photographyLinkLabel: string | null, heading: { json: unknown } | null, featuredPhotograph: { title: string | null, altText: string | null, description: string | null, location: string | null, year: number | null, layoutVariant: string | null, crop: boolean | null, focalPoint: unknown, externalUrl: string | null, license: string | null, sys: { id: string }, image: { url: string | null, width: number | null, height: number | null, contentType: string | null } | null } | null } | null, engineering: { heading: string | null, intro: { json: unknown } | null, detailsCollection: { items: Array<{ label: string | null, values: Array<string | null> | null, url: string | null, sys: { id: string } } | null> } | null } | null, photography: { heading: string | null, intro: { json: unknown } | null, linksCollection: { items: Array<{ platform: string | null, label: string | null, url: string | null, sys: { id: string } } | null> } | null, photographsCollection: { items: Array<{ title: string | null, altText: string | null, description: string | null, location: string | null, year: number | null, layoutVariant: string | null, crop: boolean | null, focalPoint: unknown, externalUrl: string | null, license: string | null, sys: { id: string }, image: { url: string | null, width: number | null, height: number | null, contentType: string | null } | null } | null> } | null } | null, contact: { body: string | null, drawerIntro: string | null, successBody: string | null, heading: { json: unknown } | null } | null } | null };
+export type SiteQuery = { siteSettings: { ownerName: string | null, jobTitle: string | null, resume: { url: string | null, fileName: string | null } | null, socialLinksCollection: { items: Array<{ platform: string | null, label: string | null, url: string | null, sys: { id: string } } | null> } | null, defaultSeo: { title: string | null, description: string | null, noIndex: boolean | null, ogImage: { url: string | null, width: number | null, height: number | null, contentType: string | null } | null } | null } | null, homePage: { seo: { title: string | null, description: string | null, noIndex: boolean | null, ogImage: { url: string | null, width: number | null, height: number | null, contentType: string | null } | null } | null, hero: { location: string | null, coordinates: string | null, bio: string | null, resumeLabel: string | null, photographyLinkLabel: string | null, heading: { json: unknown } | null, featuredPhotograph: { title: string | null, altText: string | null, description: string | null, location: string | null, year: number | null, layoutVariant: string | null, crop: boolean | null, focalPoint: unknown, externalUrl: string | null, license: string | null, sys: { id: string }, image: { url: string | null, width: number | null, height: number | null, contentType: string | null, defaultUrl: string | null, defaultWidth: number | null, defaultHeight: number | null, defaultContentType: string | null } | null } | null } | null, engineering: { heading: string | null, intro: { json: unknown } | null, detailsCollection: { items: Array<{ label: string | null, values: Array<string | null> | null, url: string | null, sys: { id: string } } | null> } | null } | null, photography: { heading: string | null, intro: { json: unknown } | null, linksCollection: { items: Array<{ platform: string | null, label: string | null, url: string | null, sys: { id: string } } | null> } | null, photographsCollection: { items: Array<{ title: string | null, altText: string | null, description: string | null, location: string | null, year: number | null, layoutVariant: string | null, crop: boolean | null, focalPoint: unknown, externalUrl: string | null, license: string | null, sys: { id: string }, image: { url: string | null, width: number | null, height: number | null, contentType: string | null, defaultUrl: string | null, defaultWidth: number | null, defaultHeight: number | null, defaultContentType: string | null } | null } | null> } | null } | null, contact: { body: string | null, drawerIntro: string | null, successBody: string | null, heading: { json: unknown } | null } | null } | null };
 
 export class TypedDocumentString<TResult, TVariables>
   extends String
@@ -104,6 +105,10 @@ export const PhotographFieldsFragmentDoc = new TypedDocumentString(`
   license
   image {
     ...ImageAssetFields
+    defaultUrl: url(locale: $defaultLocale)
+    defaultWidth: width(locale: $defaultLocale)
+    defaultHeight: height(locale: $defaultLocale)
+    defaultContentType: contentType(locale: $defaultLocale)
   }
 }
     fragment ImageAssetFields on Asset {
@@ -151,7 +156,7 @@ export const MessagesDocument = new TypedDocumentString(`
 }
     `) as unknown as TypedDocumentString<MessagesQuery, MessagesQueryVariables>;
 export const SiteDocument = new TypedDocumentString(`
-    query Site($locale: String!, $preview: Boolean!) {
+    query Site($locale: String!, $defaultLocale: String!, $preview: Boolean!) {
   siteSettings(id: "siteSettings", locale: $locale, preview: $preview) {
     ownerName
     jobTitle
@@ -265,5 +270,9 @@ fragment PhotographFields on Photograph {
   license
   image {
     ...ImageAssetFields
+    defaultUrl: url(locale: $defaultLocale)
+    defaultWidth: width(locale: $defaultLocale)
+    defaultHeight: height(locale: $defaultLocale)
+    defaultContentType: contentType(locale: $defaultLocale)
   }
 }`) as unknown as TypedDocumentString<SiteQuery, SiteQueryVariables>;

@@ -48,6 +48,11 @@ export const PhotographFields = graphql(`
     license
     image {
       ...ImageAssetFields
+      # Photos are language-neutral: the default-locale file is used when this locale has none.
+      defaultUrl: url(locale: $defaultLocale)
+      defaultWidth: width(locale: $defaultLocale)
+      defaultHeight: height(locale: $defaultLocale)
+      defaultContentType: contentType(locale: $defaultLocale)
     }
   }
 `);

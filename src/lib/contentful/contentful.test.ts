@@ -13,6 +13,13 @@ import { SiteQuery as SiteDocument } from './queries/site';
 const site: SiteQuery = siteEn;
 const legal: LegalPagesQuery = legalEn;
 
+const noDefaultFile = {
+  defaultUrl: null,
+  defaultWidth: null,
+  defaultHeight: null,
+  defaultContentType: null,
+};
+
 const photo = (id: string, width: number, height: number, focalPoint: unknown = null) =>
   ({
     sys: { id },
@@ -31,6 +38,7 @@ const photo = (id: string, width: number, height: number, focalPoint: unknown = 
       width,
       height,
       contentType: 'image/jpeg',
+      ...noDefaultFile,
     },
   }) satisfies PhotographFieldsFragment;
 
@@ -74,6 +82,43 @@ describe('mapSiteContent (live preview fixtures)', () => {
     expect(content.home.hero.featuredPhotograph.orientation).toBe('landscape');
     expect(content.settings.resume.url).toMatch(/^https:\/\/assets\.ctfassets\.net\/.+_en\.pdf$/);
     expect(content.home.engineering.details.length).toBeGreaterThan(0);
+  });
+
+  it('uses the default-locale photo file when the locale has none, and the locale file when it exists', () => {
+    const defaults = {
+      defaultUrl: 'https://images.ctfassets.net/x/default.jpg',
+      defaultWidth: 1365,
+      defaultHeight: 2048,
+      defaultContentType: 'image/jpeg',
+    };
+    const englishOnly = {
+      ...photo('en-only', 1, 1),
+      image: { url: null, width: null, height: null, contentType: null, ...defaults },
+    };
+    const localized = {
+      ...photo('localized', 1200, 800),
+      image: { ...photo('localized', 1200, 800).image, ...defaults },
+    };
+
+    const content = mapSiteContent(withPhotos([englishOnly, localized]));
+    const [first, second] = content.home.photography.photographs;
+    expect(first?.image).toEqual({
+      url: 'https://images.ctfassets.net/x/default.jpg',
+      width: 1365,
+      height: 2048,
+      contentType: 'image/jpeg',
+    });
+    expect(first?.orientation).toBe('portrait');
+    expect(second?.image.url).toBe('https://images.ctfassets.net/x/localized.jpg');
+  });
+
+  it('still drops a photo with no file in any locale', () => {
+    const missing = {
+      ...photo('missing', 1, 1),
+      image: { url: null, width: null, height: null, contentType: null, ...noDefaultFile },
+    };
+    const content = mapSiteContent(withPhotos([missing, photo('ok', 1200, 800)]));
+    expect(content.home.photography.photographs.map((item) => item.id)).toEqual(['ok']);
   });
 
   it('maps French content from the fr-CA response', () => {
@@ -168,7 +213,7 @@ describe('contentfulRequest', () => {
     const { contentfulRequest } = await import('./client');
     const result = contentfulRequest(
       SiteDocument,
-      { locale: 'en-US', preview },
+      { locale: 'en-US', defaultLocale: 'en-US', preview },
       {
         preview,
         tags: ['contentful', 'contentful:site'],

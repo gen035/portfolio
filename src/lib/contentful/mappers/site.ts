@@ -66,9 +66,23 @@ function socialLink(raw: SocialLinkFieldsFragment) {
   return { id: raw.sys.id, platform: opt(raw.platform), label: opt(raw.label), url: opt(raw.url) };
 }
 
+/** The photo file for this locale, or the default-locale file when an editor uploaded only one. */
+function photoImage(raw: PhotographFieldsFragment['image']): ImageAsset | undefined {
+  if (!raw) return undefined;
+  return (
+    image(raw) ??
+    image({
+      url: raw.defaultUrl,
+      width: raw.defaultWidth,
+      height: raw.defaultHeight,
+      contentType: raw.defaultContentType,
+    })
+  );
+}
+
 export function photograph(raw: PhotographFieldsFragment | null | undefined) {
   if (!raw) return undefined;
-  const asset = image(raw.image);
+  const asset = photoImage(raw.image);
   return {
     id: raw.sys.id,
     title: opt(raw.title),

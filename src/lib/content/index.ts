@@ -10,7 +10,7 @@ import messagesEn from '@/content/snapshot/messages.en.json';
 import messagesFr from '@/content/snapshot/messages.fr.json';
 import siteEn from '@/content/snapshot/site.en.json';
 import siteFr from '@/content/snapshot/site.fr.json';
-import type { AppLocale } from '@/i18n/routing';
+import { routing, type AppLocale } from '@/i18n/routing';
 import { contentfulRequest } from '@/lib/contentful/client';
 import { validateMessages } from '@/lib/contentful/mappers/messages';
 import { mapLegalPage, mapSiteContent } from '@/lib/contentful/mappers/site';
@@ -69,7 +69,11 @@ async function snapshotMessages(locale: AppLocale): Promise<Messages> {
 export async function fetchSiteContent(locale: AppLocale, preview: boolean): Promise<SiteContent> {
   const site = await contentfulRequest(
     SiteQuery,
-    { locale: siteConfig.contentfulLocales[locale], preview },
+    {
+      locale: siteConfig.contentfulLocales[locale],
+      defaultLocale: siteConfig.contentfulLocales[routing.defaultLocale],
+      preview,
+    },
     { preview, tags: [CONTENT_TAGS.all, CONTENT_TAGS.site] },
   );
   return mapSiteContent(site);

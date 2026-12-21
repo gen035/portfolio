@@ -1,8 +1,11 @@
 import { graphql } from '../__generated__';
 
-/** Site settings + home page with every section. Locale and preview are inherited by links. */
+/**
+ * Site settings + home page with every section. Locale and preview are inherited by links;
+ * `$defaultLocale` (the space default) supplies photo files missing in `$locale`.
+ */
 export const SiteQuery = graphql(`
-  query Site($locale: String!, $preview: Boolean!) {
+  query Site($locale: String!, $defaultLocale: String!, $preview: Boolean!) {
     siteSettings(id: "siteSettings", locale: $locale, preview: $preview) {
       ownerName
       jobTitle

@@ -59,25 +59,39 @@ describe('profilePageJsonLd', () => {
     expect(JSON.parse(json)['@graph'][1].jobTitle).toBe('</script><script>alert(1)</script>');
   });
 
-  it('lists the featured photo once and links images to the person', () => {
+  const withFeatured = (license: 'unsplash' | 'all-rights-reserved') => {
     const featured = content.home.hero.featuredPhotograph;
-    const local = {
+    return {
       ...content,
       home: {
         ...content.home,
         hero: {
           ...content.home.hero,
-          featuredPhotograph: { ...featured, image: { ...featured.image, url: '/og.jpg' } },
+          featuredPhotograph: {
+            ...featured,
+            license,
+            image: { ...featured.image, url: '/og.jpg' },
+          },
         },
       },
     };
-    const graph = profilePageJsonLd(local, 'fr')['@graph'];
-    const images = graph.filter((node) => node['@type'] === 'ImageObject');
+  };
+  const featuredImage = (license: 'unsplash' | 'all-rights-reserved') =>
+    profilePageJsonLd(withFeatured(license), 'fr')['@graph'].filter(
+      (node) => node['@type'] === 'ImageObject',
+    );
+
+  it('lists the featured photo once and links images to the person', () => {
+    const images = featuredImage('unsplash');
     expect(images).toHaveLength(1 + content.home.photography.photographs.length);
     expect(images[0]).toMatchObject({
       contentUrl: 'https://www.gen-migneron.com/og.jpg',
       creator: { '@id': 'https://www.gen-migneron.com/#person' },
       license: 'https://unsplash.com/license',
     });
+  });
+
+  it('claims no license for an all-rights-reserved photo', () => {
+    expect(featuredImage('all-rights-reserved')[0]).not.toHaveProperty('license');
   });
 });
