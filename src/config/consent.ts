@@ -14,7 +14,7 @@ export const LEGACY_CONSENT_KEYS = ['cookie-consent'] as const;
 
 /** Policy versions = publication date of each policy. They change independently of CONSENT_VERSION and do not re-prompt. */
 export const PRIVACY_POLICY_VERSION = '2026-12-20';
-export const COOKIE_POLICY_VERSION = '2026-12-20';
+export const COOKIE_POLICY_VERSION = '2026-12-21';
 
 /** Optional consent categories actually in use. Add one only with a registry entry in cookies.ts. */
 export const OPTIONAL_CONSENT_CATEGORIES = ['analytics'] as const;

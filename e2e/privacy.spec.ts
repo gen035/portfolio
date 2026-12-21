@@ -7,7 +7,7 @@ import { expect, test } from './fixtures';
  */
 const REGISTERED = {
   cookie: [/^__prerender_bypass$/, /^_ga$/, /^_ga_/],
-  localStorage: [/^gpm-consent$/],
+  localStorage: [/^gpm-consent$/, /^gpm-theme$/],
   sessionStorage: [] as RegExp[],
   indexedDB: [] as RegExp[],
 };
@@ -103,6 +103,11 @@ test('storage, requests and CSP across consent states', async ({ page, context, 
   await page.getByRole('button', { name: 'Envoyer', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Merci, Ada.' })).toBeVisible();
   expect([...hosts].sort()).toEqual(['api.emailjs.com', 'www.googletagmanager.com']);
+
+  // 5. The theme toggle stores only the registered necessary preference.
+  await page.getByRole('button', { name: /^Passer au thème (sombre|clair)$/ }).click();
+  expect((await inventory(page, context)).localStorage).toContain('gpm-theme');
+  expect(unregistered(await inventory(page, context))).toEqual([]);
 
   expect(await cspViolations(page)).toEqual([]);
 });
