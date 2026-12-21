@@ -1225,7 +1225,7 @@
               },
               {
                 "nodeType": "text",
-                "value": ". If you block strictly necessary storage, the banner may reappear.",
+                "value": ". If you block strictly necessary storage, the banner may reappear and your theme choice will not be remembered.",
                 "marks": [],
                 "data": {}
               }
@@ -1249,7 +1249,7 @@
             "content": [
               {
                 "nodeType": "text",
-                "value": "The table below lists each cookie and storage item with its provider, purpose and maximum duration. You can delete them earlier at any time. To learn how personal information is handled, read the ",
+                "value": "The table below lists each cookie and storage item with its provider, purpose and how long it is kept. You can delete them at any time. To learn how personal information is handled, read the ",
                 "marks": [],
                 "data": {}
               },

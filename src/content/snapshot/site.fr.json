@@ -1225,7 +1225,7 @@
               },
               {
                 "nodeType": "text",
-                "value": ". Si vous bloquez le stockage strictement nécessaire, la bannière pourrait s’afficher de nouveau.",
+                "value": ". Si vous bloquez le stockage strictement nécessaire, la bannière pourrait s’afficher de nouveau et votre choix de thème ne sera pas mémorisé.",
                 "marks": [],
                 "data": {}
               }
@@ -1249,7 +1249,7 @@
             "content": [
               {
                 "nodeType": "text",
-                "value": "Le tableau ci-dessous présente chaque témoin et élément de stockage avec son fournisseur, sa finalité et sa durée maximale. Vous pouvez les supprimer plus tôt, en tout temps. Pour savoir comment les renseignements personnels sont traités, consultez la ",
+                "value": "Le tableau ci-dessous présente chaque témoin et élément de stockage avec son fournisseur, sa finalité et sa durée de conservation. Vous pouvez les supprimer en tout temps. Pour savoir comment les renseignements personnels sont traités, consultez la ",
                 "marks": [],
                 "data": {}
               },
