@@ -34,10 +34,8 @@ export function TrackedLink({
     >
       {children}
       {external ? (
-        <>
-          {' '}
-          <span className="visually-hidden">{t('externalLink')}</span>
-        </>
+        // The separating space is hidden too: a visible one would show before following punctuation.
+        <span className="visually-hidden"> {t('externalLink')}</span>
       ) : null}
     </a>
   );

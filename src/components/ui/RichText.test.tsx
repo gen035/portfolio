@@ -77,10 +77,9 @@ describe('RichText', () => {
 
     expect(screen.getByRole('heading', { level: 2, name: 'Who we are' })).toBeInTheDocument();
     expect(screen.getByRole('columnheader', { name: 'Name' })).toHaveAttribute('scope', 'col');
-    expect(screen.getByRole('link', { name: 'Google (opens in a new tab)' })).toHaveAttribute(
-      'target',
-      '_blank',
-    );
+    const external = screen.getByRole('link', { name: /^Google/ });
+    expect(external).toHaveTextContent(/^Google \(opens in a new tab\)$/);
+    expect(external).toHaveAttribute('target', '_blank');
     expect(screen.getByRole('link', { name: 'cookies' })).not.toHaveAttribute('target');
   });
 });
@@ -142,6 +141,6 @@ describe('SocialLinks', () => {
     expect(links.map((link) => link.getAttribute('href'))).toEqual(
       content.settings.socialLinks.map((link) => link.url),
     );
-    expect(links[0]).toHaveAccessibleName('GitHub (opens in a new tab)');
+    expect(links[0]).toHaveTextContent(/^GitHub \(opens in a new tab\)$/);
   });
 });

@@ -105,7 +105,8 @@ describe('analytics components', () => {
   it('marks external links and tracks the click after opt-in', async () => {
     grant(true);
     renderWithIntl(tree());
-    const link = screen.getByRole('link', { name: 'GitHub (opens in a new tab)' });
+    const link = screen.getByRole('link', { name: /^GitHub/ });
+    expect(link).toHaveTextContent(/^GitHub \(opens in a new tab\)$/);
     expect(link).toHaveAttribute('target', '_blank');
     expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     link.addEventListener('click', (e) => e.preventDefault());

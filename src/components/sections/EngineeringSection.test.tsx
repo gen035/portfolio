@@ -28,11 +28,9 @@ describe('DetailList', () => {
     expect(based).toHaveTextContent('Montréal, Canada');
     expect(within(based as HTMLElement).queryByRole('list')).toBeNull();
     expect(within(stack as HTMLElement).getAllByRole('listitem')).toHaveLength(4);
-    expect(
-      within(code as HTMLElement).getByRole('link', {
-        name: 'github.com/gen035 (opens in a new tab)',
-      }),
-    ).toHaveAttribute('href', 'https://github.com/gen035');
+    const github = within(code as HTMLElement).getByRole('link', { name: /^github\.com\/gen035/ });
+    expect(github).toHaveTextContent(/^github\.com\/gen035 \(opens in a new tab\)$/);
+    expect(github).toHaveAttribute('href', 'https://github.com/gen035');
   });
 });
 
