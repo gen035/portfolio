@@ -1,147 +1,76 @@
-# 🚀 Portfolio
+# gen-migneron.com
 
-A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS. Features bilingual support (English/French), dynamic background rotation from Unsplash, and intelligent caching to minimize API calls.
+Bilingual (Canadian English / Quebec French) portfolio for software engineering, team leadership and photography. Next.js App Router on Vercel, content in Contentful, contact through EmailJS, Google Analytics only after opt-in.
 
-Deployed on [Vercel](https://vercel.com).
+| Area | Choice |
+|---|---|
+| Runtime | Node 24 (`.nvmrc`), npm |
+| Framework | Next.js 16 (App Router, Turbopack), React 19, TypeScript (strict) |
+| Styling | Tailwind CSS 4 utilities + colocated BEM SCSS; tokens generated from `src/config/design-tokens.ts` |
+| Content | Contentful GraphQL (typed with GraphQL Code Generator), zod-validated domain model, committed last-known-good snapshot |
+| i18n | next-intl, routes `/en/…` and `/fr/…` with localized legal slugs |
+| Tests | Vitest + Testing Library, Playwright (+ axe) |
 
-## ✨ Features
+## Setup
 
-- **🌐 Bilingual Support:** Seamlessly switch between English and French with locale-aware routing (`/en` and `/fr`).
-- **🎨 Dynamic Backgrounds:** Automatically fetches and rotates through Unsplash images with a user-controlled refresh button.
-- **💾 Smart Caching:** Caches Unsplash API responses for 2 minutes to reduce API overhead while keeping backgrounds fresh.
-- **📧 Contact Form:** Fully functional contact form with email notifications via EmailJS.
-- **🍪 Consent Management:** GDPR-compliant cookie banner with Google Analytics integration that respects user consent preferences.
-- **⚡ Performance Optimized:** Server-side rendering, static generation, and image optimization.
-- **📱 Fully Responsive:** Mobile-first design that works beautifully on all devices.
-- **🎯 Analytics Ready:** Integrated with Google Analytics (loads only after user consent).
-- **♿ Accessible:** Built with semantic HTML and accessibility best practices.
-
-## 🛠️ Tech Stack
-
-| Category | Technology |
-|----------|------------|
-| **Framework** | [Next.js 14](https://nextjs.org/) (React 18) |
-| **Language** | [TypeScript](https://www.typescriptlang.org/) |
-| **Styling** | [Tailwind CSS](https://tailwindcss.com/) + [SCSS](https://sass-lang.com/) |
-| **Icons** | [react-icons](https://react-icons.github.io/react-icons/) (FontAwesome) |
-| **Email** | [EmailJS](https://www.emailjs.com/) |
-| **Analytics** | [Google Analytics](https://analytics.google.com/) |
-| **Performance** | [Vercel Analytics](https://vercel.com/docs/analytics), [Vercel Speed Insights](https://vercel.com/docs/speed-insights) |
-| **Internationalization** | [next-translate](https://github.com/vinissimus/next-translate) |
-| **HTTP Client** | Native `fetch` API |
-| **Hosting** | [Vercel](https://vercel.com) |
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js 18+ and npm
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/gen035/portfolio.git
-   cd portfolio
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Set up environment variables:**
-   Create a `.env.local` file in the root directory:
-   ```env
-   NEXT_PUBLIC_GA_ID=your_google_analytics_id
-   ```
-
-4. **Run the development server:**
-   ```bash
-   npm run dev
-   ```
-
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Build and Production
-
-```bash
-# Build the project
-npm run build
-
-# Start the production server
-npm start
+```sh
+nvm use            # Node 24
+npm ci
+cp .env.example .env.local   # fill in values; never commit them
+npm run dev        # http://localhost:3000
 ```
 
-## 📁 Project Structure
+`npm run dev` reads saved, unpublished Contentful content (Preview API, needs `CONTENTFUL_PREVIEW_TOKEN`); production builds (`npm run build && npm start`, Vercel) read published content only.
 
-```
-src/
-├── app/
-│   ├── [lang]/                    # Locale-based routing
-│   │   ├── layout.tsx             # Root layout with providers
-│   │   ├── page.tsx               # Home page
-│   │   ├── contact/
-│   │   │   └── page.tsx           # Contact page
-│   │   ├── privacy-policy/
-│   │   │   └── page.tsx           # Privacy policy
-│   │   ├── cookie-policy/
-│   │   │   └── page.tsx           # Cookie policy
-│   │   └── styles/
-│   │       ├── _animation.scss
-│   │       ├── _button.scss
-│   │       ├── _cookie-banner.scss
-│   │       ├── _contact.scss
-│   │       ├── _fonts.scss
-│   │       ├── index.scss
-│   │       └── ...
-│   └── middleware.ts              # Locale detection & routing
-├── components/
-│   ├── BackgroundImage.tsx        # Dynamic background with caching
-│   ├── BackgroundSwitcher.tsx     # Background refresh button
-│   ├── CookieBanner.tsx           # Cookie consent banner
-│   ├── ContactForm.tsx            # Email form component
-│   ├── GoogleAnalytics.tsx        # GA integration
-│   ├── SocialMediaLinks.tsx       # Social links footer
-│   └── Skills.tsx                 # Skills showcase
-├── lib/
-│   └── dictionary.ts              # i18n helper
-└── middleware.ts                  # Locale routing middleware
+Without Contentful credentials, run on the committed snapshot: `CONTENT_SOURCE=snapshot npm run dev`.
 
-dictionaries/
-├── en.json                        # English translations
-└── fr.json                        # French translations
+## Scripts
 
-public/
-└── og.jpg                         # Open Graph image
-```
+| Script | Purpose |
+|---|---|
+| `dev`, `build`, `start` | Next.js |
+| `lint`, `typecheck`, `format`, `format:check` | ESLint + Stylelint, `tsc --noEmit`, Prettier |
+| `test` | Vitest unit and component tests |
+| `e2e` | Playwright (builds and starts its own server on `E2E_PORT`, default 3100, with snapshot content) |
+| `e2e:visual`, `e2e:stress` | Screenshot baselines at 9 widths (macOS); overflow checks with long French / missing optional content |
+| `tokens` | Regenerate `src/styles/tokens.css` and `_breakpoints.scss` after editing design tokens |
+| `codegen` | Regenerate GraphQL types from the live Contentful schema (after every content-model migration) |
+| `cf:migrate`, `cf:seed`, `cf:import-photos` | Contentful content model, initial content, one-time Unsplash import |
+| `content:snapshot` | Refresh `src/content/snapshot/` from published content (writes nothing unless both locales validate) |
 
-## 🔧 Configuration
+## Environment variables
 
-### Google Analytics
-Set your GA ID in `.env.local`:
-```env
-NEXT_PUBLIC_GA_ID=G_XXXXXXXXXXXXX
-```
+See `.env.example`. Server secrets never reach the client bundle.
 
-Analytics only loads after the user accepts analytics cookies via the banner.
+| Variable | Scope | Notes |
+|---|---|---|
+| `NEXT_PUBLIC_SITE_URL` | all | Canonical origin, e.g. `https://www.gen-migneron.com` |
+| `CONTENTFUL_SPACE_ID`, `CONTENTFUL_ENVIRONMENT` | server | Environment defaults to `master` |
+| `CONTENTFUL_DELIVERY_TOKEN`, `CONTENTFUL_PREVIEW_TOKEN` | server | Published and draft content |
+| `CONTENTFUL_PREVIEW_SECRET`, `CONTENTFUL_REVALIDATION_SECRET` | server | `openssl rand -hex 32` each |
+| `CONTENTFUL_MANAGEMENT_TOKEN`, `UNSPLASH_CLIENT_ID` | local only | Scripts; never set in Vercel |
+| `CONTENT_SOURCE` | server | `contentful` (default) or `snapshot` |
+| `NEXT_PUBLIC_EMAILJS_SERVICE_ID`, `…_TEMPLATE_ID`, `…_PUBLIC_KEY` | client | Real sends only in production unless `NEXT_PUBLIC_EMAILJS_ALLOW_NON_PRODUCTION=true` |
+| `NEXT_PUBLIC_GA_MEASUREMENT_ID`, `NEXT_PUBLIC_ENABLE_ANALYTICS` | client | Analytics runs only when enabled, configured, in production, and after consent |
 
-### Unsplash API
-The background image rotator uses the Unsplash API (embedded client ID in the component). The API call is cached for 2 minutes to minimize requests.
+## Content and preview
 
-## 📊 Environment Variables
+- Locales: Contentful `en-US` (default, holds the Canadian English copy) and `fr-CA` (no fallback). The site maps them to `en`/`fr`.
+- Every page reads published content with tagged caching. If Contentful fails or returns incomplete content, the site serves the committed snapshot instead.
+- Draft Mode: Contentful preview URL `{SITE_URL}/api/draft?secret={CONTENTFUL_PREVIEW_SECRET}&locale=en&path=/` (`path` can be `/privacy-policy` or `/cookie-policy`). Leave with `/api/draft/disable`.
+- Revalidation webhook: `POST {SITE_URL}/api/revalidate` with header `x-revalidation-secret`, on Entry and Asset publish, unpublish and delete. Pages update without a redeploy.
+- Content-model changes: add `contentful/migrations/NNNN-description.cjs` (never edit an applied one), run `npm run cf:migrate`, then `npm run codegen`.
 
-| Variable | Type | Description |
-|----------|------|-------------|
-| `NEXT_PUBLIC_GA_ID` | string | Google Analytics Measurement ID (optional) |
+## Privacy
 
-## 🌍 Internationalization
+- The registry of every cookie and storage item is `src/config/cookies.ts`; the bilingual inventory on the cookie policy is generated from it.
+- Consent and policy versions live in `src/config/consent.ts`.
+- For any feature or dependency change, follow the maintenance rule in `CLAUDE.md` §9: update the registry and controls, and both policies in both languages.
+- Before consent, the site makes no analytics requests and sets no analytics storage (covered by `e2e/privacy.spec.ts`).
 
-The site uses Next.js locale routing. URLs follow the pattern:
-- English: `/` and `/en/*`
-- French: `/fr/*`
+## Deployment and rollback
 
-Locale detection is handled via [next-translate](https://github.com/vinissimus/next-translate) and custom middleware.
-
-## 🙋 Questions?
-
-Feel free to reach out via the [contact form](https://gen-migneron.com/contact) or check out my [GitHub](https://github.com/gen035).
+- Vercel builds `master` → production; other branches → protected previews (always `noindex`; analytics and real email sends off). Verify a preview before merging.
+- Production needs Node 24.x (`engines`), every variable above except the local-only ones, and Vercel's “Automatically expose System Environment Variables” (without `VERCEL_ENV` production is de-indexed and the contact form dry-runs).
+- Merge with `git merge --no-ff feature-new` so the release is one revertible merge commit.
+- Rollback: Vercel Instant Rollback to the previous production deployment; then `git revert -m 1 <merge commit>` on `master`.

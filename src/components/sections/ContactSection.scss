@@ -1,0 +1,36 @@
+@use 'breakpoints' as bp;
+
+.contact-section {
+  display: grid;
+  gap: 0.5rem;
+
+  @include bp.up(md) {
+    grid-template-columns: 1fr 2fr;
+    gap: var(--spacing-column-gap);
+    align-items: end;
+  }
+}
+
+.contact-section__link {
+  text-decoration: none;
+
+  .rich-text__em {
+    transition: color var(--motion-duration-base) var(--motion-ease);
+  }
+
+  &:hover .rich-text__em {
+    color: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rich-text__em {
+      transition: none;
+    }
+  }
+}
+
+.contact-section__body {
+  max-width: var(--measure-contact);
+  margin-block-start: 1.25rem;
+  color: var(--color-ink-2);
+}

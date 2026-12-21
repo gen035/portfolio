@@ -1,0 +1,32 @@
+.responsive-image {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-paper-2);
+}
+
+.responsive-image--landscape {
+  aspect-ratio: var(--aspect-landscape);
+}
+
+.responsive-image--portrait {
+  aspect-ratio: var(--aspect-portrait);
+}
+
+.responsive-image--square {
+  aspect-ratio: var(--aspect-square);
+}
+
+.responsive-image--tall {
+  aspect-ratio: var(--aspect-tall);
+}
+
+.responsive-image__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.responsive-image__img--cover {
+  height: 100%;
+  object-fit: cover;
+}

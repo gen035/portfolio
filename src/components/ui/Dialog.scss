@@ -1,0 +1,74 @@
+html:has(.dialog[open]) {
+  overflow: hidden;
+}
+
+.dialog {
+  max-width: 100vw;
+  max-height: 100dvh;
+  padding: 0;
+  border: 0;
+  color: var(--color-ink);
+}
+
+.dialog--drawer {
+  width: min(35rem, 100vw);
+  height: 100dvh;
+  margin: 0 0 0 auto;
+  border-inline-start: var(--border-hairline) solid var(--color-ink);
+  background: var(--color-paper);
+
+  &[open] {
+    animation: dialog-drawer-in var(--motion-duration-drawer) var(--motion-ease);
+  }
+
+  &::backdrop {
+    background: var(--color-scrim-drawer);
+    backdrop-filter: blur(2px);
+  }
+}
+
+.dialog--lightbox {
+  width: 100%;
+  max-width: min(68.75rem, 92vw);
+  margin: auto;
+  padding: clamp(0.75rem, 2vw, 1.25rem);
+
+  // Opaque so caption contrast does not depend on the backdrop (and is testable).
+  background: var(--color-ink);
+  color: var(--color-paper);
+
+  &::backdrop {
+    background: var(--color-scrim-lightbox);
+  }
+}
+
+.dialog--panel {
+  width: min(36rem, calc(100vw - 2rem));
+  max-height: min(90dvh, 48rem);
+  margin: auto;
+  overflow: auto;
+  border: var(--border-hairline) solid var(--color-ink);
+  background: var(--color-paper);
+
+  &::backdrop {
+    background: var(--color-scrim-drawer);
+  }
+}
+
+@keyframes dialog-drawer-in {
+  from {
+    transform: translateX(2.5rem);
+    opacity: 0;
+  }
+
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog--drawer[open] {
+    animation: none;
+  }
+}

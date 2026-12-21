@@ -1,0 +1,36 @@
+@use 'breakpoints' as bp;
+
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: var(--z-header);
+  border-block-end: var(--border-hairline) solid var(--color-rule);
+  background: color-mix(in srgb, var(--color-paper) 88%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+.site-header__inner {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+}
+
+.site-header__actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+
+  @include bp.up(md) {
+    gap: 1.75rem;
+  }
+}
+
+.site-header__bar {
+  display: none;
+
+  @include bp.up(md) {
+    display: block;
+  }
+}

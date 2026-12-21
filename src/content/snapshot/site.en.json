@@ -1,0 +1,1289 @@
+{
+  "settings": {
+    "ownerName": "Genevieve Perron Migneron",
+    "jobTitle": "Software Development Team Lead II",
+    "resume": {
+      "url": "https://assets.ctfassets.net/hdmnhvumyvku/resume/15817a81aa90309a17e8e8206368d49e/genevieve_perron-migneron_en.pdf",
+      "fileName": "genevieve_perron-migneron_en.pdf"
+    },
+    "socialLinks": [
+      {
+        "id": "social-github",
+        "platform": "github",
+        "label": "GitHub",
+        "url": "https://github.com/gen035"
+      },
+      {
+        "id": "social-instagram",
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/gen035/"
+      },
+      {
+        "id": "social-unsplash",
+        "platform": "unsplash",
+        "label": "Unsplash",
+        "url": "https://unsplash.com/@gen035"
+      },
+      {
+        "id": "social-linkedin",
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/gen035/"
+      }
+    ],
+    "defaultSeo": {
+      "title": "Genevieve Perron Migneron — Engineering and photography",
+      "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography.",
+      "noIndex": false
+    }
+  },
+  "home": {
+    "seo": {
+      "title": "Genevieve Perron Migneron — Engineering and photography",
+      "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography.",
+      "noIndex": false
+    },
+    "hero": {
+      "location": "Montréal",
+      "coordinates": "45.50° N, 73.57° W",
+      "heading": {
+        "data": {},
+        "content": [
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "I build for the web, lead the people who do, and ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "photograph",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " what I see on the way home.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          }
+        ],
+        "nodeType": "document"
+      },
+      "bio": "Software development team lead at Ubisoft. Front-end at heart — I care about the details users feel but never notice, and the teams that sweat them.",
+      "resumeLabel": "Download résumé",
+      "photographyLinkLabel": "See photographs",
+      "featuredPhotograph": {
+        "id": "photo-vXZ_lC0XN4c",
+        "title": "Icelandic Horses",
+        "altText": "Icelandic Horses",
+        "location": "Iceland",
+        "year": 2026,
+        "image": {
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/2ohn5AaENHhJBderx5eCGr/f610ed3ab33ef02ac989dbfb994bc693/901475063_10162921945002105_3382915604636310940_n.jpeg",
+          "width": 1365,
+          "height": 2048,
+          "contentType": "image/jpeg"
+        },
+        "orientation": "portrait",
+        "layoutVariant": "slim-end",
+        "crop": false,
+        "license": "all-rights-reserved"
+      }
+    },
+    "engineering": {
+      "heading": "Engineering",
+      "intro": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Most days I’m somewhere between a code review and a one-on-one, making sure good work ships and the people doing it are doing well.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": "detail-1",
+          "label": "Role",
+          "values": ["Software Development Team Lead II, Ubisoft"]
+        },
+        {
+          "id": "detail-2",
+          "label": "Based in",
+          "values": ["Montréal, Canada"]
+        },
+        {
+          "id": "detail-3",
+          "label": "Works in",
+          "values": ["English", "français"]
+        },
+        {
+          "id": "detail-4",
+          "label": "Stack",
+          "values": ["JavaScript", "React", "Vue", "Agentic workflows"]
+        },
+        {
+          "id": "detail-5",
+          "label": "Code",
+          "values": ["github.com/gen035"],
+          "url": "https://github.com/gen035"
+        }
+      ]
+    },
+    "photography": {
+      "heading": "Photography",
+      "intro": {
+        "data": {},
+        "content": [
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The other half of how I pay attention. Several of these are free to use on Unsplash — if one ends up in your project, I’d love to see it.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          }
+        ],
+        "nodeType": "document"
+      },
+      "links": [
+        {
+          "id": "social-unsplash",
+          "platform": "unsplash",
+          "label": "Unsplash",
+          "url": "https://unsplash.com/@gen035"
+        },
+        {
+          "id": "social-instagram",
+          "platform": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gen035/"
+        }
+      ],
+      "photographs": [
+        {
+          "id": "photo-3lMklr-CWZQ",
+          "title": "Natural History Museum",
+          "altText": "Natural History Museum",
+          "location": "London, UK",
+          "year": 2024,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-3lMklr-CWZQ/99650dee9f715d90077a51253091c0b0/3lMklr-CWZQ.jpg",
+            "width": 3200,
+            "height": 2133,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "wide-start",
+          "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-many-windows-and-people-walking-around-3lMklr-CWZQ",
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-VeqNYxZQlro",
+          "title": "Moulin Rouge",
+          "altText": "Moulin Rouge",
+          "location": "Paris",
+          "year": 2023,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-VeqNYxZQlro/f078ecf9c6acaea1def69c0ef6e7b5ea/VeqNYxZQlro.jpg",
+            "width": 3200,
+            "height": 2134,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-end",
+          "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-a-neon-sign-on-the-side-of-it-VeqNYxZQlro",
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-iALaQRdAduQ",
+          "title": "The Louvre",
+          "altText": "The Louvre",
+          "location": "Paris, France",
+          "year": 2023,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-iALaQRdAduQ/f73478bbadc20c6b3caa8f6b5f5fcb5a/iALaQRdAduQ.jpg",
+            "width": 3200,
+            "height": 2133,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-offset",
+          "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-very-tall-building-with-a-very-tall-glass-pyramid-iALaQRdAduQ",
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-ml2cCSUq9VQ",
+          "title": "The Shard",
+          "altText": "The Shard",
+          "location": "London, UK",
+          "year": 2024,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/uyIHSgKunI4KPkYKLtrgh/40cc8b3b3749bd6c6f32015b76456efc/515945721_10160858416652105_7127349164181063548_n.jpg",
+            "width": 1366,
+            "height": 2048,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "portrait",
+          "layoutVariant": "wide-end-drop",
+          "crop": false,
+          "license": "all-rights-reserved"
+        },
+        {
+          "id": "photo-cXBGJJqtjZE",
+          "title": "Stokksnes",
+          "altText": "Stokksnes",
+          "location": "Iceland",
+          "year": 2026,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/3QWRx5RBaCYw3gwsvA5Ivu/b486a82eb9726d95c00674ee430a4e61/897432158_10162920882562105_4349298227089671511_n.jpeg",
+            "width": 2048,
+            "height": 1365,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "medium-start",
+          "crop": false,
+          "license": "all-rights-reserved"
+        },
+        {
+          "id": "photo-7kLs7lJHWcM",
+          "title": "Horseshoe Bend",
+          "altText": "Horseshoe Bend",
+          "location": "Arizona, US",
+          "year": 2024,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/3xMncUAU5STfGiN8TyonCS/247a7c746d39bd878333f6492cca50be/515491905_10160827419652105_8281888841383583176_n.jpg",
+            "width": 2048,
+            "height": 1366,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-center",
+          "crop": false,
+          "license": "all-rights-reserved"
+        },
+        {
+          "id": "photo-zV3VPWGmW18",
+          "title": "Diamond Head",
+          "altText": "Diamond Head",
+          "location": "Hawaii, US",
+          "year": 2019,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/6i3O7Fz3V1YWGwNRKESz0S/1ac5c2dd06dd79442dfd6ebc42b3c95d/75086831_10156236334957105_6840138660474519552_n.jpg",
+            "width": 2048,
+            "height": 1365,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-end",
+          "crop": false,
+          "license": "all-rights-reserved"
+        }
+      ]
+    },
+    "contact": {
+      "heading": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Say ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "bonjour.",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "body": "About a role, a project, or a photo you’d like to use — I read everything.",
+      "drawerIntro": "Tell me a little about what you have in mind. I usually reply within a couple of days.",
+      "successBody": "Your message is on its way. I’ll get back to you at the address you gave."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "kind": "privacy",
+      "title": "Privacy Policy",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This policy explains how personal information is collected, used, shared and protected when you visit gen-migneron.com (the “site”), the personal website of Genevieve Perron Migneron.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Who is responsible",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The site is operated by Genevieve Perron Migneron in Montréal, Quebec, Canada. She is also the person in charge of the protection of personal information. You can reach her at ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "mailto:info@gen-migneron.com"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "info@gen-migneron.com",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ".",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What personal information is collected",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Contact form: ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "your name, your email address, the topic you choose and your message. They are sent only when you submit the form.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Audience measurement, only if you accept it: ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "pseudonymous identifiers stored in the analytics cookies _ga and _ga_<ID> and information about your visit, such as the pages viewed, interactions such as downloading the résumé, opening a photo, following an external link or sending the contact form (only the topic, never what you write), an approximate location derived by Google, your device and browser type, and your language. See the ",
+                        "marks": [],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "hyperlink",
+                        "data": {
+                          "uri": "/en/cookie-policy"
+                        },
+                        "content": [
+                          {
+                            "nodeType": "text",
+                            "value": "Cookie Policy",
+                            "marks": [],
+                            "data": {}
+                          }
+                        ]
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": ".",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Technical data: ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "like any website, the services that deliver the site receive the technical information needed to do so, such as your IP address, your browser and the page or file requested. This includes the hosting provider and Contentful, EmailJS when you send the form, and Google only if you accept analytics.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Your cookie choice, ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "stored in your browser so the banner does not reappear.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The site does not ask for sensitive information. Please do not include any in your message.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "How it is used",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "To read and reply to your message.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "With your consent, to measure visits and understand, in aggregate, which content is useful.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "To deliver, secure and troubleshoot the site.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Personal information is not sold, rented or used for advertising, and no automated decision is made about you.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Consent",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "By sending the contact form, you consent to your information being used to reply to you. Audience measurement is off by default: Google Analytics is not loaded and no analytics cookie is set unless you choose “Accept all” or turn on Analytics in the cookie preferences. You can withdraw that consent at any time with the “Cookie preferences” button at the bottom of every page; this site’s analytics cookies are then deleted.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Service providers and processing outside Quebec",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The site relies on the following providers, which receive personal information only as needed to provide their service:",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "EmailJS ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "(emailjs.com) relays contact form submissions by email.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Google Analytics ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "(Google), only if you accept analytics cookies.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Vercel ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "hosts the site and processes technical request data.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Apple ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "(iCloud Mail) hosts the site owner’s mailbox, where contact messages are received and kept.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Contentful ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "stores the site’s editorial content and delivers its images and résumé files. Your browser downloads these files directly from Contentful’s content delivery network, which receives the technical information needed to send them (such as your IP address and browser type). Contentful does not receive anything you enter on the site.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "These providers may store or process information outside Quebec and Canada, including in the United States, where it may be accessible under the laws of those jurisdictions.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Retention",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Messages are kept only as long as necessary for the purpose for which they were collected. Google Analytics automatically deletes detailed visit data linked to its cookies after 2 months; aggregated statistics, such as the total number of visits per page, are kept. Your cookie choice is kept in your browser for 12 months.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Security",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Personal information is protected by security measures appropriate to its sensitivity, including encrypted connections (HTTPS) for all pages and form submissions. Contact messages are sent only to the site owner’s mailbox.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Your rights",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Subject to applicable law, you can ask to access your personal information, to have it corrected or deleted, and withdraw your consent. Send your request to ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "mailto:info@gen-migneron.com"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "info@gen-migneron.com",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ". You can also file a complaint with the ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.cai.gouv.qc.ca/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Commission d’accès à l’information du Québec",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": " or contact the ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.priv.gc.ca/en/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Office of the Privacy Commissioner of Canada",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ".",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Changes to this policy",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This policy is updated when practices change. The effective and revision dates appear at the top of this page.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-12-20",
+      "revisedDate": "2026-12-20",
+      "seo": {
+        "title": "Privacy policy — Genevieve Perron Migneron",
+        "description": "How personal information is collected, used and protected on gen-migneron.com.",
+        "noIndex": false
+      }
+    },
+    "cookie": {
+      "kind": "cookie",
+      "title": "Cookie Policy",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This policy explains the cookies and similar technologies, such as local storage, used on gen-migneron.com, and how you can control them.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What cookies are",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Cookies are small files a website stores in your browser. Local storage works in a similar way but is not sent to the server. Both can remember information between visits.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Categories used on this site",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Strictly necessary: ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "they remember your cookie choice and, for site editors only, enable content previews. They are set without consent and cannot be turned off.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Analytics: ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "Google Analytics measures visits with two analytics cookies that it sets on this site’s own domain: _ga, which distinguishes visitors, and _ga_<ID>, which keeps the state of your visit. Google sets them to expire after 2 years; your browser may delete them sooner. They are set only after you accept analytics and are deleted if you withdraw your consent. Until then, nothing is measured.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The site uses no functional, advertising or social media cookies. It embeds no third-party content such as videos, maps or social media widgets, and it serves its fonts from its own server. Its images are delivered by Contentful (see the ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "/en/privacy-policy"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Privacy Policy",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ").",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Your choices",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "On your first visit, a banner offers “Accept all”, “Reject all” and “Choose”, with equal prominence. Until you make a choice, the banner appears each time you open the site; closing the preferences without saving does not count as a choice. Your choice is kept for 12 months; after that, or if the site’s uses change significantly, you will be asked again. You can change your choice at any time with the “Manage cookie preferences” button below or the “Cookie preferences” button at the bottom of every page.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "You can also block or delete cookies in your browser settings, and Google offers a ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://tools.google.com/dlpage/gaoptout"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "browser add-on to opt out of Google Analytics",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ". If you block strictly necessary storage, the banner may reappear.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Cookies and storage in detail",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The table below lists each cookie and storage item with its provider, purpose and maximum duration. You can delete them earlier at any time. To learn how personal information is handled, read the ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "/en/privacy-policy"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Privacy Policy",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ".",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-12-20",
+      "revisedDate": "2026-12-20",
+      "seo": {
+        "title": "Cookie policy — Genevieve Perron Migneron",
+        "description": "Cookies and similar storage used on gen-migneron.com, and how to manage your choices.",
+        "noIndex": false
+      }
+    }
+  }
+}

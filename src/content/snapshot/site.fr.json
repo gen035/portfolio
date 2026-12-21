@@ -1,0 +1,1289 @@
+{
+  "settings": {
+    "ownerName": "Genevieve Perron Migneron",
+    "jobTitle": "Chef d’équipe en développement logiciel II",
+    "resume": {
+      "url": "https://assets.ctfassets.net/hdmnhvumyvku/resume/8b7de2c8c54dbbce12d734393073dc39/genevieve_perron-migneron_fr.pdf",
+      "fileName": "genevieve_perron-migneron_fr.pdf"
+    },
+    "socialLinks": [
+      {
+        "id": "social-github",
+        "platform": "github",
+        "label": "GitHub",
+        "url": "https://github.com/gen035"
+      },
+      {
+        "id": "social-instagram",
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/gen035/"
+      },
+      {
+        "id": "social-unsplash",
+        "platform": "unsplash",
+        "label": "Unsplash",
+        "url": "https://unsplash.com/@gen035"
+      },
+      {
+        "id": "social-linkedin",
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/gen035/"
+      }
+    ],
+    "defaultSeo": {
+      "title": "Genevieve Perron Migneron — Développement et photographie",
+      "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie.",
+      "noIndex": false
+    }
+  },
+  "home": {
+    "seo": {
+      "title": "Genevieve Perron Migneron — Développement et photographie",
+      "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie.",
+      "noIndex": false
+    },
+    "hero": {
+      "location": "Montréal",
+      "coordinates": "45.50° N, 73.57° W",
+      "heading": {
+        "data": {},
+        "content": [
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Je développe pour le web, je dirige les gens qui le font, et je ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "photographie",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " ce que je vois en rentrant.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          }
+        ],
+        "nodeType": "document"
+      },
+      "bio": "Chef d’équipe en développement logiciel chez Ubisoft. Front-end dans l’âme — les détails que l’on ressent sans les remarquer, et les équipes qui s’en soucient.",
+      "resumeLabel": "Télécharger le CV",
+      "photographyLinkLabel": "Voir les photos",
+      "featuredPhotograph": {
+        "id": "photo-vXZ_lC0XN4c",
+        "title": "Icelandic Horses",
+        "altText": "Icelandic Horses",
+        "location": "Islande",
+        "year": 2026,
+        "image": {
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/2ohn5AaENHhJBderx5eCGr/f610ed3ab33ef02ac989dbfb994bc693/901475063_10162921945002105_3382915604636310940_n.jpeg",
+          "width": 1365,
+          "height": 2048,
+          "contentType": "image/jpeg"
+        },
+        "orientation": "portrait",
+        "layoutVariant": "slim-end",
+        "crop": false,
+        "license": "all-rights-reserved"
+      }
+    },
+    "engineering": {
+      "heading": "Développement",
+      "intro": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "La plupart du temps, je suis entre une revue de code et un un-à-un, à m’assurer que le bon travail sort et que les gens qui le font vont bien.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": "detail-1",
+          "label": "Poste",
+          "values": ["Chef d’équipe en développement logiciel II, Ubisoft"]
+        },
+        {
+          "id": "detail-2",
+          "label": "Basée à",
+          "values": ["Montréal, Canada"]
+        },
+        {
+          "id": "detail-3",
+          "label": "Langues",
+          "values": ["English", "français"]
+        },
+        {
+          "id": "detail-4",
+          "label": "Outils",
+          "values": ["JavaScript", "React", "Vue", "Flux de travail agentiques"]
+        },
+        {
+          "id": "detail-5",
+          "label": "Code",
+          "values": ["github.com/gen035"],
+          "url": "https://github.com/gen035"
+        }
+      ]
+    },
+    "photography": {
+      "heading": "Photographie",
+      "intro": {
+        "data": {},
+        "content": [
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "L’autre moitié de ma façon de porter attention. Plusieurs de ces photos sont libres d’utilisation sur Unsplash — si l’une se retrouve dans votre projet, j’aimerais la voir.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          }
+        ],
+        "nodeType": "document"
+      },
+      "links": [
+        {
+          "id": "social-unsplash",
+          "platform": "unsplash",
+          "label": "Unsplash",
+          "url": "https://unsplash.com/@gen035"
+        },
+        {
+          "id": "social-instagram",
+          "platform": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gen035/"
+        }
+      ],
+      "photographs": [
+        {
+          "id": "photo-3lMklr-CWZQ",
+          "title": "Natural History Museum",
+          "altText": "Natural History Museum",
+          "location": "London, UK",
+          "year": 2024,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-3lMklr-CWZQ/dcb3a3ac9b0bc27e1a72e9f32010de48/3lMklr-CWZQ.jpg",
+            "width": 3200,
+            "height": 2133,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "wide-start",
+          "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-many-windows-and-people-walking-around-3lMklr-CWZQ",
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-VeqNYxZQlro",
+          "title": "Moulin Rouge",
+          "altText": "Moulin Rouge",
+          "location": "Paris",
+          "year": 2023,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-VeqNYxZQlro/9feb2737948429d31bf92af36dbf1e5a/VeqNYxZQlro.jpg",
+            "width": 3200,
+            "height": 2134,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-end",
+          "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-large-building-with-a-neon-sign-on-the-side-of-it-VeqNYxZQlro",
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-iALaQRdAduQ",
+          "title": "The Louvre",
+          "altText": "The Louvre",
+          "location": "Paris, France",
+          "year": 2023,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/unsplash-iALaQRdAduQ/1b67825f9285da7b5ea12f68cd4225ad/iALaQRdAduQ.jpg",
+            "width": 3200,
+            "height": 2133,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "narrow-offset",
+          "crop": false,
+          "externalUrl": "https://unsplash.com/photos/a-very-tall-building-with-a-very-tall-glass-pyramid-iALaQRdAduQ",
+          "license": "unsplash"
+        },
+        {
+          "id": "photo-ml2cCSUq9VQ",
+          "title": "The Shard",
+          "altText": "The Shard",
+          "location": "London, UK",
+          "year": 2024,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/uyIHSgKunI4KPkYKLtrgh/40cc8b3b3749bd6c6f32015b76456efc/515945721_10160858416652105_7127349164181063548_n.jpg",
+            "width": 1366,
+            "height": 2048,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "portrait",
+          "layoutVariant": "wide-end-drop",
+          "crop": false,
+          "license": "all-rights-reserved"
+        },
+        {
+          "id": "photo-cXBGJJqtjZE",
+          "title": "Stokksnes",
+          "altText": "Stokksnes",
+          "location": "Islande",
+          "year": 2026,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/3QWRx5RBaCYw3gwsvA5Ivu/b486a82eb9726d95c00674ee430a4e61/897432158_10162920882562105_4349298227089671511_n.jpeg",
+            "width": 2048,
+            "height": 1365,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "medium-start",
+          "crop": false,
+          "license": "all-rights-reserved"
+        },
+        {
+          "id": "photo-7kLs7lJHWcM",
+          "title": "Horseshoe Bend",
+          "altText": "Horseshoe Bend",
+          "location": "Arizona, US",
+          "year": 2024,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/3xMncUAU5STfGiN8TyonCS/247a7c746d39bd878333f6492cca50be/515491905_10160827419652105_8281888841383583176_n.jpg",
+            "width": 2048,
+            "height": 1366,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-center",
+          "crop": false,
+          "license": "all-rights-reserved"
+        },
+        {
+          "id": "photo-zV3VPWGmW18",
+          "title": "Diamond Head",
+          "altText": "Diamond Head",
+          "location": "Hawaii, US",
+          "year": 2019,
+          "image": {
+            "url": "https://images.ctfassets.net/hdmnhvumyvku/6i3O7Fz3V1YWGwNRKESz0S/1ac5c2dd06dd79442dfd6ebc42b3c95d/75086831_10156236334957105_6840138660474519552_n.jpg",
+            "width": 2048,
+            "height": 1365,
+            "contentType": "image/jpeg"
+          },
+          "orientation": "landscape",
+          "layoutVariant": "slim-end",
+          "crop": false,
+          "license": "all-rights-reserved"
+        }
+      ]
+    },
+    "contact": {
+      "heading": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Dites ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "bonjour.",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "body": "Pour un poste, un projet ou une photo à utiliser — je lis tout.",
+      "drawerIntro": "Dites-m’en un peu plus sur ce que vous avez en tête. Je réponds habituellement en quelques jours.",
+      "successBody": "Votre message est en route. Je vous répondrai à l’adresse indiquée."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "kind": "privacy",
+      "title": "Politique de confidentialité",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Cette politique explique comment les renseignements personnels sont recueillis, utilisés, communiqués et protégés lorsque vous visitez gen-migneron.com (le « site »), le site personnel de Genevieve Perron Migneron.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Responsable",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Le site est exploité par Genevieve Perron Migneron, à Montréal (Québec), au Canada. Elle est aussi la personne responsable de la protection des renseignements personnels. Vous pouvez la joindre à ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "mailto:info@gen-migneron.com"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "info@gen-migneron.com",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ".",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Renseignements recueillis",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Formulaire de contact : ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "votre nom, votre adresse courriel, le sujet choisi et votre message. Ils ne sont transmis que lorsque vous envoyez le formulaire.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Mesure d’audience, seulement si vous l’acceptez : ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "des identifiants pseudonymes enregistrés dans les témoins de mesure d’audience _ga et _ga_<ID> et des renseignements sur votre visite, comme les pages consultées, des interactions comme le téléchargement du CV, l’ouverture d’une photo, un clic vers un lien externe ou l’envoi du formulaire (le sujet seulement, jamais ce que vous écrivez), une localisation approximative déduite par Google, le type d’appareil et de navigateur et la langue. Consultez la ",
+                        "marks": [],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "hyperlink",
+                        "data": {
+                          "uri": "/fr/politique-de-temoins"
+                        },
+                        "content": [
+                          {
+                            "nodeType": "text",
+                            "value": "Politique de témoins",
+                            "marks": [],
+                            "data": {}
+                          }
+                        ]
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": ".",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Données techniques : ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "comme pour tout site Web, les services qui diffusent le site reçoivent les renseignements techniques nécessaires, comme votre adresse IP, votre navigateur et la page ou le fichier demandé. Cela comprend l’hébergeur et Contentful, EmailJS lorsque vous envoyez le formulaire et Google, seulement si vous acceptez la mesure d’audience.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Votre choix concernant les témoins, ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "enregistré dans votre navigateur pour que la bannière ne s’affiche plus.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Le site ne demande aucun renseignement sensible. Veuillez ne pas en inclure dans votre message.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Utilisation",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Lire votre message et y répondre.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Avec votre consentement, mesurer la fréquentation et comprendre, de façon globale, quels contenus sont utiles.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Fournir, sécuriser et dépanner le site.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Les renseignements personnels ne sont ni vendus, ni loués, ni utilisés à des fins publicitaires, et aucune décision automatisée n’est prise à votre sujet.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Consentement",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "En envoyant le formulaire de contact, vous consentez à ce que vos renseignements servent à vous répondre. La mesure d’audience est désactivée par défaut : Google Analytics n’est pas chargé et aucun témoin de mesure n’est déposé, sauf si vous choisissez « Tout accepter » ou activez la mesure d’audience dans les préférences de témoins. Vous pouvez retirer ce consentement en tout temps grâce au bouton « Préférences de témoins » au bas de chaque page; les témoins de mesure d’audience du site sont alors supprimés.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Fournisseurs de services et traitement à l’extérieur du Québec",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Le site fait appel aux fournisseurs suivants, qui ne reçoivent des renseignements personnels que dans la mesure nécessaire à leur service :",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "EmailJS ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "(emailjs.com) achemine par courriel les messages du formulaire de contact.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Google Analytics ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "(Google), seulement si vous acceptez les témoins de mesure d’audience.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Vercel ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "héberge le site et traite les données techniques des requêtes.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Apple ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "(iCloud Mail) héberge la boîte de courriel de la propriétaire du site, où les messages de contact sont reçus et conservés.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Contentful ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "stocke le contenu éditorial du site et diffuse ses images et ses fichiers de CV. Votre navigateur télécharge ces fichiers directement depuis le réseau de diffusion de contenu de Contentful, qui reçoit les renseignements techniques nécessaires à leur envoi (comme votre adresse IP et le type de navigateur). Contentful ne reçoit rien de ce que vous saisissez sur le site.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Ces fournisseurs peuvent conserver ou traiter des renseignements à l’extérieur du Québec et du Canada, notamment aux États-Unis, où ils peuvent être accessibles en vertu des lois de ces territoires.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Conservation",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Les messages ne sont conservés que le temps nécessaire aux fins pour lesquelles ils ont été recueillis. Google Analytics supprime automatiquement après 2 mois les données de visite détaillées liées à ses témoins; les statistiques agrégées, comme le nombre total de visites par page, sont conservées. Votre choix concernant les témoins est conservé dans votre navigateur pendant 12 mois.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Sécurité",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Les renseignements personnels sont protégés par des mesures de sécurité adaptées à leur sensibilité, notamment des connexions chiffrées (HTTPS) pour toutes les pages et l’envoi du formulaire. Les messages de contact sont transmis uniquement à la boîte de courriel de la propriétaire du site.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Vos droits",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Sous réserve des lois applicables, vous pouvez demander l’accès à vos renseignements personnels, leur rectification ou leur suppression, et retirer votre consentement. Écrivez à ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "mailto:info@gen-migneron.com"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "info@gen-migneron.com",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ". Vous pouvez aussi porter plainte auprès de la ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.cai.gouv.qc.ca/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Commission d’accès à l’information du Québec",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": " ou communiquer avec le ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.priv.gc.ca/fr/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Commissariat à la protection de la vie privée du Canada",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ".",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Modifications",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Cette politique est mise à jour lorsque les pratiques changent. Les dates d’entrée en vigueur et de révision figurent en haut de la page.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-12-20",
+      "revisedDate": "2026-12-20",
+      "seo": {
+        "title": "Politique de confidentialité — Genevieve Perron Migneron",
+        "description": "Comment les renseignements personnels sont recueillis, utilisés et protégés sur gen-migneron.com.",
+        "noIndex": false
+      }
+    },
+    "cookie": {
+      "kind": "cookie",
+      "title": "Politique de témoins",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Cette politique explique les témoins (cookies) et les technologies semblables, comme le stockage local, utilisés sur gen-migneron.com, et comment vous pouvez les contrôler.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Qu’est-ce qu’un témoin?",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Un témoin est un petit fichier qu’un site Web enregistre dans votre navigateur. Le stockage local fonctionne de façon semblable, mais n’est pas transmis au serveur. Les deux permettent de mémoriser des renseignements d’une visite à l’autre.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Catégories utilisées sur ce site",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "unordered-list",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Strictement nécessaires : ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "ils mémorisent votre choix concernant les témoins et, pour les personnes qui éditent le site seulement, permettent l’aperçu du contenu. Ils sont déposés sans consentement et ne peuvent pas être désactivés.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "nodeType": "list-item",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "paragraph",
+                    "data": {},
+                    "content": [
+                      {
+                        "nodeType": "text",
+                        "value": "Mesure d’audience : ",
+                        "marks": [
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "data": {}
+                      },
+                      {
+                        "nodeType": "text",
+                        "value": "Google Analytics mesure les visites au moyen de deux témoins de mesure d’audience qu’il dépose sur le domaine de ce site : _ga, qui distingue les visiteurs, et _ga_<ID>, qui conserve l’état de votre visite. Google les fait expirer après 2 ans; votre navigateur peut les supprimer plus tôt. Ils ne sont déposés qu’après votre acceptation de la mesure d’audience et sont supprimés si vous retirez votre consentement. D’ici là, rien n’est mesuré.",
+                        "marks": [],
+                        "data": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Le site n’utilise aucun témoin fonctionnel, publicitaire ou de réseau social. Il n’intègre aucun contenu de tiers comme des vidéos, des cartes ou des modules de réseaux sociaux, et il sert ses polices de caractères depuis son propre serveur. Ses images sont diffusées par Contentful (voir la ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "/fr/politique-de-confidentialite"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Politique de confidentialité",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ").",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Vos choix",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Lors de votre première visite, une bannière propose « Tout accepter », « Tout refuser » et « Choisir », avec la même importance visuelle. Tant que vous n’avez pas fait de choix, la bannière s’affiche chaque fois que vous ouvrez le site; fermer les préférences sans les enregistrer ne compte pas comme un choix. Votre choix est conservé pendant 12 mois; après ce délai, ou si les utilisations du site changent de façon importante, il vous sera demandé de nouveau. Vous pouvez modifier votre choix en tout temps avec le bouton « Gérer les préférences de témoins » ci-dessous ou le bouton « Préférences de témoins » au bas de chaque page.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Vous pouvez aussi bloquer ou supprimer les témoins dans les réglages de votre navigateur, et Google offre un ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://tools.google.com/dlpage/gaoptout?hl=fr"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "module complémentaire de navigateur pour désactiver Google Analytics",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ". Si vous bloquez le stockage strictement nécessaire, la bannière pourrait s’afficher de nouveau.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Témoins et stockage en détail",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Le tableau ci-dessous présente chaque témoin et élément de stockage avec son fournisseur, sa finalité et sa durée maximale. Vous pouvez les supprimer plus tôt, en tout temps. Pour savoir comment les renseignements personnels sont traités, consultez la ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "/fr/politique-de-confidentialite"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Politique de confidentialité",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ".",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "effectiveDate": "2026-12-20",
+      "revisedDate": "2026-12-20",
+      "seo": {
+        "title": "Politique de témoins — Genevieve Perron Migneron",
+        "description": "Témoins et stockage similaire utilisés sur gen-migneron.com, et comment gérer vos choix.",
+        "noIndex": false
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+@use 'breakpoints' as bp;
+
+// Offset composition: content sits in the second track of `1fr 2fr` from md.
+.engineering {
+  @include bp.up(md) {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--spacing-column-gap);
+  }
+}
+
+.engineering__body {
+  @include bp.up(md) {
+    grid-column: 2;
+  }
+}
+
+.engineering__lede {
+  max-width: var(--measure-lede);
+  margin-block-end: 2.5rem;
+  color: var(--color-ink-2);
+  font-family: var(--font-serif);
+  font-size: var(--text-lede);
+  line-height: var(--text-lede--line-height);
+  text-wrap: pretty;
+}

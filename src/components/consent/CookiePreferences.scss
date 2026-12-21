@@ -1,0 +1,30 @@
+.cookie-preferences {
+  padding: 1.5rem clamp(1.25rem, 4vw, 2rem) 1.75rem;
+}
+
+.cookie-preferences__top {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-block-end: 0.75rem;
+}
+
+.cookie-preferences__title {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: var(--font-weight-regular);
+  line-height: 1.1;
+}
+
+.cookie-preferences__intro {
+  margin-block-end: 1rem;
+  color: var(--color-ink-2);
+}
+
+.cookie-preferences__actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-block-start: 1rem;
+  border-block-start: var(--border-hairline) solid var(--color-rule);
+}
