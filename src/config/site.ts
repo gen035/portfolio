@@ -5,6 +5,8 @@ export const siteConfig = {
   url: clientEnv.NEXT_PUBLIC_SITE_URL.replace(/\/$/, ''),
   /** Fallback only (error pages when content fails entirely); the visible name comes from the CMS. */
   ownerName: 'Genevieve Perron Migneron',
+  /** Home-screen label under the installed icon (web app manifest `short_name`). */
+  appShortName: 'Gen',
   /** Contentful locale codes (space default en-US stores the Canadian English copy). */
   contentfulLocales: { en: 'en-US', fr: 'fr-CA' },
   htmlLang: { en: 'en-CA', fr: 'fr-CA' },
@@ -14,6 +16,7 @@ export const siteConfig = {
 } as const satisfies {
   url: string;
   ownerName: string;
+  appShortName: string;
   contentfulLocales: Record<AppLocale, string>;
   htmlLang: Record<AppLocale, string>;
   ogLocale: Record<AppLocale, string>;
