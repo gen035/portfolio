@@ -70,6 +70,7 @@ See `.env.example`. Server secrets never reach the client bundle.
 
 ## Deployment and rollback
 
-- Vercel builds `master` → production; other branches → protected previews (always `noindex`; analytics and real email sends off).
-- Production needs Node 24.x and every variable above except the local-only ones.
-- Rollback: Vercel Instant Rollback to the previous production deployment, then `git revert -m 1 <merge commit>` on `master`.
+- Vercel builds `master` → production; other branches → protected previews (always `noindex`; analytics and real email sends off). Verify a preview before merging.
+- Production needs Node 24.x (`engines`), every variable above except the local-only ones, and Vercel's “Automatically expose System Environment Variables” (without `VERCEL_ENV` production is de-indexed and the contact form dry-runs).
+- Merge with `git merge --no-ff feature-new` so the release is one revertible merge commit.
+- Rollback: Vercel Instant Rollback to the previous production deployment; then `git revert -m 1 <merge commit>` on `master`.
