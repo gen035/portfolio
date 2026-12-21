@@ -105,6 +105,8 @@ test('storage, requests and CSP across consent states', async ({ page, context, 
   expect([...hosts].sort()).toEqual(['api.emailjs.com', 'www.googletagmanager.com']);
 
   // 5. The theme toggle stores only the registered necessary preference.
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toHaveCount(0);
   await page.getByRole('button', { name: /^Passer au thème (sombre|clair)$/ }).click();
   expect((await inventory(page, context)).localStorage).toContain('gpm-theme');
   expect(unregistered(await inventory(page, context))).toEqual([]);
