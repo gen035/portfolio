@@ -53,6 +53,8 @@ test.describe('system light', () => {
     await page.goto('/en');
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await expect(page.locator('body')).toHaveCSS('background-color', DARK_PAPER);
+    // Without hydration, CSS alone picks the toggle's icon and accessible name.
+    await expect(page.getByRole('button', { name: 'Switch to light theme' })).toBeVisible();
   });
 
   test('follows live system changes only while nothing is stored', async ({ page }) => {

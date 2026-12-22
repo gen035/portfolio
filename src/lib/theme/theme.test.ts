@@ -57,4 +57,12 @@ describe('storeTheme', () => {
     storeTheme('dark');
     expect(readStoredTheme()).toBe('dark');
   });
+
+  it('keeps working when storage writes are blocked', () => {
+    vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+      throw new Error('blocked');
+    });
+    expect(() => storeTheme('dark')).not.toThrow();
+    expect(readStoredTheme()).toBeNull();
+  });
 });

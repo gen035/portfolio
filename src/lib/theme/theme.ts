@@ -25,10 +25,6 @@ export function storeTheme(theme: Theme): void {
   }
 }
 
-export function systemTheme(): Theme {
-  return window.matchMedia(SYSTEM_DARK_QUERY).matches ? 'dark' : 'light';
-}
-
 export function activeTheme(): Theme {
   return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
 }
