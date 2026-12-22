@@ -35,6 +35,12 @@
     "defaultSeo": {
       "title": "Genevieve Perron Migneron — Engineering and photography",
       "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography.",
+      "ogImage": {
+        "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/de8338a1b2579b7d90c1015dba82a058/og-image.png",
+        "width": 1200,
+        "height": 630,
+        "contentType": "image/png"
+      },
       "noIndex": false
     }
   },
@@ -42,6 +48,12 @@
     "seo": {
       "title": "Genevieve Perron Migneron — Engineering and photography",
       "description": "Software development team lead in Montréal. Front-end engineering, leading teams, and photography.",
+      "ogImage": {
+        "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/de8338a1b2579b7d90c1015dba82a058/og-image.png",
+        "width": 1200,
+        "height": 630,
+        "contentType": "image/png"
+      },
       "noIndex": false
     },
     "hero": {
@@ -81,7 +93,7 @@
         ],
         "nodeType": "document"
       },
-      "bio": "Software development team lead at Ubisoft. Front-end at heart — I care about the details users feel but never notice, and the teams that sweat them.",
+      "bio": "Software development team lead at Ubisoft. Front-end at heart, I care about the details users feel but never notice, and the teams that sweat them.",
       "resumeLabel": "Download résumé",
       "photographyLinkLabel": "See photographs",
       "featuredPhotograph": {
@@ -105,22 +117,22 @@
     "engineering": {
       "heading": "Engineering",
       "intro": {
-        "nodeType": "document",
         "data": {},
         "content": [
           {
-            "nodeType": "paragraph",
             "data": {},
             "content": [
               {
-                "nodeType": "text",
-                "value": "Most days I’m somewhere between a code review and a one-on-one, making sure good work ships and the people doing it are doing well.",
+                "data": {},
                 "marks": [],
-                "data": {}
+                "value": "Most days I’m somewhere between a code review and a one-on-one, making sure good work ships and the people doing it are doing well.",
+                "nodeType": "text"
               }
-            ]
+            ],
+            "nodeType": "paragraph"
           }
-        ]
+        ],
+        "nodeType": "document"
       },
       "details": [
         {
@@ -136,7 +148,7 @@
         {
           "id": "detail-3",
           "label": "Works in",
-          "values": ["English", "français"]
+          "values": ["English", "Français"]
         },
         {
           "id": "detail-4",
@@ -1023,6 +1035,12 @@
       "seo": {
         "title": "Privacy policy — Genevieve Perron Migneron",
         "description": "How personal information is collected, used and protected on gen-migneron.com.",
+        "ogImage": {
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/de8338a1b2579b7d90c1015dba82a058/og-image.png",
+          "width": 1200,
+          "height": 630,
+          "contentType": "image/png"
+        },
         "noIndex": false
       }
     },
@@ -1282,6 +1300,12 @@
       "seo": {
         "title": "Cookie policy — Genevieve Perron Migneron",
         "description": "Cookies and similar storage used on gen-migneron.com, and how to manage your choices.",
+        "ogImage": {
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/de8338a1b2579b7d90c1015dba82a058/og-image.png",
+          "width": 1200,
+          "height": 630,
+          "contentType": "image/png"
+        },
         "noIndex": false
       }
     }
