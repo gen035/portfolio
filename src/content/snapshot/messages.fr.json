@@ -112,7 +112,8 @@
       "session": "Session",
       "months": "{count, plural, one {# mois} other {# mois}}",
       "firstParty": "Interne",
-      "thirdParty": "Tiers"
+      "thirdParty": "Tiers",
+      "untilCleared": "Jusqu’à ce que vous effaciez les données de votre navigateur"
     },
     "storageTypes": {
       "cookie": "Témoin",
@@ -122,7 +123,8 @@
       "consent": "Mémorise vos choix de témoins.",
       "draftMode": "Permet aux responsables du contenu de prévisualiser du contenu non publié. Défini seulement pour eux.",
       "gaClient": "Distingue les visiteurs pour Google Analytics.",
-      "gaSession": "Conserve l’état de votre visite pour Google Analytics."
+      "gaSession": "Conserve l’état de votre visite pour Google Analytics.",
+      "theme": "Mémorise le thème clair ou sombre que vous avez choisi avec le bouton de thème."
     }
   },
   "legal": {
@@ -138,5 +140,9 @@
     "title": "Une erreur est survenue",
     "body": "Veuillez réessayer dans un moment.",
     "retry": "Réessayer"
+  },
+  "theme": {
+    "switchToDark": "Passer au thème sombre",
+    "switchToLight": "Passer au thème clair"
   }
 }

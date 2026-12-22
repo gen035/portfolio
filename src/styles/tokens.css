@@ -90,6 +90,7 @@
 }
 
 :root {
+  color-scheme: light;
   --measure-hero: 46ch;
   --measure-photo: 52ch;
   --measure-lede: 30ch;
@@ -107,4 +108,54 @@
   --z-banner: 30;
   --focus-ring-width: 2px;
   --focus-ring-offset: 3px;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --color-paper: #f2efe9;
+  --color-paper-2: #e8e4dc;
+  --color-ink: #17160f;
+  --color-ink-2: #3a372f;
+  --color-muted: #625d53;
+  --color-rule: #d6d1c6;
+  --color-accent: #a3301c;
+  --color-scrim-drawer: rgb(23 22 15 / 0.45);
+  --color-focus: var(--color-accent);
+  --color-error: var(--color-accent);
+  --color-selection-bg: var(--color-accent);
+  --color-selection-fg: var(--color-paper);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-paper: #151410;
+  --color-paper-2: #1e1d19;
+  --color-ink: #ece8df;
+  --color-ink-2: #c4bfb3;
+  --color-muted: #9a9487;
+  --color-rule: #36332c;
+  --color-accent: #e2694f;
+  --color-scrim-drawer: rgb(0 0 0 / 0.6);
+  --color-focus: var(--color-accent);
+  --color-error: var(--color-accent);
+  --color-selection-bg: var(--color-accent);
+  --color-selection-fg: var(--color-paper);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --color-paper: #151410;
+    --color-paper-2: #1e1d19;
+    --color-ink: #ece8df;
+    --color-ink-2: #c4bfb3;
+    --color-muted: #9a9487;
+    --color-rule: #36332c;
+    --color-accent: #e2694f;
+    --color-scrim-drawer: rgb(0 0 0 / 0.6);
+    --color-focus: var(--color-accent);
+    --color-error: var(--color-accent);
+    --color-selection-bg: var(--color-accent);
+    --color-selection-fg: var(--color-paper);
+  }
 }

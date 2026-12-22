@@ -11,7 +11,11 @@ export type CookieCategory = (typeof COOKIE_CATEGORIES)[number];
 export const STORAGE_TYPES = ['cookie', 'localStorage', 'sessionStorage', 'indexedDB'] as const;
 export type StorageType = (typeof STORAGE_TYPES)[number];
 
-export type CookieDuration = { kind: 'session' } | { kind: 'persistent'; months: number };
+export type CookieDuration =
+  | { kind: 'session' }
+  | { kind: 'persistent'; months: number }
+  /** localStorage without expiry: kept until the visitor clears site data. */
+  | { kind: 'untilCleared' };
 
 export interface CookieRegistryEntry {
   id: string;
@@ -39,6 +43,19 @@ export const cookieRegistry = [
     storageType: 'localStorage',
     purposeKey: 'cookies.purposes.consent',
     duration: { kind: 'persistent', months: 12 },
+    domain: 'first-party',
+    requiresConsent: false,
+    thirdParty: false,
+  },
+  {
+    id: 'theme-preference',
+    name: 'gpm-theme',
+    match: 'exact',
+    provider: 'gen-migneron.com',
+    category: 'necessary',
+    storageType: 'localStorage',
+    purposeKey: 'cookies.purposes.theme',
+    duration: { kind: 'untilCleared' },
     domain: 'first-party',
     requiresConsent: false,
     thirdParty: false,

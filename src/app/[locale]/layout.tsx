@@ -18,6 +18,7 @@ import { RichText } from '@/components/ui/RichText';
 import { siteConfig } from '@/config/site';
 import { routing } from '@/i18n/routing';
 import { getSiteContent } from '@/lib/content';
+import { themeInitScript } from '@/lib/theme/theme';
 import '@/styles/globals.css';
 import { fontVariables } from '@/styles/fonts';
 
@@ -44,7 +45,11 @@ export default async function LocaleLayout({
   ]);
 
   return (
-    <html lang={siteConfig.htmlLang[locale]} className={fontVariables}>
+    // The theme script sets data-theme on <html> before hydration.
+    <html lang={siteConfig.htmlLang[locale]} className={fontVariables} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>
         {/* Inherits locale, messages and time zone from src/i18n/request.ts. */}
         <NextIntlClientProvider>

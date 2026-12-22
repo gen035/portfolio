@@ -3,20 +3,33 @@
  * src/styles/tokens.css (Tailwind @theme + CSS custom properties) and
  * src/styles/_breakpoints.scss. Never edit the generated files by hand.
  */
+const color = {
+  paper: '#f2efe9',
+  'paper-2': '#e8e4dc',
+  ink: '#17160f',
+  'ink-2': '#3a372f',
+  muted: '#625d53',
+  rule: '#d6d1c6',
+  accent: '#a3301c',
+  'on-dark': '#cfc9bd',
+  'on-dark-rule': '#5a554b',
+  'scrim-lightbox': 'rgb(14 13 10 / 0.92)',
+  'scrim-drawer': 'rgb(23 22 15 / 0.45)',
+} as const;
+
 export const designTokens = {
-  color: {
-    paper: '#f2efe9',
-    'paper-2': '#e8e4dc',
-    ink: '#17160f',
-    'ink-2': '#3a372f',
-    muted: '#625d53',
-    rule: '#d6d1c6',
-    accent: '#a3301c',
-    'on-dark': '#cfc9bd',
-    'on-dark-rule': '#5a554b',
-    'scrim-lightbox': 'rgb(14 13 10 / 0.92)',
-    'scrim-drawer': 'rgb(23 22 15 / 0.45)',
-  },
+  color,
+  /** Dark-theme overrides; keys must exist in `color`. */
+  colorDark: {
+    paper: '#151410',
+    'paper-2': '#1e1d19',
+    ink: '#ece8df',
+    'ink-2': '#c4bfb3',
+    muted: '#9a9487',
+    rule: '#36332c',
+    accent: '#e2694f',
+    'scrim-drawer': 'rgb(0 0 0 / 0.6)',
+  } satisfies Partial<Record<keyof typeof color, string>>,
   /** State colours reference palette colours. */
   state: {
     focus: 'var(--color-accent)',

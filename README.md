@@ -57,6 +57,17 @@ Contentful webhooks hit an authenticated endpoint that revalidates exactly the c
 | ${\color{#d6d1c6}\blacksquare}$ | `rule` | `#d6d1c6` |
 | ${\color{#a3301c}\blacksquare}$ | `accent`: the darkroom safelight | `#a3301c` |
 
+Dark theme (`colorDark`):
+
+| | Token | Hex |
+|---|---|---|
+| ${\color{#151410}\blacksquare}$ | `paper` | `#151410` |
+| ${\color{#ece8df}\blacksquare}$ | `ink` | `#ece8df` |
+| ${\color{#9a9487}\blacksquare}$ | `muted` | `#9a9487` |
+| ${\color{#36332c}\blacksquare}$ | `rule` | `#36332c` |
+| ${\color{#e2694f}\blacksquare}$ | `accent` | `#e2694f` |
+
+- **Themes:** light and dark follow the system setting; the header toggle overrides it and saves the choice in `localStorage` (`gpm-theme`, strictly necessary, disclosed in the cookie policy).
 - **Type:** *Instrument Serif* for display and italic emphasis, **Geist** for copy and `Geist Mono` for small uppercase metadata. All three are self-hosted through `next/font`.
 - **Rules of the house:** thin hairlines instead of shadows, no gradients, no decorative animation, mobile-first `min-width` queries only, BEM class names and no `!important`.
 - **Accessibility target:** WCAG 2.2 AA. That means skip link, keyboard-operable dialogs with focus restoration, localized alt text, reduced-motion support and accessible form feedback.

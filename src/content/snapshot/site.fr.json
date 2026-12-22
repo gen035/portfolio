@@ -35,6 +35,12 @@
     "defaultSeo": {
       "title": "Genevieve Perron Migneron — Développement et photographie",
       "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie.",
+      "ogImage": {
+        "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/033b3a8bb80fb69443d16b91b44d5268/og-image-fr.png",
+        "width": 1200,
+        "height": 630,
+        "contentType": "image/png"
+      },
       "noIndex": false
     }
   },
@@ -42,6 +48,12 @@
     "seo": {
       "title": "Genevieve Perron Migneron — Développement et photographie",
       "description": "Chef d’équipe en développement logiciel à Montréal. Développement front-end, gestion d’équipe et photographie.",
+      "ogImage": {
+        "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/033b3a8bb80fb69443d16b91b44d5268/og-image-fr.png",
+        "width": 1200,
+        "height": 630,
+        "contentType": "image/png"
+      },
       "noIndex": false
     },
     "hero": {
@@ -81,7 +93,7 @@
         ],
         "nodeType": "document"
       },
-      "bio": "Chef d’équipe en développement logiciel chez Ubisoft. Front-end dans l’âme — les détails que l’on ressent sans les remarquer, et les équipes qui s’en soucient.",
+      "bio": "Chef d’équipe en développement logiciel chez Ubisoft, avec un parcours en développement front-end. J’aime autant résoudre des problèmes techniques qu’accompagner les développeurs dans leur progression.",
       "resumeLabel": "Télécharger le CV",
       "photographyLinkLabel": "Voir les photos",
       "featuredPhotograph": {
@@ -114,7 +126,7 @@
             "content": [
               {
                 "nodeType": "text",
-                "value": "La plupart du temps, je suis entre une revue de code et un un-à-un, à m’assurer que le bon travail sort et que les gens qui le font vont bien.",
+                "value": "Mon quotidien se partage entre les code reviews, les décisions techniques et l’accompagnement de mon équipe. J’accorde autant d’importance à la qualité de ce qu’on livre qu’au bien-être des gens qui y travaillent.",
                 "marks": [],
                 "data": {}
               }
@@ -136,7 +148,7 @@
         {
           "id": "detail-3",
           "label": "Langues",
-          "values": ["English", "français"]
+          "values": ["English", "Français"]
         },
         {
           "id": "detail-4",
@@ -1023,6 +1035,12 @@
       "seo": {
         "title": "Politique de confidentialité — Genevieve Perron Migneron",
         "description": "Comment les renseignements personnels sont recueillis, utilisés et protégés sur gen-migneron.com.",
+        "ogImage": {
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/033b3a8bb80fb69443d16b91b44d5268/og-image-fr.png",
+          "width": 1200,
+          "height": 630,
+          "contentType": "image/png"
+        },
         "noIndex": false
       }
     },
@@ -1105,7 +1123,7 @@
                       },
                       {
                         "nodeType": "text",
-                        "value": "ils mémorisent votre choix concernant les témoins et, pour les personnes qui éditent le site seulement, permettent l’aperçu du contenu. Ils sont déposés sans consentement et ne peuvent pas être désactivés.",
+                        "value": "ils mémorisent votre choix concernant les témoins et, si vous utilisez le bouton de thème, votre thème clair ou sombre. Pour les personnes qui éditent le site seulement, ils permettent aussi l’aperçu du contenu. Ils sont déposés sans consentement et ne peuvent pas être désactivés.",
                         "marks": [],
                         "data": {}
                       }
@@ -1225,7 +1243,7 @@
               },
               {
                 "nodeType": "text",
-                "value": ". Si vous bloquez le stockage strictement nécessaire, la bannière pourrait s’afficher de nouveau.",
+                "value": ". Si vous bloquez le stockage strictement nécessaire, la bannière pourrait s’afficher de nouveau et votre choix de thème ne sera pas mémorisé.",
                 "marks": [],
                 "data": {}
               }
@@ -1249,7 +1267,7 @@
             "content": [
               {
                 "nodeType": "text",
-                "value": "Le tableau ci-dessous présente chaque témoin et élément de stockage avec son fournisseur, sa finalité et sa durée maximale. Vous pouvez les supprimer plus tôt, en tout temps. Pour savoir comment les renseignements personnels sont traités, consultez la ",
+                "value": "Le tableau ci-dessous présente chaque témoin et élément de stockage avec son fournisseur, sa finalité et sa durée de conservation. Vous pouvez les supprimer en tout temps. Pour savoir comment les renseignements personnels sont traités, consultez la ",
                 "marks": [],
                 "data": {}
               },
@@ -1278,10 +1296,16 @@
         ]
       },
       "effectiveDate": "2026-12-20",
-      "revisedDate": "2026-12-20",
+      "revisedDate": "2026-12-21",
       "seo": {
         "title": "Politique de témoins — Genevieve Perron Migneron",
         "description": "Témoins et stockage similaire utilisés sur gen-migneron.com, et comment gérer vos choix.",
+        "ogImage": {
+          "url": "https://images.ctfassets.net/hdmnhvumyvku/67fZEhrItHDaDR1zzqNEJw/033b3a8bb80fb69443d16b91b44d5268/og-image-fr.png",
+          "width": 1200,
+          "height": 630,
+          "contentType": "image/png"
+        },
         "noIndex": false
       }
     }

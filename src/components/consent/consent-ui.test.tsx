@@ -76,10 +76,18 @@ describe('CookiePreferences', () => {
 
 describe('CookieInventory', () => {
   it.each([
-    ['en', '24 months', 'Strictly necessary'],
-    ['fr', '24 mois', 'Strictement nécessaires'],
-  ] as const)('lists registered storage only (%s)', (locale, duration, necessary) => {
+    ['en', '24 months', 'Strictly necessary', 'Until you clear your browser data'],
+    [
+      'fr',
+      '24 mois',
+      'Strictement nécessaires',
+      'Jusqu’à ce que vous effaciez les données de votre navigateur',
+    ],
+  ] as const)('lists registered storage only (%s)', (locale, duration, necessary, untilCleared) => {
     renderWithIntl(<CookieInventory />, { locale });
+    const themeRow = screen.getByText('gpm-theme').closest('tr');
+    expect(themeRow).not.toBeNull();
+    expect(within(themeRow as HTMLElement).getByText(untilCleared)).toBeInTheDocument();
     const gaRow = screen.getByText('_ga').closest('tr');
     expect(gaRow).not.toBeNull();
     expect(within(gaRow as HTMLElement).getByText(duration)).toBeInTheDocument();
